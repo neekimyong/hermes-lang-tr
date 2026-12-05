@@ -917,7 +917,6 @@ composer.attachmentOnly: Yalnızca ek içeren tur
 composer.attachments: '{0} ek'
 composer.commandDescs./agents: Etkin ajanları ve çalışan görevleri göster
 composer.commandDescs./approvals: Kalıcı tehlikeli komut onay modunu göster veya ayarla
-composer.commandDescs./battery: Durum çubuğunda renkli bir pil göstergesi aç/kapat
 composer.commandDescs./bg: Bir istemi ayrı bir arka plan oturumunda çalıştır
 composer.commandDescs./blueprint: Bir şablon şablonundan otomasyon kur
 composer.commandDescs./branch: Son mesajı yeni bir sohbete dallandır
@@ -925,20 +924,16 @@ composer.commandDescs./browser: Ajan tarayıcısını yönet [connect|disconnect
 composer.commandDescs./btw: Bu konuşmayı kesintiye uğratmadan yan bir soru sor
 composer.commandDescs./bundles: Beceri paketlerini listele (çoklu beceri için /<ad> takma adları)
 composer.commandDescs./clear: yeni bir oturum başlat
-composer.commandDescs./codex-runtime: OpenAI/Codex modelleri için codex uygulama sunucusu çalışma zamanını aç/kapat
 composer.commandDescs./compress: Bu konuşma bağlamını sıkıştır
 composer.commandDescs./context: Kullanım göstergesi, kategori dökümü, sıkıştırma istatistikleri ve aktarım hızıyla ayrıntılı bağlam penceresi görünümünü göster
 composer.commandDescs./copy: seçimi ya da son asistan mesajını kopyala
 composer.commandDescs./debug: Hata raporunu yükleyin (sistem bilgisi + günlükler) ve paylaşılabilir bağlantılar alın
 composer.commandDescs./details: transkript ayrıntı düzeyini denetle
 composer.commandDescs./diff: Çalışma dizinindeki git değişikliklerini göster
-composer.commandDescs./egress: Docker çıkış vekil sunucusu durumunu göster
 composer.commandDescs./export: Bir profili paylaşılabilir bir arşive dışa aktar (config, beceriler, tema)
-composer.commandDescs./focus: Odak görünümünü aç/kapat — yalnızca isteminizi ve son yanıtı göster
 composer.commandDescs./goal: Hermes'in turlar boyunca üzerinde çalıştığı, tamamlanana kadar süren kalıcı bir hedef belirle
 composer.commandDescs./handoff: Bu oturumu bir mesajlaşma platformuna devret
 composer.commandDescs./hatch: Yeni bir evcil hayvan oluştur (evcil hayvan oluşturucuyu açar)
-composer.commandDescs./heartbeat: Boşta olduğunda bu oturuma yeniden giren yinelenen bir istem belirle
 composer.commandDescs./help: Masaüstü slash komutlarını göster
 composer.commandDescs./import: Paylaşılan bir profil arşivini yeni bir profil olarak içe aktar
 composer.commandDescs./init: Bir depo taramasından AGENTS.md proje talimatlarını oluştur ya da güncelle
@@ -971,14 +966,11 @@ composer.commandDescs./start: Yanıt vermeden platform başlatma ping'lerini ona
 composer.commandDescs./status: Geçerli oturum durumunu göster
 composer.commandDescs./steer: Sonraki araç çağrısından sonra kesintiye uğratmadan bir mesaj enjekte et
 composer.commandDescs./stop: Etkin turu ve arka plan süreçlerini durdur
-composer.commandDescs./subgoal: Etkin hedefe ek ölçütler ekle ya da yönet
-composer.commandDescs./subscription: Nous planınızı görüntüleyin ve tarayıcıda değiştirin
 composer.commandDescs./suggestions: Önerilen otomasyonları incele (onayla/reddet)
 composer.commandDescs./timestamps: Mesajlarda ve /history'de [HH:MM] zaman damgalarını aç/kapat
 composer.commandDescs./title: Geçerli oturumu yeniden adlandır
 composer.commandDescs./tools: 'Araçları yönet: /tools [list|disable|enable] [ad...]'
 composer.commandDescs./topic: Telegram DM konu oturumlarını aç ya da denetle
-composer.commandDescs./topup: Nous bakiyenizi gösterin ve faturalandırmayı portalda yönetin
 composer.commandDescs./undo: N kullanıcı turunu geri sar ve yeniden istem oluştur (varsayılan 1)
 composer.commandDescs./usage: Token kullanımını ve hız sınırlarını göster; `reset`, birikmiş bir Codex limit sıfırlamasını kullanır
 composer.commandDescs./version: Hermes Agent sürümünü göster
@@ -998,7 +990,6 @@ composer.endConversation: Sesli konuşmayı bitir
 composer.endShort: Bitir
 composer.files: Dosyalar…
 composer.folder: Klasör…
-composer.followUpPlaceholders: '["Takip mesajı gönderin","Daha fazla bağlam ekleyin","İsteği rafine edin","Sırada ne var?","Böyle devam et","Daha ileri itin","Ayarla veya devam et"]'
 composer.helpFooter: tam paneli açar · geri tuşu kapatır
 composer.hiddenQueued: Kurulum notu
 composer.hotkeyDescs.composer.cancel: açılır pencereyi kapat · çalıştırmayı iptal et
@@ -1019,7 +1010,6 @@ composer.lookupTry: Deneyin
 composer.message: Mesaj
 composer.muteMic: Mikrofonu sessize al
 composer.muted: Sessiz
-composer.newSessionPlaceholders: '["Neyi inşa ediyoruz?","Hermes''e bir görev verin","Aklınızda ne var?","İhtiyacınızı anlatın","Neye eğilmeliyiz?","İstediğinizi sorun","Bir hedefle başlayın"]'
 composer.noMatchingThemes: Eşleşen tema yok.
 composer.openDirective: Aç
 composer.pasteImage: Görüntü yapıştır
@@ -1106,7 +1096,6 @@ composer.wakeWord: Uyandırma sözcüğü “{0}”
 composer.wakeWordListening: 'Uyandırma sözcüğü: “{0}” — dinliyor'
 composer.wakeWordOff: 'Uyandırma sözcüğü: “{0}” — kapalı'
 composer.wakeWordPausedVoice: 'Uyandırma sözcüğü: “{0}” — sesli sohbet sırasında duraklatıldı'
-composer.wakingProfile: '{0} uyanıyor…'
 connectorOffer.body: Gmail veya Slack gibi bağlandığınız uygulamaları hesabınızda tutmak için ücretsiz bir Nous hesabıyla oturum açın.
 connectorOffer.heading: Bağlı uygulamalarınızı koruyun
 connectors.authorizedToolsUnavailable: Yetkilendirildi. Araçlar kullanılamıyor.
@@ -1200,14 +1189,11 @@ connectorsPage.add.typeHttp: Streamable HTTP
 connectorsPage.add.typeStdio: STDIO
 connectorsPage.add.url: URL
 connectorsPage.add.valuePlaceholder: değer
-connectorsPage.card.alsoLocal: Bu cihazda da çalışır
 connectorsPage.card.fact.tools: '{0} araç'
 connectorsPage.card.fact.toolsOff: '{0} araç kapalı'
 connectorsPage.card.fact.toolsOn: '{0} araç açık'
 connectorsPage.card.fact.toolsSomeOn: '{0} araç, {1} açık'
-connectorsPage.card.hostedTwin: Yönetilen sürüm mevcut
 connectorsPage.card.inCatalog: Hermes kataloğunda
-connectorsPage.card.kindCatalog: MCP · Katalog
 connectorsPage.card.kindCustom: MCP · Özel
 connectorsPage.card.kindManaged: Yönetilen
 connectorsPage.card.kindPlugin: MCP · Eklenti {0}
@@ -1234,7 +1220,6 @@ connectorsPage.card.turnServerOff: '{0} kapat'
 connectorsPage.card.turnServerOn: '{0} aç'
 connectorsPage.card.verb.authenticate: Kimlik doğrula
 connectorsPage.card.verb.connect: Bağlan
-connectorsPage.card.verb.install: Kur
 connectorsPage.card.verb.openLogs: Günlükleri aç
 connectorsPage.card.verb.reconnect: Yeniden bağlan
 connectorsPage.card.verb.stopWaiting: Beklemeyi bırak
@@ -1244,7 +1229,6 @@ connectorsPage.categoryAll: Tüm kategoriler
 connectorsPage.dialog.advanced: Gelişmiş
 connectorsPage.dialog.advancedHint: mcp.json girişi ve günlükler
 connectorsPage.dialog.appSwitch: Hermes {0} kullanabilir
-connectorsPage.dialog.bothOn: İkisi de açık, bu yüzden Hermes her {0} aracını iki kez görür.
 connectorsPage.dialog.connectEnded: Oturum açma tamamlanmadı.
 connectorsPage.dialog.connectOpenAgain: Bağlantıyı tekrar aç
 connectorsPage.dialog.disconnect: Bağlantıyı kes
@@ -1263,11 +1247,7 @@ connectorsPage.dialog.rulesAppOff: Araçlarını değiştirmek için {0} açın.
 connectorsPage.dialog.rulesReadOnly: Kurallar şu anda değiştirilemez.
 connectorsPage.dialog.rulesSignIn: Hermes'in burada neler yapabileceğini değiştirmek için oturum açın.
 connectorsPage.dialog.tokensPerCall: token / çağrı
-connectorsPage.dialog.turnOffLocal: Yerel sunucuyu kapat
 connectorsPage.dialog.usesPerMonth: kullanım / 30 gün
-connectorsPage.dialog.wayHosted: Yönetilen
-connectorsPage.dialog.wayNotConnected: Henüz bağlı değil. {0} tarayıcınızda oturum açın.
-connectorsPage.dialog.waysTitle: '{0} nerede çalışıyor'
 connectorsPage.filterCategory: Kategori
 connectorsPage.group.available: Kullanılabilir
 connectorsPage.group.connected: Bağlı
@@ -1319,7 +1299,6 @@ connectorsPage.tools.moreHints: +{0}
 connectorsPage.tools.needsAuthBody: Oturum açma bu bilgisayarda kalır. Hiçbir şey ondan ayrılmaz.
 connectorsPage.tools.needsAuthTitle: Araçlarını okumak için {0} oturum açın.
 connectorsPage.tools.noMatch: Bu filtrelerle eşleşen araç yok.
-connectorsPage.tools.notInstalledBody: Getirdiği araçları görmek için bu cihaza kurun.
 connectorsPage.tools.offBody: Getirdiği araçları okumak için yukarıdaki anahtarla açın.
 connectorsPage.tools.offTitle: '{0} kapalı.'
 connectorsPage.tools.quickEverythingOn: Her şey açık
@@ -2152,7 +2131,6 @@ modelPicker.free: Ücretsiz
 modelPicker.freeTier: Ücretsiz kat
 modelPicker.included: Aşağıdaki her model dahil
 modelPicker.includedUsedUp: Dahili kullanım bitti
-modelPicker.largeFootnote: Büyük modeller ayrıca aylık büyük model sınırınızı kullanır.
 modelPicker.limitNames.day: günlük
 modelPicker.limitNames.month: aylık
 modelPicker.limitNames.top_tier: aylık büyük model
@@ -2182,8 +2160,6 @@ modelPicker.title: Model değiştir
 modelPicker.today: Bugün
 modelPicker.topTier: Büyük modeller (aylık)
 modelPicker.unknown: (bilinmiyor)
-modelPicker.usageLevels.free: Ücretsiz
-modelPicker.usageLevels.top_tier: Büyük
 modelPicker.wasPrice: önceden
 modelPicker.week: Hafta
 modelVisibility.addCustomModel: Özel model ekle
@@ -3771,9 +3747,6 @@ settings.mcp.authenticate: Kimlik doğrula
 settings.mcp.authenticatedMessage: '{0}: {1} araç'
 settings.mcp.authenticatedTitle: Kimlik doğrulandı
 settings.mcp.capabilitySummary: '{0} araç, {1} istem, {2} kaynak etkin'
-settings.mcp.catalogEnvRequired: Kurmadan önce gerekli değerleri doldurun.
-settings.mcp.catalogInstallFailed: '{0} kurulamadı'
-settings.mcp.catalogLoading: MCP kataloğu yükleniyor...
 settings.mcp.costTokens: ~{0} token/cağrı
 settings.mcp.deepLinkConfirm: Sunucu ekle
 settings.mcp.deepLinkDescription: Bir bağlantı bu MCP sunucusunu Hermes'e eklemek istedi. Aşağıdaki tam yapılandırmayı inceleyin — bu, Hermes'ten değil, bağlantıdan geliyor.
@@ -4748,7 +4721,6 @@ sidebar.projects.back: Tüm projeler
 sidebar.projects.baseBranchNone: Dal bulunamadı
 sidebar.projects.baseBranchPlaceholder: Dallarda ara…
 sidebar.projects.branchCreateWorktree: yeni çalışma ağacı
-sidebar.projects.branchOff: '[object Object]'
 sidebar.projects.branchOpenExisting: açık
 sidebar.projects.branchPlaceholder: örn. benim-ozellik
 sidebar.projects.branchSwitchHome: ana dalı değiştir
@@ -4923,10 +4895,6 @@ skills.hub.noFindings: Güvenlik bulgusu yok.
 skills.hub.noReadme: Bu becerinin SKILL.md önizlemesi yok.
 skills.hub.noResults: Hub'da eşleşen beceri bulunamadı.
 skills.hub.openLog: Günlüğü aç
-skills.hub.pickerBrowse: Tüm hub'a göz at
-skills.hub.pickerHide: Hub tarayıcısını gizle
-skills.hub.pickerHint: Herhangi bir beceride “+ Bu ajana ekle”'ye basın — kurulur ve yukarıdaki listeye eklenir.
-skills.hub.pickerTitle: Beceri Hub'ı
 skills.hub.policyAllow: Kuruluma izin verildi
 skills.hub.policyAsk: Kurmadan önce incele
 skills.hub.policyBlock: Kurulum politika tarafından engellendi

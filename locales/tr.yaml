@@ -487,8 +487,6 @@ gateway:
     root_new: "Yeni bir paralel Hermes sohbeti başlatmak için bu bot arayüzünün üst kısmındaki Tüm Mesajlar konusunu açın ve orada herhangi bir mesaj gönderin. Telegram bunun için yeni bir konu oluşturur.\n\nHer konu bağımsız bir Hermes oturumudur. Mevcut bir konunun içinde /new komutunu yalnızca o konunun geçerli oturumunu değiştirmek istiyorsanız kullanın."
     new_header: "Bu konuda yeni bir Hermes oturumu başlatıldı.\n\nİpucu: paralel çalışma için burada /new kullanmak yerine Tüm Mesajlar'ı açıp orada bir mesaj göndererek ayrı bir konu oluşturun. /new, geçerli konuya bağlı oturumun yerini alır."
     help: "/topic — çoklu oturumlu DM modunu etkinleştirir (tek bot, birçok paralel sohbet)\n\nKullanım:\n  /topic             Konu modunu etkinleştir veya zaten açıksa durumu göster\n  /topic help        Bu mesajı göster\n  /topic off         Konu modunu kapat ve konu bağlantılarını temizle\n  /topic <id>        Bir konunun içinde: önceki bir oturumu kimliğiyle geri yükle\n\nNasıl çalışır:\n1. Bu DM'de /topic komutunu bir kez çalıştırın — Hermes, BotFather Threads\n   Settings ayarının etkin olduğunu doğrular ve çoklu oturum modunu açar.\n2. Botun üst kısmındaki Tüm Mesajlar'a dokunup herhangi bir mesaj gönderin.\n   Telegram o mesaj için yeni bir konu oluşturur; her konu bağımsız bir\n   Hermes oturumudur (yeni geçmiş, yeni bağlam).\n3. Kök DM bir sistem lobisine dönüşür — /topic, /status, /help, /usage\n   komutlarını orada gönderin. Normal istemler bir konuya yazılır.\n4. Bir konunun içindeki /new yalnızca o konunun oturumunu sıfırlar.\n5. Bir konunun içindeki /topic <id> eski bir oturumu o konuya geri yükler."
-    system_topic_name: "Sistem"
-    system_topic_intro: "Hermes komutları ve durumu için sistem konusu."
     setup_image_caption: "BotFather → Bot Ayarları → Konu Ayarları"
     no_chat_id: "Sohbet kimliği belirlenemedi."
     mode_not_enabled: "Çoklu oturumlu konu modu bu sohbet için şu anda etkin değil."
@@ -642,8 +640,6 @@ gateway:
     media_delivery_failed_with_name: "⚠️ {kind} eki iletilemedi ({file_name})."
     delivery_failed_retry: "⚠️ Mesaj birkaç denemeye rağmen iletilemedi. Lütfen yeniden deneyin — isteğiniz işlendi ancak yanıt gönderilemedi."
     plain_fallback_prefix: "(Yanıt biçimlendirilemedi, düz metin:)\n\n{content}"
-    turn_error_no_details: "ayrıntı yok"
-    turn_error_detailed: "Üzgünüm, bir hatayla karşılaştım ({error_type}).\n{error_detail}\nYeniden deneyin veya yeni bir oturum başlatmak için /reset kullanın."
     turn_error: "Üzgünüm, bir hatayla karşılaştım."
     context_injection_refused: "Bağlam eklemesi reddedildi."
     no_home_channel: "📬 {platform} için ana kanal ayarlanmamış. Ana kanal, Hermes'in cron işi sonuçlarını ve platformlar arası mesajları ilettiği yerdir.\n\nBu sohbeti ana kanalınız yapmak için {sethome_cmd} yazın veya atlamak için yoksayın."
@@ -903,18 +899,6 @@ gateway:
     unknown_subcommand: "Bilinmeyen /memory alt komutu. Kullanın: pending, approve <id>, reject <id>, approval <on|off>."
   approvals:
     admin_only: "Kalıcı onay modunu yalnızca gateway yöneticileri değiştirebilir."
-  heartbeat:
-    unavailable: "Heartbeat kullanılamıyor (oturum yok)."
-    paused: "⏸ Heartbeat duraklatıldı: {prompt}"
-    none_set: "Ayarlı heartbeat yok."
-    no_resume: "Sürdürülecek heartbeat yok."
-    resumed: "▶ Heartbeat sürdürüldü (her {interval}): {prompt}"
-    cleared: "✓ Heartbeat temizlendi."
-    usage: "Kullanım: /heartbeat every <interval> <prompt>  (örn. /heartbeat every 10m CI'ı kontrol et)\nAyrıca: /heartbeat status | pause | resume | clear"
-    interval_too_small: "Aralık çok küçük — en az {min_seconds} sn olmalı."
-    prompt_required: "Kullanım: /heartbeat every <interval> <prompt> — istem zorunludur."
-    invalid_prefix: "Geçersiz heartbeat"
-    set: "♥ Heartbeat ayarlandı (her {interval}): {prompt}\nBu oturum boştayken ve aralık dolduğunda normal bir tur olarak tetiklenir. Gateway çalıştığı sürece yaşar — kalıcı zamanlamalar için `hermes cron` kullanın."
   refine:
     unavailable: "Refine kullanılamıyor (oturum yok)."
     nothing_yet: "Henüz iyileştirilecek bir şey yok — önce bir mesaj gönderin."
@@ -974,9 +958,6 @@ platform:
     approved: "✅ Onaylandı."
     denied: "❌ Reddedildi."
     approval_expired: "⌛ Onay süresi doldu — komut çalıştırılmadı (zaten zaman aşımına uğradı veya başka bir yerde sonuçlandı)."
-  yuanbao:
-    slow_response_notice: "Bu görev biraz kapsamlı — hâlâ üzerinde çalışıyorum, lütfen bekleyin..."
-    owner_command_denied: "⚠️ {command} yalnızca özel sohbet modunda oluşturucu tarafından kullanılabilir"
   shared:
     truncated_suffix: "\n...(kısaltıldı)"
     unknown: "bilinmiyor"
@@ -990,8 +971,6 @@ platform:
       video_failed: "⚠️ Video eki iletilemedi."
       file_failed: "⚠️ Dosya eki iletilemedi ({name})."
       attachment_failed: "⚠️ Ek iletilemedi."
-  weixin:
-    voice_as_attachment: "[ek olarak sesli mesaj]"
   signal:
     batch_pacing_notice: "(Daha fazla görsel geliyor — Signal hız sınırı için ~{wait} bekleniyor, grup {batch}/{total}.)"
     wait_seconds: "{count} sn"
@@ -1168,8 +1147,6 @@ platform:
         unknown: "Bilinmeyen skill: `{name}`. Otomatik tamamlama önerileri için yazmaya başlayın."
       auto_args_description: "Argümanlar: {args_hint}"
       auto_description_fallback: "/{name} komutunu çalıştır"
-    limits:
-      response_truncated: "⚠️ **Yanıt kısaltıldı** — bu yanıt teslim sınırını ({max_messages} mesaj) aştı. {dropped_chars} karakter teslim edilmedi; yanıtın tamamı oturum günlüklerinde."
     forum:
       default_title: "Yeni Gönderi"
     voice:
@@ -1370,34 +1347,6 @@ platform:
     reaction:
       unauthorized: "Bu kontrolleri yalnızca yetkili bir Matrix kullanıcısı kullanabilir."
       not_requester: "Bu kontrolleri yalnızca bu işlemi isteyen kullanıcı kullanabilir."
-  feishu:
-    clarify:
-      title: "Hermes girdinize ihtiyaç duyuyor"
-      other: "✏️ Diğer (yanıt yazın)"
-      awaiting_typed: "{user} kullanıcısının yazılı yanıtı bekleniyor…"
-    picker:
-      apply_error: "Seçim uygulanırken hata: {error}"
-    approval:
-      action_session: "Oturum"
-      action_always: "Her zaman"
-      resolved_once: "Bir kez onaylandı"
-      resolved_session: "Oturum için onaylandı"
-      resolved_always: "Kalıcı olarak onaylandı"
-      resolved_deny: "Reddedildi"
-      resolved_fallback: "Sonuçlandırıldı"
-      resolved_by_user: "{icon} **{label}** — {user}"
-    update_prompt:
-      title: "☤ Güncelleme Girdinizi Bekliyor"
-      default_hint: "\n\nVarsayılan: `{default}`"
-      answer_yes: "✓ Evet"
-      answer_no: "✗ Hayır"
-      word_yes: "Evet"
-      word_no: "Hayır"
-      answered_title: "{icon} Güncelleme istemi yanıtlandı: {answer}"
-      answered_by: "**{user}** yanıtladı"
-    media:
-      gif_downgraded: "[GIF dosyaya dönüştürüldü]"
-      gif_downgraded_caption: "[GIF dosyaya dönüştürüldü]\n{caption}"
   google_chat:
     clarify:
       other_button: "Diğer / yanıt yazın"
@@ -1455,21 +1404,9 @@ platform:
       expired: "Bu isteğin süresi doldu — mesajınızı yeniden gönderin."
     standalone:
       attachments_not_deliverable: "[{count} ek oluşturuldu; cron'dan teslim edilemiyor]"
-  wecom:
-    media:
-      kind_image: "Görüntü"
-      kind_video: "Video"
-      kind_voice: "Sesli mesaj"
-      file_too_large: "Dosya boyutu ({size_mb}MB) WeCom'un 20MB sınırını aşıyor ve gönderilemiyor. Dosyayı sıkıştırmayı veya boyutunu küçültmeyi deneyin."
-      voice_format_downgraded: "{content_type} ses biçimi desteklenmiyor (WeCom yalnızca AMR kabul eder); bunun yerine dosya olarak gönderildi."
-      size_downgraded: "{label} boyutu ({size_mb}MB) {cap} sınırını aşıyor; bunun yerine dosya olarak gönderildi."
   email:
     image_line: "Görüntü: {url}"
     standalone_subject: "Hermes Agent"
-  dingtalk:
-    emotion:
-      thinking: "🤔Düşünüyor"
-      done: "🥳Tamamlandı"
   irc:
     quit_message: "Hermes Agent kapatılıyor"
     standalone_quit: "teslim edildi"
@@ -1546,12 +1483,6 @@ slash:
     description: "Konuşma bağlamını sıkıştır (son N turu tutmak için 'here [N]' ekleyin; --preview ne olacağını gösterir)"
   rollback:
     description: "Dosya sistemi kontrol noktalarını listele veya geri yükle (geri yükleme elle düzenlemelerinizi korur; --all bunu geçersiz kılar)"
-  snapshot:
-    description: "Hermes yapılandırma/durumunun anlık görüntülerini oluştur veya geri yükle"
-  export:
-    description: "Bir profili (yapılandırma, skill'ler, tema) paylaşılabilir bir arşive dışa aktar"
-  import:
-    description: "Paylaşılan bir profil arşivini yeni profil olarak içe aktar"
   stop:
     description: "Çalışan tüm arka plan süreçlerini sonlandır"
   discard:
@@ -1572,8 +1503,6 @@ slash:
     description: "Sonraki araç çağrısından sonra kesintisiz bir mesaj ekle"
   goal:
     description: "Hermes'in ulaşılana dek turlar boyunca çalışacağı kalıcı bir hedef belirle"
-  heartbeat:
-    description: "Boşta kalınca bu oturuma yeniden giren yinelenen bir istem ayarla"
   refine:
     description: "Bu konuşmayı şimdi incele ve dersleri bellek/skill'lere kaydet"
   review:
@@ -1584,12 +1513,8 @@ slash:
     description: ".hermes/plans/ altına hiçbir şey çalıştırmadan markdown uygulama planı yaz"
   moa:
     description: "Bir istemi varsayılan Mixture of Agents ön ayarıyla çalıştır, sonra modelinize geri dön"
-  subgoal:
-    description: "Aktif hedefe ek ölçütler ekle veya yönet"
   status:
     description: "Oturum, model, token ve bağlam bilgilerini göster"
-  egress:
-    description: "Docker çıkış proxy durumunu göster"
   context:
     description: "Kullanım göstergesi, kategori dağılımı, sıkıştırma istatistikleri ve aktarım hızıyla ayrıntılı bağlam penceresi görünümünü göster"
   whoami:
@@ -1602,22 +1527,16 @@ slash:
     description: "Geçerli yapılandırmayı göster"
   model:
     description: "Modeli değiştir (oturuma özel; kalıcı yapmak için --global)"
-  codex-runtime:
-    description: "OpenAI/Codex modelleri için codex app-server çalışma zamanını aç/kapat"
   personality:
     description: "Önceden tanımlı bir kişilik ayarla"
   statusbar:
     description: "Bağlam/model durum çubuğunu aç/kapat"
-  battery:
-    description: "Durum çubuğunda renk kodlu pil göstergesini aç/kapat"
   timestamps:
     description: "Mesajlarda ve /history içinde [HH:MM] zaman damgalarını aç/kapat"
   diff:
     description: "Çalışma dizinindeki git değişikliklerini göster"
   verbose:
     description: "Araç ilerleme gösterimini değiştir: off -> new -> all -> verbose"
-  focus:
-    description: "Odak görünümünü aç/kapat — yalnızca isteminizi ve son yanıtı göster"
   footer:
     description: "Son yanıtlarda gateway çalışma zamanı meta veri altbilgisini aç/kapat"
   yolo:
@@ -1630,8 +1549,6 @@ slash:
     description: "Hızlı mod — OpenAI Priority Processing / Anthropic Fast Mode (normal/fast/auto/cold/ultrafast)"
   skin:
     description: "Görüntü görünümünü/temasını göster veya değiştir"
-  indicator:
-    description: "TUI meşgul göstergesi stilini seç"
   voice:
     description: "Ses modunu aç/kapat"
   wake:
@@ -1650,8 +1567,6 @@ slash:
     description: "Skill paketlerini listele (birden çok skill için /<name> takma adları)"
   pet:
     description: "Bir petdex maskotu aç/kapat veya sahiplen (/pet, /pet list, /pet <slug>)"
-  hatch:
-    description: "Bir açıklamadan yeni bir petdex evcil hayvanı oluştur"
   learn:
     description: "Tarif ettiğiniz her şeyden (dizinler, URL'ler, bu sohbet, notlar) yeniden kullanılabilir bir skill öğren"
   init:
@@ -1668,16 +1583,10 @@ slash:
     description: "Çok profilli iş birliği panosu (görevler, bağlantılar, yorumlar)"
   reload:
     description: ".env değişkenlerini çalışan oturuma yeniden yükle"
-  reload-mcp:
-    description: "MCP sunucularını yapılandırmadan yeniden yükle"
-  reload-skills:
-    description: "Yeni kurulan veya kaldırılan skill'ler için ~/.hermes/skills/ dizinini yeniden tara"
   browser:
     description: "Tarayıcı araçlarını CDP ile canlı Chromium tabanlı tarayıcınıza bağla"
   plugins:
     description: "Kurulu eklentileri ve durumlarını listele"
-  commands:
-    description: "Tüm komutlara ve skill'lere göz at (sayfalı)"
   help:
     description: "Kullanılabilir komutları göster (/help skills skill komutlarını listeler, /help <text> filtreler)"
   palette:
@@ -1686,16 +1595,10 @@ slash:
     description: "Aktif çalışmalar bitince gateway'i düzgün biçimde yeniden başlat"
   usage:
     description: "Token kullanımını ve hız sınırlarını göster; `reset` biriktirilmiş Codex sınır sıfırlamasını kullanır"
-  subscription:
-    description: "Nous planınızı görüntüleyin ve tarayıcıda değiştirin"
   login:
     description: "Nous hesabıyla giriş yap (bağlayıcılarınız korunur)"
-  topup:
-    description: "Nous bakiyenizi göster ve faturalandırmayı portalda yönet"
   platforms:
     description: "Gateway/mesajlaşma platformu durumunu göster"
-  platform:
-    description: "Sorunlu bir gateway platformunu duraklat, sürdür veya listele"
   copy:
     description: "Son asistan yanıtını panoya kopyala"
   paste:
@@ -1712,8 +1615,6 @@ cli:
   backtrack:
     title: "↺ Geri sar — önceki bir istemi seç"
     keys_hint: "↑/↓ seç · Enter düzenle ve yeniden gönder · f buradan çatalla · Esc kapat"
-    preview_label: "İstem {number} / {total}:"
-    more_lines: "… ({count} satır daha)"
     editing_hint: "↺ İstem {number} düzenleniyor — Enter buraya geri sarar ve gönderir · Esc Esc iptal eder"
     edit_cancelled: "↺ Geri sarma iptal edildi; hiçbir şey kaldırılmadı."
     rewound: "↺ İstem {number}'e geri sarıldı ({count} mesaj arşivlendi); düzenleme gönderiliyor."
@@ -3077,20 +2978,6 @@ cli:
       remote_gateway: "/browser connect ve /browser disconnect ağ geçidi ana makinesindeki bir Chromium tarayıcısını yönetir — yalnızca yerel ağ geçidine bağlıyken kullanılabilir."
       checking: "{url} adresinde Chromium tarayıcısı uzaktan hata ayıklaması denetleniyor..."
       status_gateway_default: "🌐 Tarayıcı: ağ geçidinin varsayılan tarayıcı arka ucu (canlı CDP bağlantısı yok)"
-    heartbeat:
-      label: "Heartbeat'ler"
-      paused: "⏸ Heartbeat duraklatıldı: {prompt}"
-      none_set: "Ayarlı heartbeat yok."
-      none_to_resume: "Sürdürülecek heartbeat yok."
-      resumed: "▶ Heartbeat sürdürüldü (her {interval}): {prompt}"
-      cleared: "✓ Heartbeat temizlendi."
-      usage: "Kullanım: /heartbeat every <interval> <prompt>   (örn. /heartbeat every 10m CI'ı kontrol et)"
-      usage_also: "Ayrıca: /heartbeat status | pause | resume | clear"
-      interval_too_small: "Aralık çok küçük — en az {min_seconds}s olmalıdır."
-      prompt_required: "Kullanım: /heartbeat every <interval> <prompt> — istem zorunludur."
-      invalid_label: "Geçersiz heartbeat"
-      set: "♥ Heartbeat ayarlandı (her {interval}): {prompt}"
-      set_note: "Oturum boşta olduğunda ve aralık dolduğunda normal bir tur olarak tetiklenir. Yönetmek için /heartbeat pause | resume | clear; yalnızca bu Hermes süreci çalıştığı sürece geçerlidir — kalıcı zamanlamalar için `hermes cron` kullanın."
     refine:
       nothing_yet: "Henüz iyileştirilecek bir şey yok — önce bir mesaj gönderin."
       empty: "Henüz iyileştirilecek bir şey yok — konuşma boş."
@@ -3964,7 +3851,6 @@ tips:
 # Window plans (Nous subscription with included usage): picker words, limit lines, Large-model notice.
 plan_usage:
   level_free: "Ücretsiz"
-  level_top_tier: "Büyük"
   resets_in: "{duration} sonra sıfırlanır"
   resets_soon: "yakında sıfırlanır"
   limit_reached: "{name} limitine ulaşıldı · {resets}"
@@ -3976,8 +3862,3 @@ plan_usage:
   then_credits_large: "büyük modeller artık kredilerini kullanıyor (kullandıkça öde)"
   then_wait: "o zamana kadar yalnızca ücretsiz modeller"
   then_wait_large: "büyük modeller o zamana kadar duraklatıldı"
-  large_notice: "Büyük model: mesaj başına planından daha fazla kullanım harcar."
-  large_notice_credits: "Büyük model: mesaj başına daha fazla kredi harcar (kullandıkça öde)."
-  large_notice_limit: "Büyük model: {name} limitine ulaşıldı ({resets})."
-  large_notice_limit_stops: "Büyük model: {name} limitine ulaşıldı ({resets}), o zamana kadar çalışmaz."
-  large_notice_percent: "Büyük model: mesaj başına planından daha fazla kullanım harcar. Aylık büyük model limiti: {percent} kullanıldı."
