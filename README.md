@@ -59,16 +59,20 @@ hermes config get display.language   # tr
 
 | Surface | File | Keys |
 | --- | --- | --- |
-| CLI, gateway replies, approval prompts | `locales/tr.yaml` | 3,535 |
-| TUI | `locales/tr.tui.yaml` | 1,440 |
-| Desktop | `locales/tr.desktop.yaml` | 5,569 |
+| CLI, gateway replies, approval prompts | `locales/tr.yaml` | 3,541 |
+| TUI | `locales/tr.tui.yaml` | 1,451 |
+| Desktop | `locales/tr.desktop.yaml` | 5,840 |
 
 Checked against the English catalogs of hermes-agent (`locales/en.yaml`,
 `ui-tui/src/i18n/en.ts`, `apps/desktop/src/i18n/en.ts` and the Desktop key
 export `locales/_keys.desktop.json`):
 
-- 100% key coverage on all three surfaces — no missing keys, no keys that do
-  not exist in English;
+- full key coverage on core and TUI; Desktop covers 5,840 of 5,846 keys —
+  the remaining six are English entries that are arrays, objects or empty
+  functions (`settings.backup.keeps`, `settings.backup.replaces`,
+  `composer.newSessionPlaceholders`, `composer.followUpPlaceholders`,
+  `sidebar.projects.branchOff`, `intro.custom`), which a text-only YAML pack
+  cannot override safely; no keys that do not exist in English;
 - placeholders preserved: named placeholders (`{name}`, `{count}`) on core
   strings, positional placeholders (`{0}`, `{1}`) on Desktop/TUI entries whose
   English value is a function;
