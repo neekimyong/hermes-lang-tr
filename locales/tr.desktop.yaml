@@ -100,6 +100,14 @@ artifacts.tabFiles: Dosyalar
 artifacts.tabImages: Görüntüler
 artifacts.tabLinks: Bağlantılar
 artifacts.zero: '0'
+assistant.approval.access.alwaysDescription: Klasör, bu profilin korumalı alanına eklenir. Hermes hiçbir sohbette bu klasör için yeniden sormaz.
+assistant.approval.access.alwaysTitle: Bu klasöre her zaman izin verilsin mi?
+assistant.approval.access.readOnly: Salt okunur
+assistant.approval.access.readWrite: Okuma ve yazma
+assistant.approval.access.timedOut: İstek zaman aşımına uğradı — {0} klasörüne erişim verilmedi. Hermes'ten yeniden denemesini isteyin.
+assistant.approval.access.title: Klasör erişimi
+assistant.approval.allow: İzin ver
+assistant.approval.allowHint: Korumalı alan kapatılana kadar
 assistant.approval.allowSession: Bu oturuma izin ver
 assistant.approval.alwaysAllow: Her zaman izin ver
 assistant.approval.alwaysAllowMenu: Her zaman izin ver…
@@ -107,9 +115,23 @@ assistant.approval.alwaysDescription: Bu, “{0}” kalıbını kalıcı izin li
 assistant.approval.alwaysTitle: Bu komut her zaman izinli mi?
 assistant.approval.command: Komut
 assistant.approval.commandDetails: Komut ayrıntıları
+assistant.approval.deny: Reddet
+assistant.approval.denyReason: Reddetme nedeni
+assistant.approval.denyReasonPlaceholder: Hermes'e nedenini söyleyin (istek üzerine)
+assistant.approval.device.allowOnce: Bir kez izin ver
+assistant.approval.device.allowSession: Bu sohbet için izin ver
+assistant.approval.device.badge: Bilgisayarınız
+assistant.approval.device.badgeHint: Bu, aracının çalıştığı yerden değil, bilgisayarınızda çalıştı.
+assistant.approval.device.deny: Reddet
+assistant.approval.device.sendFailed: Yanıtınız gönderilemedi
+assistant.approval.device.title: Bilgisayarınızda çalıştırılsın mı?
 assistant.approval.gatewayDisconnected: Hermes şu an çevrimdışı. Komut hâlâ yanıtınızı bekliyor (onay zaman aşımına kadar). Yeniden bağlanın, sonra tekrar gönderin.
 assistant.approval.jumpToApproval: Onay gerekiyor
 assistant.approval.moreOptions: Diğer onay seçenekleri
+assistant.approval.network.alwaysDescription: Site, bu profilin izin verilen sitelerine eklenir. Hermes hiçbir sohbette bu site için yeniden sormaz.
+assistant.approval.network.alwaysTitle: Bu siteye her zaman izin verilsin mi?
+assistant.approval.network.timedOut: İstek zaman aşımına uğradı — {0} erişimine izin verilmedi. Hermes'ten yeniden denemesini isteyin.
+assistant.approval.network.title: Web sitesi erişimi
 assistant.approval.openSafetySettings: Güvenlik ayarlarını aç
 assistant.approval.reconnect: Yeniden bağlan
 assistant.approval.reject: Reddet
@@ -197,6 +219,7 @@ assistant.themePicker.noPick: Seçim yok
 assistant.themePicker.themeAccent: Tema varsayılanı
 assistant.thread.attachingFile: Ekleniyor…
 assistant.thread.branchNewChat: Yeni sohbette dallandır
+assistant.thread.contentRefusedNotice: Bu iletiyi modelin güvenlik filtresi reddetti; başka bir sorgu deneyin.
 assistant.thread.copy: Kopyala
 assistant.thread.copyFullResponse: Tam yanıtı kopyala
 assistant.thread.dismissError: Hatayı kapat
@@ -205,6 +228,7 @@ assistant.thread.errorAddCredits: Kredi ekle
 assistant.thread.errorAuthKinds.api_key.body: Kayıtlı anahtar geçersiz veya iptal edilmiş. Güncelleyin, sonra mesajınızı tekrar gönderin.
 assistant.thread.errorAuthKinds.api_key.title: '{0} API anahtarınızı reddetti'
 assistant.thread.errorAuthKinds.oauth.title: '{0} tekrar oturum açın'
+assistant.thread.errorChooseCompressionModel: Sıkıştırma modeli seçin
 assistant.thread.errorChooseModel: Model seç
 assistant.thread.errorChooseModelLink: Başka bir model seç
 assistant.thread.errorCodes.SESSION_NOT_OWNED.body: Bu sohbet başka bir Hermes penceresinde ya da terminalde açık. Burada yeni bir sohbet başlatın ya da önce onu orada kapatın.
@@ -227,6 +251,8 @@ assistant.thread.errorCodes.context_overflow.body: Konuşma artık {1} bağlam p
 assistant.thread.errorCodes.context_overflow.title: Bu sohbet çok uzun
 assistant.thread.errorCodes.cron_session_read_only.body: Yalnızca o işi çalıştırır, bu yüzden mesajınız çalıştırılmadı. Göndermek için yeni bir sohbet başlatın.
 assistant.thread.errorCodes.cron_session_read_only.title: Bu sohbet bir zamanlanmış işe ait
+assistant.thread.errorCodes.data_policy_denied.body: Bu sohbette bağlı bir uygulamadan alınan bir sonuç var. {1} üzerinde {0}, verilerinizle eğitim yapabileceği için Hermes bunu göndermedi. Eğitim yapmayan bir model seçin ya da yeni bir sohbet başlatın.
+assistant.thread.errorCodes.data_policy_denied.title: Bu sohbet, verilerinizle eğitim yapmayan bir model gerektiriyor
 assistant.thread.errorCodes.disk_full.body: Hermes bu konuşmayı kaydedemedi. Yer açın, sonra yeniden deneyin.
 assistant.thread.errorCodes.disk_full.title: Diskiniz dolu
 assistant.thread.errorCodes.empty_response.body: '{0} bu mesaj için hiçbir şey döndürmedi. Biraz sonra yeniden deneyin.'
@@ -290,8 +316,11 @@ assistant.thread.errorCodes.workspace_unavailable.body: Bu sohbetin çalıştı�
 assistant.thread.errorCodes.workspace_unavailable.title: Bu sohbetin klasörü kayboldu
 assistant.thread.errorCompressConversation: Konuşmayı sıkıştır
 assistant.thread.errorCompressFailed: Konuşma sıkıştırılamadı
+assistant.thread.errorConnectProvider: Başka bir sağlayıcı kullanın
 assistant.thread.errorContinue: Devam et
 assistant.thread.errorCopyRaw: Hatayı kopyala
+assistant.thread.errorDataPolicyFreeModel.body: Bu sohbette bağlı bir uygulamadan alınan bir sonuç var ve ücretsiz modeller verilerinizle eğitim yapabilir. Eğitim yapmayan bir model kullanmak için yükseltin ya da o sonuç olmadan yeni bir sohbet başlatın.
+assistant.thread.errorDataPolicyFreeModel.title: Ücretsiz modeller bu sohbeti okuyamaz
 assistant.thread.errorDetails: Hata ayrıntılarını görüntüle
 assistant.thread.errorDetailsCopy: Ayrıntıları kopyala
 assistant.thread.errorGenericProvider: AI hizmeti
@@ -340,15 +369,20 @@ assistant.thread.errorSwitchProvider: Sağlayıcı değiştir
 assistant.thread.errorSwitchToModel: '{0} ({1}) geç'
 assistant.thread.errorToastTitle: Hermes yanıtı tamamlayamadı
 assistant.thread.errorUpdateApiKey: API anahtarını güncelle
+assistant.thread.errorUpgradePlan: Planı yükseltin
 assistant.thread.errorUseCredits: Krediyle devam etmeyi aç
 assistant.thread.errorUseCreditsFailed: Krediyle devam etme açılamadı
 assistant.thread.expandMessage: Mesajı genişlet
+assistant.thread.failedTurnRetry.action: Yeniden gönderin
+assistant.thread.failedTurnRetry.after: ' hâlâ gerçekleştirmemi istiyorsanız.'
+assistant.thread.failedTurnRetry.before: 'İsteğiniz işlenmedi. '
 assistant.thread.filesChanged: '{0} dosya değişti'
 assistant.thread.goForward: İleri git
 assistant.thread.loadingLocalModel: '{0} belleğe yükleniyor'
 assistant.thread.loadingResponse: Hermes bir yanıt yüklüyor
 assistant.thread.loadingSession: Oturum yükleniyor
 assistant.thread.moreActions: Diğer eylemler
+assistant.thread.pinPrompts: İstekleri sabitle
 assistant.thread.preparingAudio: Ses hazırlanıyor...
 assistant.thread.processingPrompt: İstem işleniyor
 assistant.thread.react: Tepki ver
@@ -356,6 +390,7 @@ assistant.thread.readAloud: Sesli oku
 assistant.thread.readAloudFailed: Sesli okuma başarısız
 assistant.thread.readAloudFullResponseHint: 'Shift+tık: tam yanıtı sesli oku'
 assistant.thread.refresh: Yenile
+assistant.thread.responseContinuing: Devam ediliyor…
 assistant.thread.responseStopped: Yanıt durduruldu
 assistant.thread.restoreBody: Bu istemden sonrası konuşmadan kaldırılır ve istem buradan yeniden çalıştırılır.
 assistant.thread.restoreCheckpoint: Kontrol noktasını geri yükle
@@ -369,6 +404,7 @@ assistant.thread.reviewChanges: İncele
 assistant.thread.scrollToBottom: Alta kaydır
 assistant.thread.sendEdited: Düzenlenen mesajı gönder
 assistant.thread.showEarlier: Önceki mesajları göster
+assistant.thread.showNewer: Daha yeni iletileri göster
 assistant.thread.stop: Durdur
 assistant.thread.stopReading: Okumayı durdur
 assistant.thread.thinking: Düşünüyor
@@ -377,6 +413,9 @@ assistant.thread.thoughtBriefly: Kısaca düşündü
 assistant.thread.thoughtFor: '{0} düşündü'
 assistant.thread.today: Bugün, {0}
 assistant.thread.turnDuration: Bu tur {0} sürdü
+assistant.thread.unpinPrompts: İsteklerin sabitlemesini kaldır
+assistant.thread.worked: Çalıştı
+assistant.thread.workedFor: '{0} süre çalıştı'
 assistant.thread.yesterday: Dün, {0}
 assistant.tool.actions.failedToOpen: Açılamadı
 assistant.tool.actions.opened: Açıldı
@@ -402,16 +441,23 @@ assistant.tool.copyUrl: URL'yi kopyala
 assistant.tool.failedCalls: '{0} araç çağrısı başarısız'
 assistant.tool.failedMany: '{0} adım başarısız'
 assistant.tool.failedOne: 1 adım başarısız
+assistant.tool.loadFullOutputFailed: Tam çıktı yüklenemedi
+assistant.tool.loadingFullOutput: Yükleniyor…
 assistant.tool.memoryWriteNoted: Bellek yazması kaydedildi
+assistant.tool.notRecordedCalls: Kaydedilmeyen {0} araç çağrısı daha
 assistant.tool.outputAlt: Araç çıktısı
 assistant.tool.prefixes.browser: Tarayıcı
 assistant.tool.prefixes.web: Web
+assistant.tool.previewSummary: Önizleme gösteriliyor ({0} toplam)
+assistant.tool.previewSummaryUnknown: Önizleme gösteriliyor
 assistant.tool.rawResponse: Ham yanıt
 assistant.tool.recoveredMany: '{0} başarısız adımdan sonra kurtarıldı'
 assistant.tool.recoveredOne: 1 başarısız adımdan sonra kurtarıldı
 assistant.tool.renderingImage: Görüntü işleniyor
 assistant.tool.resultInterrupted: Kesintiye uğradı
 assistant.tool.resultUnavailable: Sonuç yok
+assistant.tool.retryLoadFullOutput: Yeniden deneyin
+assistant.tool.showAllOutput: Tümünü göster
 assistant.tool.skillActivity.listFailed: Beceriler listelenemedi
 assistant.tool.skillActivity.listed: Beceriler listelendi
 assistant.tool.skillActivity.listing: Beceriler listeleniyor
@@ -529,6 +575,7 @@ boot.errors.reconnectNow: Şimdi yeniden bağlan
 boot.errors.restartHermes: Hermes'i yeniden başlat
 boot.errors.signInAgain: Tekrar oturum aç
 boot.failure.back: Geri
+boot.failure.browserSignInIncompleteMessage: Tarayıcıda oturum açma tamamlanmadı.
 boot.failure.bundledReinstallHint: Bu paketli kurulum uygulamadan içten kendini onaramaz — arka ucunu geri getirmek için uygulamayı yeniden kurun.
 boot.failure.cloudDownCheckPortal: Portal durumunu kontrol et
 boot.failure.cloudDownDescription: Bu ağ geçidinin bağlandığı Nous tarafından yönetilen bulut ajanı bir sunucu hatası döndürüyor. Buradan yeniden başlatılamaz — durumunu kontrol edin, yerel ağ geçidine geçin ya da destek alın.
@@ -587,6 +634,9 @@ boot.updateHold.startAnywayRefused: Hermes başlayamadan kurulumu tutan şey de�
 boot.updateHold.title: Önceki bir güncelleme Hermes'i hâlâ tutuyor
 boot.updateHold.titleUnverified: Hermes son güncellemenin bittiğini doğrulayamıyor
 boot.updateHold.unverified: Güncelleme yardımcısı şu anda Hermes kurulumuna kimin sahip olduğunu denetleyemedi. Hermes denetlemeye devam ediyor.
+boot.webapp.ready: Hermes hazır
+boot.webapp.steps.startingConnection: Bağlantı başlatılıyor
+boot.webapp.steps.startingHermes: Hermes başlatılıyor…
 butterbar.goTo: 'Bildirimi göster: {0} / {1}'
 butterbar.legal.after: .
 butterbar.legal.before: 'Hermes Agent kullanımı şu koşullara tabidir: '
@@ -605,6 +655,7 @@ catalog.back: Sonuçlara dön
 catalog.cardView: Kart görünümü
 catalog.category: Kategori
 catalog.clearFilters: Filtreleri temizle
+catalog.clearSearch: Aramayı temizle
 catalog.commands: Komutlar
 catalog.destinationChanged: Hedef değişti. Bu iletişim kutusunu kapatıp kurulum bağlantısını tekrar açın.
 catalog.developer.docs: Geliştirici Belgeleri
@@ -637,22 +688,27 @@ catalog.more: Daha fazlasını göster
 catalog.moreToExplore: Keşfedilecek daha fazlası
 catalog.moreToExploreBlurb: Kataloğun daha küçük köşeleri, hepsi tek bir yerde.
 catalog.mostStarred: En çok yıldızlı
+catalog.mostUsed: En çok kullanılanlar
 catalog.newest: En yeni
 catalog.nextSlide: Sonraki öne çıkan
+catalog.noCategoryMatches: “{0}” ile eşleşen kategori yok.
 catalog.noResults: Eşleşme yok
 catalog.pinned: İncelenen commit
 catalog.platforms: Platformlar
 catalog.previousSlide: Önceki öne çıkan
 catalog.recentlyUpdated: Son güncellenenler
 catalog.related: Buna benzer
+catalog.relevance: Uygunluk
 catalog.repository: Depo
 catalog.requires: Gereksinimler
 catalog.results: '{0} sonuç'
 catalog.retry: Yeniden dene
 catalog.screenshots: Ekran görüntüleri
+catalog.searchCategories: Kategorilerde ara
 catalog.searchPlugins: Eklentilerde ara
 catalog.searchSkills: Becerilerde ara
 catalog.seeAll: Tümünü gör
+catalog.showAllCategories: Tümünü göster ({0})
 catalog.skillsFor: '{0} için beceriler.'
 catalog.slideOf: '{1} tanesinden {0}'
 catalog.snapshotHint: Hermes kataloğundan. Göz atma asla kaynak depolarına bağlanmaz.
@@ -686,14 +742,21 @@ catalog.toolsets.themes.work.blurb: Tarayıcıyı ve masaüstünü sürün, dosy
 catalog.toolsets.themes.work.label: Göz atın, çalışın ve otomasyon yapın
 catalog.toolsets.toolCount: '{0} araç'
 catalog.tryAnother: Başka bir arama deneyin ya da filtrelerinizi temizleyin.
+catalog.updateAvailable: Güncelleme
 catalog.updatedDate: Güncelleme
+catalog.updatesAvailable: Güncellemeler · {0}
 catalog.version: Sürüm
+chatAgentChip.hideAgentName: Aracı adını gizle
+chatAgentChip.showAgentName: Aracı adını göster
 commandCenter.actionDone: bitti
 commandCenter.actionFailed: başarısız
 commandCenter.actionRunning: çalışıyor
 commandCenter.actionStartedWaiting: Eylem başladı, durum bekleniyor...
 commandCenter.actions: '{0} eylem'
+commandCenter.activeChats: Etkin sohbetler
 commandCenter.actualCost: gerçek {0}
+commandCenter.agentLabel: Aracı
+commandCenter.allAgents: Tüm aracılar
 commandCenter.appearance: Görünüm
 commandCenter.archivedChats: Arşivlenmiş sohbetler
 commandCenter.back: Geri
@@ -756,6 +819,7 @@ commandCenter.loadingUsage: Kullanım yükleniyor...
 commandCenter.logFile: Günlük dosyası
 commandCenter.logLevel: Seviye
 commandCenter.logSearchPlaceholder: Günlük satırlarında ara...
+commandCenter.logs: Günlükler
 commandCenter.maintenance.actionFailed: '{0} başlatılamadı'
 commandCenter.maintenance.actionStarted: '{0} başladı — günlük izleniyor...'
 commandCenter.maintenance.backup: Yedek oluştur
@@ -770,6 +834,8 @@ commandCenter.maintenance.curatorLastRun: Son çalıştırma {0}
 commandCenter.maintenance.curatorNeverRan: Hiç çalıştırılmadı
 commandCenter.maintenance.curatorPaused: Duraklatıldı
 commandCenter.maintenance.debugShare: Hata paylaşımı
+commandCenter.maintenance.debugShareConfirm: Hata ayıklama raporu herkese açık bir yapıştırma hizmetine yüklensin mi?
+commandCenter.maintenance.debugShareConfirmDesc: 'Her şeyin özetini halka açık bir yapıştırma hizmetine yükler: Hermes, Python ve işletim sistemi sürümleri, bağlı platform ve araç kümesi adları, yapılandırma anahtarı adları (değerler değil) ile uyarı/hata sayıları. Günlük satırları ya da ileti metni içermez. Yapıştırmalar 6 saat sonra otomatik olarak silinir; paste.rs''ye ulaşılamazsa dpaste.com yedeği bunları 1 gün herkese açık tutar ve erken silinemezler.'
 commandCenter.maintenance.debugShareDesc: Gizli bilgileri gizlenmiş rapor + günlükleri yükle, paylaşılabilir bağlantılar al (6 saatte otomatik silinir)
 commandCenter.maintenance.debugShareFailed: Hata paylaşımı başarısız
 commandCenter.maintenance.debugShareLinks: Paylaşım bağlantıları
@@ -833,6 +899,7 @@ commandCenter.pets.toggleFailed: Evcil hayvan açılamadı.
 commandCenter.pets.turnOff: Kapat
 commandCenter.pets.turnOn: Aç
 commandCenter.pinSession: Oturumu sabitle
+commandCenter.portalBilling: Faturalandırma ve krediler Portal üzerinden yönetilir
 commandCenter.projects: Projeler
 commandCenter.providerNavigate: Git
 commandCenter.providerSessions: Oturumlar
@@ -864,11 +931,15 @@ commandCenter.statApiCalls: API çağrısı
 commandCenter.statCost: Tahmini maliyet
 commandCenter.statSessions: Oturumlar
 commandCenter.statTokens: Token giriş/çıkış
+commandCenter.status: Durum
+commandCenter.thisDevice: Bu cihaz
 commandCenter.toggleBrowser: Tarayıcıyı aç/kapat
 commandCenter.topModels: Öne çıkan modeller
 commandCenter.topSkills: Öne çıkan beceriler
+commandCenter.troubleshooting: Sorun giderme
 commandCenter.unpinSession: Oturumun sabitlemesini kaldır
 commandCenter.updateHermes: Hermes'i güncelle
+commandCenter.versionLabel: Sürüm
 common.apply: Uygula
 common.back: Geri
 common.bots: Botlar
@@ -909,12 +980,20 @@ common.set: Ayarla
 common.skip: Atla
 common.tryHint: “{0}” dene
 common.update: Güncelle
+composer.addFilesOrLinks: Dosya ya da bağlantı ekle
+composer.announceListening: '{0} dinliyor'
+composer.announceTalking: '{0} konuşuyor'
 composer.attach: Ekle
 composer.attachLabel: Ekle
+composer.attachTipAdvanced: Dosyalar için @, komutlar için /
+composer.attachTipSimple: Dosyaları sürükleyin ya da yapıştırın ({0})
 composer.attachUrlDesc: Hermes sayfayı getirip bu tur için bağlam olarak dahil edecek.
 composer.attachUrlTitle: URL ekle
 composer.attachmentOnly: Yalnızca ek içeren tur
 composer.attachments: '{0} ek'
+composer.browseAllSessions: Tüm oturumlara göz atın…
+composer.cancelDictation: Dikteyi iptal et
+composer.changeModel: Modeli değiştir
 composer.commandDescs./agents: Etkin ajanları ve çalışan görevleri göster
 composer.commandDescs./approvals: Kalıcı tehlikeli komut onay modunu göster veya ayarla
 composer.commandDescs./battery: Durum çubuğunda renkli bir pil göstergesi aç/kapat
@@ -988,7 +1067,11 @@ composer.commandDescs./worktree: Yalıtılmış git çalışma ağaçlarını g�
 composer.commandDescs./yolo: YOLO'yu aç/kapat — tehlikeli komutları otomatik onayla
 composer.commonCommands: Yaygın komutlar
 composer.couldNotPreview: '{0} önizlenemedi'
+composer.dictate: Dikte et
 composer.dictating: Dikte ediliyor
+composer.dictationAdded: Dikte iletinize eklendi
+composer.dictationCanceled: Dikte iptal edildi
+composer.dictationStarted: Dikte başlatıldı
 composer.dropFiles: Eklemek için dosyaları bırakın
 composer.dropSession: Bu sohbete bağlamak için bırakın
 composer.editingInComposer: Oluşturucuda düzenleniyor
@@ -996,10 +1079,16 @@ composer.editingQueuedInComposer: Kuyruktaki tur oluşturucuda düzenleniyor
 composer.emptyTurn: Boş tur
 composer.endConversation: Sesli konuşmayı bitir
 composer.endShort: Bitir
+composer.fileAdded: '{0} eklendi'
 composer.files: Dosyalar…
+composer.filesAndPhotos: Dosyalar ve fotoğraflar
 composer.folder: Klasör…
 composer.followUpPlaceholders: '["Takip mesajı gönderin","Daha fazla bağlam ekleyin","İsteği rafine edin","Sırada ne var?","Böyle devam et","Daha ileri itin","Ayarla veya devam et"]'
 composer.helpFooter: tam paneli açar · geri tuşu kapatır
+composer.hermesListening: '{0} dinliyor…'
+composer.hermesMuted: '{0} sessize alındı'
+composer.hermesTalking: '{0} konuşuyor…'
+composer.hermesWorking: Hermes çalışıyor
 composer.hiddenQueued: Kurulum notu
 composer.hotkeyDescs.composer.cancel: açılır pencereyi kapat · çalıştırmayı iptal et
 composer.hotkeyDescs.composer.help: bu hızlı yardım (kapatmak için sil)
@@ -1011,12 +1100,15 @@ composer.hotkeyDescs.composer.slash: slash komut paleti
 composer.hotkeyDescs.keybinds.openPanel: tüm klavye kısayolları
 composer.hotkeys: Kısayollar
 composer.images: Görüntüler…
+composer.link: Bağlantı
 composer.listening: Dinliyor
 composer.lookupLoading: Aranıyor…
 composer.lookupNoMatches: Eşleşme yok.
 composer.lookupOr: veya
 composer.lookupTry: Deneyin
 composer.message: Mesaj
+composer.messageHermes: Hermes'e ileti gönder
+composer.moreOptions: Diğer seçenekler
 composer.muteMic: Mikrofonu sessize al
 composer.muted: Sessiz
 composer.newSessionPlaceholders: '["Neyi inşa ediyoruz?","Hermes''e bir görev verin","Aklınızda ne var?","İhtiyacınızı anlatın","Neye eğilmeliyiz?","İstediğinizi sorun","Bir hedefle başlayın"]'
@@ -1049,6 +1141,7 @@ composer.queueSteer: Yönlendir — canlı turu hemen yeniden yönlendir
 composer.queueStuckBody: Kuyruktaki bir tur gönderilmeyi sürekli başarısız oldu. Hâlâ kuyrukta — tekrar göndermeyi deneyin.
 composer.queueStuckTitle: Kuyruktaki mesaj gönderilmedi
 composer.queued: '{0} Kuyrukta'
+composer.queuedForRun: Sırada · bu çalıştırma bitince gönderilir
 composer.queuedPaused: '{0} Kuyrukta — duraklatıldı'
 composer.queuedTerminalSelectionExpiredBody: Bu kuyruktaki terminal seçimi artık kullanılamıyor. Satırları yeniden seçin (Ctrl/Cmd+L) ve mesajı tekrar kuyruğa alın.
 composer.readingAloud: Sesli okunuyor
@@ -1058,6 +1151,7 @@ composer.restoreImageDraft: Görüntü taslağını geri yükle
 composer.restoredDraftNotice: Gönderilmemiş mesajınız geri yüklendi
 composer.restoredDraftUndo: Geri al
 composer.send: Gönder
+composer.sessionControls: Oturum denetimleri
 composer.snippets.codeReview.description: Mevcut değişikliği regresyonlar, atlanan kenar durumları ve eksik testler açısından denetleyin.
 composer.snippets.codeReview.label: Kod incelemesi
 composer.snippets.codeReview.text: Lütfen bunu hatalar, regresyonlar ve eksik testler açısından inceleyin.
@@ -1075,10 +1169,16 @@ composer.speakingResponse: Yanıt sesli okunuyor
 composer.startVoice: Sesli konuşmayı başlat
 composer.steer: Mevcut çalıştırmayı yönlendir
 composer.stop: Durdur
+composer.stopAndSend: Durdur ve gönder
+composer.stopAnnouncement: Durduruldu
 composer.stopDictation: Dikte etmeyi durdur
 composer.stopListening: Dinlemeyi durdur ve gönder
 composer.stopShort: Durdur
 composer.stopSpeakingReplies: Yanıtları sesli okumayı durdur
+composer.switchProfileFailed: '{0} profiline geçilemedi'
+composer.switchingProfile: '{0} profiline geçiliyor…'
+composer.switchingProfileSlow: Hâlâ bağlanılıyor. Şimdi gönderdiğiniz iletiler bekleyecek ve bu aracıya gidecek.
+composer.talkToHermes: Hermes ile konuş
 composer.terminalSelectionMissingBody: Göndermeden önce terminal satırlarını yeniden seçin (Ctrl/Cmd+L) — bu çipin özgün metni yok.
 composer.terminalSelectionMissingTitle: Terminal seçimi kullanılamıyor
 composer.themeSuggestions: Masaüstü tema önerileri
@@ -1094,6 +1194,7 @@ composer.url: URL…
 composer.urlHintPre: 'Tam URL''yi ekleyin, örn. '
 composer.urlPlaceholder: https://example.com/post
 composer.voiceControls: Ses
+composer.voiceConversationEnded: Sesli konuşma sona erdi
 composer.voiceDictation: Sesli dikte
 composer.voiceEngine: Sesli sohbet motoru
 composer.voiceEngineChained: Konuşmadan metne + Hermes sesi
@@ -1102,11 +1203,16 @@ composer.voiceEngineChangeFailed: Sesli sohbet motoru değiştirilemedi
 composer.voiceEngineLive: GPT-Live (tam çift yönlü, Hermes'e devreder)
 composer.voiceEngineLiveNeedsKey: Bir OpenAI API anahtarı gerekir
 composer.voiceEngineLiveShort: GPT-Live
+composer.voiceOptions: Ses seçenekleri
+composer.voiceSettings: Ses ayarları
 composer.wakeWord: Uyandırma sözcüğü “{0}”
+composer.wakeWordHint: Başlamak için “{0}” deyin
+composer.wakeWordLabel: Uyandırma sözcüğü
 composer.wakeWordListening: 'Uyandırma sözcüğü: “{0}” — dinliyor'
 composer.wakeWordOff: 'Uyandırma sözcüğü: “{0}” — kapalı'
 composer.wakeWordPausedVoice: 'Uyandırma sözcüğü: “{0}” — sesli sohbet sırasında duraklatıldı'
 composer.wakingProfile: '{0} uyanıyor…'
+composer.willSendTo: '{0} aracına gönderilecek'
 connectorOffer.body: Gmail veya Slack gibi bağlandığınız uygulamaları hesabınızda tutmak için ücretsiz bir Nous hesabıyla oturum açın.
 connectorOffer.heading: Bağlı uygulamalarınızı koruyun
 connectors.authorizedToolsUnavailable: Yetkilendirildi. Araçlar kullanılamıyor.
@@ -1569,6 +1675,7 @@ desktop.modelSwitchFailed: Model değişimi başarısız
 desktop.modelSwitchKeepLabel: Mevcut modeli koru
 desktop.modelSwitchStaleNotice: Seçim değişti — model değişimi uygulanmadı.
 desktop.newChatsProfile: Yeni sohbetler {0} profiline kullanacak.
+desktop.nextImage: Sonraki görsel
 desktop.noClipboardImage: Panoda görüntü bulunamadı
 desktop.noProfileNamed: '“{0}” adında bir profil yok. Kullanılabilenler: {1}'
 desktop.nothingToBranch: Dallandırılacak bir şey yok
@@ -1577,6 +1684,7 @@ desktop.pasteAttachFailed: Yapıştırılan metin eklenemedi
 desktop.pastedContent: Yapıştırılan içerik
 desktop.poolSlotTimeoutBody: Bu bilgisayarın sınırı için aynı anda çok fazla bot çalışıyor. Ayarlar → Gelişmiş'te sınırı yükseltin ya da birinin bitmesini bekleyip yeniden deneyin.
 desktop.poolSlotTimeoutOpenSettings: Gelişmiş Ayarları aç
+desktop.previousImage: Önceki görsel
 desktop.profileStatus: 'Profil: {0}. Başka bir profilde sohbet başlatmak için /profile <ad> ya da "Yeni oturum" seçicisini kullanın.'
 desktop.promptFailed: İstem başarısız
 desktop.providerCredentialRequired: İlk mesajınızı göndermeden önce bir sağlayıcı kimlik bilgisi ekleyin.
@@ -1596,12 +1704,17 @@ desktop.savingImage: Görüntü kaydediliyor
 desktop.sessionBusy: Oturum meşgul
 desktop.sessionExportFailed: Oturum dışa aktarılamadı
 desktop.sessionExported: Oturum dışa aktarıldı
+desktop.sessionOpenFailed: Bu oturum açılamadı
+desktop.sessionOwnerConflictBody: Aynı kimliğe sahip başka bir sohbet zaten açık. Önce onu kapatın ya da bu sohbeti yeni bir pencerede açın.
+desktop.sessionOwnerConflictTitle: Bu sohbet açılamadı
 desktop.sessionUnavailable: Oturum kullanılamıyor
 desktop.setProfileFailed: Profil ayarlanamadı
 desktop.skillCommandsAvailable: '{0} beceri komutu kullanılabilir.'
 desktop.slashCommandIgnoredBody: Slash komutları eklerle birleştirilemez. Eki kaldırın ya da komutu ayrı gönderin.
 desktop.slashCommandIgnoredTitle: Komut gönderilmedi
+desktop.steerAttachmentsIgnoredBody: Yönlendirme ek taşıyamaz; /queue kullanın ya da turdan sonra gönderin.
 desktop.stopFailed: Durdurma başarısız
+desktop.stopRetry: Yeniden dene
 desktop.sttDisabled: Konuşmadan metne ayarlarda devre dışı.
 desktop.unarchiveFailed: Arşivden çıkarma başarısız
 desktop.unknownProfile: Bilinmeyen profil
@@ -1654,6 +1767,23 @@ firstRun.beats.name: Ad
 firstRun.beats.plugins: Eklentiler
 firstRun.beats.theme: Vurgu rengi
 firstRun.beats.tour: Tur
+firstRun.guide.appearance: Görünüm
+firstRun.guide.back: Geri
+firstRun.guide.check: Hazırlığı denetle
+firstRun.guide.checking: Denetleniyor…
+firstRun.guide.finish: Kurulumu bitir
+firstRun.guide.freeModel: Ücretsiz modeli kullan
+firstRun.guide.freeUnavailable: Ücretsiz model burada kullanılamıyor. Bir sağlayıcı bağlayın ya da daha sonra seçin.
+firstRun.guide.intro: Birkaç isteğe bağlı tercih, ardından alışılmış sohbetiniz. Kurulum hiçbir zaman bir sohbet oluşturmaz.
+firstRun.guide.model: Bir model seçin
+firstRun.guide.privacy: Kullanım ölçümlerinin paylaşılması isteğe bağlıdır.
+firstRun.guide.providerNeeded: İleti göndermeden önce bir sağlayıcı bağlayın ya da ücretsiz modeli kullanın.
+firstRun.guide.providers: Bir sağlayıcı bağlayın
+firstRun.guide.ready: Modeliniz hazır.
+firstRun.guide.resume: Kuruluma devam et
+firstRun.guide.skip: Kurulumu atla
+firstRun.guide.title: Aracınızı kurun
+firstRun.guide.upgradeRequired: Bu makinedeki Hermes'in oturumsuz kurulum için güncellenmesi gerekiyor. O makinede hermes update çalıştırın, Hermes'i yeniden başlatın ve yeniden deneyin. Sohbetleriniz değişmedi.
 firstRun.install: Kur
 firstRun.installed: Kuruldu
 firstRun.intro.greeting: Merhaba, ben Hermes.
@@ -1681,6 +1811,14 @@ firstRun.tours.full: Her şeyi göster
 firstRun.tours.quick: Hızlı tur
 firstRun.tours.skip: Atla, bir şeyler inşa edelim
 firstRun.useName: “{0}” kullan
+freePlanLimit.body: Ücretsiz kullanımınız {0} zamanında yenileniyor. Planlar ayda $20'dan başlıyor; her modelde dâhil kullanım ve bilgisayarınız kapalıyken bile çalışmaya devam eden, buluttaki Hermes sunulur.
+freePlanLimit.sendPrompt: Önceki isteği gönder
+freePlanLimit.sendWhenResets: Sıfırlandığında gönder
+freePlanLimit.sendsAt: '{0} zamanında gönderilir'
+freePlanLimit.status: Ücretsiz sınırına ulaşıldı · {0} zamanında yenileniyor
+freePlanLimit.title: Ücretsiz sınırınıza ulaştınız
+freePlanLimit.viewPlans: Planları görüntüle
+freePlanLimit.welcomeBack: Tekrar hoş geldiniz! Önceki isteğinizi göndermemi ister misiniz?
 freeTier.alreadySignedInBody: Bu Hermes zaten bir Nous hesabına oturum açtı.
 freeTier.alreadySignedInHeading: Zaten oturum açıldı.
 freeTier.begin: Başla
@@ -1737,9 +1875,46 @@ freeTier.timedOutHeading: Bu oturum açma bağlantısının süresi doldu
 freeTier.tryAgain: Yeniden dene
 freeTier.unreachableBody: Hermes sizi oturum açtırmayı bitirmek için Nous hizmetine ulaşamadı. İnternet bağlantınızı kontrol edip yeniden deneyin. Oturumunuz burada duruyor.
 freeTier.waiting: Oturum açma bekleniyor…
+gatewayAutostart.applyFailed: Arka planda çalıştırma açılamadı. Bunu daha sonra Ayarlar'dan değiştirebilirsiniz.
+gatewayAutostart.changeLater: Bunu istediğiniz zaman Ayarlar → Ağ Geçidi bölümünden değiştirebilirsiniz.
+gatewayAutostart.infoLabel: Hermes'in arka planda çalıştırılması hakkında
+gatewayAutostart.loadFailed: Arka plan ayarı okunamadı
+gatewayAutostart.saveFailed: Arka plan ayarı değiştirilemedi
+gatewayAutostart.sectionTitle: Başlatma
+gatewayAutostart.status.activeGeneric: Etkin · oturum açma hizmeti kuruldu
+gatewayAutostart.status.activeLaunchd: Etkin · macOS LaunchAgent
+gatewayAutostart.status.activeSystemd: Etkin · systemd kullanıcı hizmeti
+gatewayAutostart.status.activeWindows: Etkin · Windows oturum açma başlatması
+gatewayAutostart.status.updating: Güncelleniyor…
+gatewayAutostart.title: Oturum açıldığında Hermes arka planda çalışsın
+gatewayAutostart.tooltip: Rutinler ve telefon bağlantıları uygulamayı açmadan çalışır. Bu kapalıyken bunları kullanmak için oturum açtıktan sonra Hermes'i açın.
+gatewayAutostart.unavailable.aliasUnavailable: Windows Ayarları > Uygulamalar > Gelişmiş uygulama ayarları > Uygulama yürütme diğer adları bölümünden Hermes uygulaması yürütme diğer adını açın, sonra yeniden deneyin.
+gatewayAutostart.unavailable.container: Hermes bir kapsayıcıda çalışırken kullanılamaz.
+gatewayAutostart.unavailable.managed: Sistem yapılandırmanız bunu yönetiyor; Hermes burada değiştiremez.
+gatewayAutostart.unavailable.unsupported: Bu bilgisayar Hermes'i oturum açıldığında arka planda çalıştıramaz.
 gatewayGroupOpen.lookupFailed: Bu grup ağ geçidinde aranamadı. Yeniden deneyin.
 gatewayGroupOpen.missing: Bu ağ geçidi grubu artık yok.
 gatewayGroupOpen.opening: Ağ geçidi grubu açılıyor…
+githubPrLink.branch: Dal
+githubPrLink.privateRepo: Özel depo
+githubPrLink.stateClosed: Kapalı
+githubPrLink.stateDraft: Taslak
+githubPrLink.stateMerged: Birleştirildi
+githubPrLink.stateOpen: Açık
+inbox.emptyDesc: Bu Gelen Kutusu, bu profilin zamanlanmış işlerinin buraya gönderdiği sonuçları gösterir. İşin teslim ayarlarını ve son çalıştırmalarını Zamanlanmış işler bölümünden denetleyin.
+inbox.emptyTitle: Henüz sonuç yok
+inbox.loadFailed: Gelen kutusu yüklenemedi
+inbox.loading: Gelen kutusu yükleniyor…
+inbox.markReadFailed: Sonuç okundu olarak işaretlenemedi
+inbox.newResultsBody: Okumak için Gelen Kutusu'nu açın.
+inbox.newResultsTitle: '{0} yeni zamanlanmış iş sonucu'
+inbox.noPreview: Yanıt olmadan bitti.
+inbox.refresh: Yenile
+inbox.refreshing: Yenileniyor…
+inbox.running: Çalışıyor
+inbox.title: Gelen Kutusu
+inbox.unread: Okunmadı
+inbox.unreadCount: '{0} okunmamış'
 install.activeDesc: Bu tek seferlik bir kurulum. Hermes yükleyicisi bağımlılıkları indiriyor ve makinenizi yapılandırıyor. Sonraki başlatmalarda bu adım atlanır.
 install.applyRemote: Uygula ve yeniden bağlan
 install.authNeedsOauth: Bu ağ geçidini denetlemeden önce {0} oturum açın.
@@ -1810,6 +1985,10 @@ install.unsupportedDesc: '{0} üzerinde otomatik ilk açılış kurulumu henüz 
 install.useLocalDesc: Bu makinede zaten bir Hermes çalışma zamanı kurulu — tek tıkla başlatın. Hiçbir şey indirilmez.
 install.useLocalTitle: Bu bilgisayardaki Hermes'i kullan
 install.viewDocs: Kurulum belgelerini gör
+interfaceMode.actions.currentlyAdvanced: Şu anda Gelişmiş
+interfaceMode.actions.currentlySimple: Şu anda Basit
+interfaceMode.actions.switchToAdvanced: Gelişmiş moda geç
+interfaceMode.actions.switchToSimple: Basit moda geç
 interfaceMode.advanced.description: Geliştiriciler için. Terminal, dosyalar, farklar, durum çubuğu ve düzenler — sizin ayarlarınız.
 interfaceMode.advanced.label: Gelişmiş
 interfaceMode.hint: Hermes'in yapabileceklerini değil, gösterilenleri değiştirir.
@@ -1820,6 +1999,7 @@ interfaceMode.title: Arayüz modu
 keepAwakeOffer.action: Çalışırken uyanık tut
 keepAwakeOffer.message: Hermes bir görev çalışırken bilgisayarınızı uyanık tutabilir. Ekran yine de kapanır ve pil ile çalışırken bilgisayarınız yine uyuyabilir.
 keepAwakeOffer.title: Hermes çalışırken bilgisayarınız uyudu
+keybinds.actions.agents.new: Yeni profil (Profiller sayfası)
 keybinds.actions.appearance.toggleMode: Açık / koyu arasında geçiş yap
 keybinds.actions.composer.cancel: Açılır pencereyi kapat · çalıştırmayı iptal et
 keybinds.actions.composer.dictate: Dikteyi başlat / durdur
@@ -1843,10 +2023,12 @@ keybinds.actions.hud.snapToPointer: HUD'u imlece taşı (global, HUD açıkken)
 keybinds.actions.keybinds.openPanel: Klavye kısayollarını aç
 keybinds.actions.nav.agents: Ajanları aç
 keybinds.actions.nav.artifacts: Artefaktları aç
+keybinds.actions.nav.back: Geri git
 keybinds.actions.nav.capabilities: Becerileri aç
 keybinds.actions.nav.commandCenter: Komut merkezini aç
 keybinds.actions.nav.commandPalette: Komut paletini aç
 keybinds.actions.nav.cron: Zamanlanmış işleri aç
+keybinds.actions.nav.forward: İleri git
 keybinds.actions.nav.messaging: Mesajlaşmayı aç
 keybinds.actions.nav.profiles: Profilleri aç
 keybinds.actions.nav.settings: Ayarları aç
@@ -1948,6 +2130,19 @@ language.saveError: Dil güncellenemedi
 language.saving: Dil kaydediliyor…
 language.searchPlaceholder: Dil ara…
 language.switchTo: Dili değiştir
+linearIssueLink.assignee: Atanan
+linearIssueLink.labels: Etiketler
+linearIssueLink.priority: Öncelik
+linearIssueLink.priorityHigh: Yüksek
+linearIssueLink.priorityLow: Düşük
+linearIssueLink.priorityMedium: Orta
+linearIssueLink.priorityUrgent: Acil
+linearIssueLink.stateBacklog: Birikim
+linearIssueLink.stateCanceled: İptal edildi
+linearIssueLink.stateCompleted: Bitti
+linearIssueLink.stateStarted: Sürüyor
+linearIssueLink.stateTriage: Ön değerlendirme
+linearIssueLink.stateUnstarted: Yapılacak
 messaging.addListEntry: Bir tane daha ekle
 messaging.advanced: Gelişmiş ({0})
 messaging.appliedLive: Çalışan ağ geçidine uygulandı.
@@ -1956,11 +2151,30 @@ messaging.approvedHint: Bir sonraki mesajlarında otomatik olarak tanınır.
 messaging.approvedUser: '{0} onaylandı'
 messaging.approvedUsers: Onaylanan kullanıcılar ({0})
 messaging.approving: Onaylanıyor...
+messaging.catalog.badges.official: Resmî
+messaging.catalog.badges.verified: Doğrulandı
+messaging.catalog.disclosure: 'Açıklama:'
+messaging.catalog.install: Kur
+messaging.catalog.installFailed: '{0} kurulamadı'
+messaging.catalog.installed: '{0} kuruldu'
+messaging.catalog.installedDetail: Bağlamak için kimlik bilgilerini girin.
+messaging.catalog.installing: Kuruluyor…
+messaging.catalog.intro: '{0}, Hermes kataloğundan bir eklentidir. Kur, onu açar; sonra kimlik bilgilerini buraya girebilirsiniz.'
+messaging.catalog.lazyOff: Otomatik eklenti kurulumları kapalı (security.allow_lazy_installs); Hermes bunu buradan kurmaz.
+messaging.catalog.notInstalled: Kurulmadı
+messaging.catalog.runCommand: 'Bir terminalden kurun:'
+messaging.catalog.sectionTitle: Kurulabilir
+messaging.clearConfirmDesc: '{0} bu kayıtlı değeri yitirir. Geri yüklemek için yeniden yapıştırın.'
+messaging.clearConfirmTitle: '{0} temizlensin mi?'
 messaging.clearField: '{0} temizle'
+messaging.clearSearch: Aramayı temizle
 messaging.connectingLive: Çalışan ağ geçidi yeni kimlik bilgileriyle bağlanıyor.
 messaging.credentialsSet: Kimlik bilgileri ayarlandı
 messaging.disableAria: '{0} kapat'
 messaging.disabled: Devre dışı
+messaging.emptyBody: Başka bir arama ya da süzgeç deneyin.
+messaging.emptyQuery: “{0}” ile eşleşen platform yok.
+messaging.emptyTitle: İleti platformu bulunamadı
 messaging.enableAria: '{0} aç'
 messaging.enabled: Etkin
 messaging.failedApprove: '{0} onaylanamadı'
@@ -2027,6 +2241,8 @@ messaging.fieldCopy.WHATSAPP_ALLOWED_USERS.label: İzin verilen WhatsApp kullan�
 messaging.fieldCopy.WHATSAPP_ENABLED.help: Aşağıdaki anahtarla otomatik ayarlanır. Neyin gerekli olduğunu bilmiyorsanız ellemeyin.
 messaging.fieldCopy.WHATSAPP_ENABLED.label: WhatsApp köprüsünü aç
 messaging.fieldCopy.WHATSAPP_MODE.label: Köprü modu
+messaging.filter: Süzgeç
+messaging.filterShow: Göster
 messaging.gatewayStopped: Mesajlaşma ağ geçidi durdu
 messaging.getCredentials: Kimlik bilgilerinizi alın
 messaging.hintGatewayStopped: Bağlanmak için ağ geçidini durum çubuğundan başlatın.
@@ -2035,7 +2251,9 @@ messaging.keyCleared: '{0} temizlendi'
 messaging.listEntryPlaceholder: Bir kimlik girin
 messaging.loadFailed: Mesajlaşma platformları yüklenemedi
 messaging.loading: Mesajlaşma platformları yükleniyor...
+messaging.manage: Yönet
 messaging.needsSetup: Kurulum gerekli
+messaging.noChanges: Kaydedilecek değişiklik yok
 messaging.noTokenNeeded: Bu platformun burada bir tokena gerek yok. Yukarıdaki kurulum kılavuzunu kullanın, sonra aşağıdan açın.
 messaging.openDocs: Belgeleri aç
 messaging.openLogs: Günlükleri aç
@@ -2068,6 +2286,8 @@ messaging.relayLink.stepOpen: 1. Kodu telefonunuzla tarayın ya da botu {0} aç�
 messaging.relayLink.stepSend: '2. Bağlamak istediğiniz hesaptan bota şu mesajı gönderin:'
 messaging.relayLink.title: Takım Ağ Geçidi
 messaging.relayLink.unlink: Bağlantıyı kes
+messaging.relayLink.unlinkConfirmDesc: '{0}, yeniden bağlanana kadar {1} üzerinde Hermes''e ileti gönderemez.'
+messaging.relayLink.unlinkConfirmTitle: Bu hesap bağlantısı kesilsin mi?
 messaging.relayLink.unlinkFailed: Bu hesabın bağlantısı kesilemedi
 messaging.relayLink.waiting: Botun mesajınızı görmesi bekleniyor. Kod bir kez çalışır.
 messaging.removeListEntry: Kaldır
@@ -2091,6 +2311,9 @@ messaging.saveChanges: Değişiklikleri kaydet
 messaging.saved: Kaydedildi
 messaging.saving: Kaydediliyor...
 messaging.search: Mesajlaşmada ara...
+messaging.sections.notSetUp: Kurulmadı
+messaging.sections.setUp: Kuruldu
+messaging.setUp: Kur
 messaging.setupSaved: '{0} kurulumu kaydedildi'
 messaging.setupUpdated: '{0} kurulumu güncellendi.'
 messaging.sharedListenerUrl: 'Paylaşılan ağ geçidi dinleyicisinde sunuluyor:'
@@ -2134,8 +2357,10 @@ messaging.telegramQr.subtitle: Her iki seçenek de sizin kontrolünüzde olan bi
 messaging.telegramQr.title: Telegram botunuzu nasıl bağlayacağınızı seçin
 messaging.telegramQr.userIdPlaceholder: Telegram kullanıcı kimliği
 messaging.telegramQr.waiting: Telegram bekleniyor…
+messaging.turnOn: '{0} seçeneğini aç'
 messaging.unknown: Bilinmiyor
 messaging.unsavedChanges: Kaydedilmemiş değişiklikler
+messaging.waitingChip: '{0} bekleniyor'
 messaging.waitingSince: '{0} dk önce'
 modelAssignment.confirmAction: Onayla
 modelAssignment.confirmDetail: Yalnızca bu ödünü kabul ediyorsanız onaylayın.
@@ -2182,8 +2407,12 @@ modelPicker.title: Model değiştir
 modelPicker.today: Bugün
 modelPicker.topTier: Büyük modeller (aylık)
 modelPicker.unknown: (bilinmiyor)
+modelPicker.usageBasis: 1× = {0} fiyatı
+modelPicker.usageFree: Ücretsiz
+modelPicker.usageLessTip: '{0} modelinden her istekte planınızın kullanımından daha azını kullanır.'
 modelPicker.usageLevels.free: Ücretsiz
 modelPicker.usageLevels.top_tier: Büyük
+modelPicker.usageMultiplierTip: Her istekte {1} modeline kıyasla planınızın kullanımından yaklaşık {0}× daha fazlasını kullanır.
 modelPicker.wasPrice: önceden
 modelPicker.week: Hafta
 modelVisibility.addCustomModel: Özel model ekle
@@ -2204,6 +2433,8 @@ notifications.backendOutOfDateMessage: Hermes arka uçunuz bu masaüstü derleme
 notifications.backendOutOfDateTitle: Arka uç güncel değil
 notifications.clearAll: Tümünü temizle
 notifications.compressDeferredDone: Bağlam sıkıştırma tamamlandı
+notifications.configIssues.message: Hermes config.yaml dosyasında {0} sorun buldu. Bu ayarlar düzeltilene kadar yok sayılabilir.
+notifications.configIssues.title: config.yaml sorunları
 notifications.copyDetail: Ayrıntıyı kopyala
 notifications.copyDetailFailed: Bildirim ayrıntısı kopyalanamadı
 notifications.desktopOutOfDateMessage: Bu Hermes uygulaması bağlı olduğu arka uçtan daha eski ve düzgün çalışmayabilir. Eşleştirmek için uygulamayı güncelleyin.
@@ -2214,6 +2445,7 @@ notifications.errors.codeSkewRestartRequired: Hermes güncellendi ama hâlâ esk
 notifications.errors.diskFull: Disk dolu — biraz yer açın, sonra yeniden deneyin.
 notifications.errors.elevenLabsNeedsKey: Ses girdisi bir ElevenLabs anahtarı gerektiriyor. Ayarlar → Anahtarlar'dan bir tane ekleyin.
 notifications.errors.elevenLabsRejectedKey: ElevenLabs API anahtarınızı kabul etmedi. Ayarlar → Anahtarlar'da güncelleyip yeniden deneyin.
+notifications.errors.errorPage: Sunucu bir hata döndürdü ({0}). Yeniden deneyin.
 notifications.errors.gatewayAuthFailed: Bu Hermes artık kayıtlı oturum açmanızı kabul etmiyor. Ağ Geçitleri'ni açıp tekrar oturum açın (ya da yeni bir erişim tokenı yapıştırın), sonra yeniden deneyin.
 notifications.errors.methodNotAllowed: Hermes'in arka plan hizmeti uygulamayla aynı adımda değil, büyük olasılıkla bir güncellemeden sonra. Düzeltmek için yeniden başlatın.
 notifications.errors.microphonePermission: Mikrofon izni reddedildi.
@@ -2234,15 +2466,23 @@ notifications.mcp.needsAuthTitle: MCP sunucusu yeniden kimlik doğrulama gerekti
 notifications.mcp.signIn: Oturum aç
 notifications.mcp.view: Görüntüle
 notifications.more: '{0} bildirim daha'
+notifications.native.accessReadBody: 'Salt okunur: {0}'
+notifications.native.accessReadWriteBody: 'Okuma ve yazma: {0}'
+notifications.native.accessTitle: Klasör erişimi gerekiyor
+notifications.native.accessTitleNamed: Klasör erişimi gerekiyor — {0}
+notifications.native.allowAction: İzin ver
 notifications.native.approvalTitle: Onay gerekiyor
 notifications.native.approvalTitleNamed: Onay gerekiyor — {0}
 notifications.native.approveAction: Onayla
 notifications.native.backgroundDoneTitle: Arka plan görevi bitti
 notifications.native.backgroundFailedTitle: Arka plan görevi başarısız
 notifications.native.creditsTitle: Krediler
+notifications.native.denyAction: Reddet
 notifications.native.inputBody: Hermes yanıtınızı bekliyor.
 notifications.native.inputTitle: Girdi gerekli
 notifications.native.inputTitleNamed: Girdi gerekli — {0}
+notifications.native.networkTitle: Web sitesi erişimi gerekiyor
+notifications.native.networkTitleNamed: Web sitesi erişimi gerekiyor — {0}
 notifications.native.rejectAction: Reddet
 notifications.native.turnDoneBody: Mesaj tamamlandı.
 notifications.native.turnDoneTitle: Hermes bitti
@@ -2337,6 +2577,7 @@ onboarding.pickDifferentProvider: Farklı bir sağlayıcı seç
 onboarding.preparingInstall: Hermes kurulumu bitiriyor. İlk çalıştırmada bu genellikle bir dakikanın altında sürer.
 onboarding.price: Mtok başına {0} girdi / {1} çıktı
 onboarding.pro: Pro
+onboarding.qwenOAuthDiscontinued: 'Qwen OAuth ile oturum açma kaldırıldı. Bir terminalde şu komutu çalıştırın, API anahtarlı bir Qwen sağlayıcısı seçin, sonra geri dönüp “Oturum açtım”ı seçin:'
 onboarding.recommended: Önerilen
 onboarding.reopenAuthPage: Yetkilendirme sayfasını yeniden aç
 onboarding.reopenVerification: Doğrulama sayfasını yeniden aç
@@ -2356,6 +2597,13 @@ onboarding.update: Güncelle
 onboarding.useApiKeyInstead: API anahtarı kullan
 onboarding.verifyingCode: Kodunuz {0} ile doğrulanıyor...
 onboarding.waitingAuthorize: Yetkilendirmeniz bekleniyor...
+pageDescriptions.agent: Bu aracının neler yapabildiği, neler bildiği ve kendi başına ne zaman çalıştığı.
+pageDescriptions.behavior: Aracılarınızın sizinle nasıl konuştuğu ve sohbette neleri gösterdiği.
+pageDescriptions.library: Aracılarınızın oluşturduğu ya da kaydettiği görseller, dosyalar ve bağlantılar, hepsi tek yerde.
+pageDescriptions.mainModel: Yeni sohbetlerin başladığı model ve ne kadar derin düşündüğü.
+pageDescriptions.projectsDiscovery: Aracılarınızın bu bilgisayarda nerede çalıştığı ve Hermes'in projeler için hangi klasörlere baktığı.
+pageDescriptions.providers: Aracılarınızın çalıştığı yapay zekâ hizmetleri. Bir hesapla oturum açın ya da bir anahtar ekleyin.
+pageDescriptions.toolsKeys: Aracılarınızın web arama ya da ses gibi dış araçları kullanmasını sağlayan anahtarlar.
 preview.binaryBody: '{0} önizlemesi okunamaz metin gösterebilir.'
 preview.binaryTitle: Bu ikili bir dosya gibi görünüyor
 preview.closePane: Önizleme panelini kapat
@@ -2461,6 +2709,16 @@ preview.web.stillWorking: Hermes hâlâ çalışıyor ama henüz bir yeniden ba�
 preview.web.tryAgain: Yeniden dene
 preview.web.unknownError: bilinmeyen hata
 preview.web.unreachableDescription: Önizleme sayfasına ulaşılamadı.
+preview.web.vaultEmpty: Bu site için kayıtlı oturum yok
+preview.web.vaultFill: Kayıtlı bir oturumu doldur
+preview.web.vaultFillFailed: Oturum doldurulamadı
+preview.web.vaultFilled: '{0} dolduruldu. Formu gözden geçirin, sonra oturum açın.'
+preview.web.vaultLoadFailed: Kayıtlı oturumlar yüklenemedi
+preview.web.vaultLoading: Kayıtlı oturumlar yükleniyor…
+preview.web.vaultOpenSettings: Kimlik Bilgisi Kasası ayarlarını aç
+preview.web.vaultPageNotReady: Sayfa hâlâ yükleniyor. Bittiğinde yeniden deneyin.
+preview.web.vaultTitle: '{0} için kayıtlı oturumlar'
+preview.web.vaultUnlock: '{0} kilidini aç'
 preview.web.watchFailed: 'Önizleme dosyası izlenemedi: {0}'
 preview.web.workspaceReloading: Çalışma alanı değişti, önizleme yeniden yükleniyor
 profiles.actions: Eylemler
@@ -2558,6 +2816,8 @@ profiles.remoteOverride.plainTextOptIn: Bu bilgisayarda güvenli anahtar depolam
 profiles.remoteOverride.removeFailed: Uzak bağlantı kaldırılamadı
 profiles.remoteOverride.removedMessage: '{0} artık bu bilgisayarda çalışıyor'
 profiles.remoteOverride.removedTitle: Uzak bağlantı kaldırıldı
+profiles.remoteOverride.runHere: Bu bilgisayarda çalıştır…
+profiles.remoteOverride.sandboxed: Korumalı alanda
 profiles.remoteOverride.savedMessage: '{0} artık {1} üzerinde çalışıyor'
 profiles.remoteOverride.savedTitle: Profil bağlandı
 profiles.remoteOverride.title: '{0} uzak bir ana bilgisayara bağla'
@@ -2604,6 +2864,7 @@ profiles.title: Profiller
 profiles.unsavedChanges: Kaydedilmemiş değişiklikler
 promptNotices.compactedTurnUnavailable: Bu sohbet sıkıştırıldığında o mesaj özetlendi, bu yüzden artık geri yüklenemez veya düzenlenemez.
 promptNotices.desktopCommands.agentsEmpty: Bu sohbette etkin alt ajan ya da arka plan süreci yok.
+promptNotices.desktopCommands.backupUsage: 'kullanım: /backup export [profil] | /backup import — /backup snapshot terminalde çalışır'
 promptNotices.desktopCommands.checkpointsDisabled: Bu oturum için kontrol noktaları etkin değil (config.yaml'da checkpoints.enabled ayarlayın).
 promptNotices.desktopCommands.checkpointsEmpty: Bu çalışma dizini için henüz kontrol noktası yok.
 promptNotices.desktopCommands.checkpointsHeader: 'Kontrol noktaları (en yeniden eskiye):'
@@ -2661,6 +2922,8 @@ promptNotices.sessionCommands.steerNoActiveTurn: 'etkin tur yok — sonrakisi i�
 promptNotices.sessionCommands.steerQueued: 'yönlendirme kuyruğa alındı — sonraki araç çağrısından sonra gelir: "{0}"'
 promptNotices.sessionCommands.steerRejected: yönlendirme reddedildi — etkin tur yok, sonraki tur için kuyruğa alındı
 promptNotices.sessionCommands.steerUsage: 'kullanım: /steer <istem>'
+promptNotices.sessionCommands.titleCleared: Oturum başlığı temizlendi.
+promptNotices.sessionCommands.titleSet: 'Oturum başlığı ayarlandı: {0} (oturum başlarken sıraya alındı)'
 promptNotices.sessionCommands.undidOne: '{0} mesajı geri alındı — kaldırılan mesaj oluşturucuda'
 promptNotices.sessionCommands.undidOther: '{0} mesajı geri alındı — kaldırılan mesaj oluşturucuda'
 promptNotices.sessionCommands.undoNothing: geri alınacak bir şey yok
@@ -2676,6 +2939,7 @@ prompts.sudoCommandUnavailable: Bu ajan komutu vermedi. Konuşmada doğrulayamı
 prompts.sudoDesc: sudo parolanızı girmeden önce komutu inceleyin. Parolanız onu çalıştıran ajana gönderilir ve bu oturum için önbelleğe alınır.
 prompts.sudoInstallDesc: Hermes'in Bot Screen paketlerini (TigerVNC + Xfce) ağ geçidi ana bilgisayarına kurmak için sudo parolanıza gerek var. Yalnızca o ana bilgisayara gönderilir.
 prompts.sudoPlaceholder: sudo parolası
+prompts.sudoRequestClosed: Komut parola beklemeyi bıraktı. Yeniden çalıştırın.
 prompts.sudoSendFailed: sudo parolası gönderilemedi
 prompts.sudoTitle: Yönetici parolası
 prompts.vaultCodeConfirm: Kodu gir
@@ -2756,6 +3020,9 @@ rightSidebar.treeErrorTitle: Ağaç hatası
 rightSidebar.tryAgain: Yeniden dene
 rightSidebar.unreadableBody: Bu klasör okunamadı ({0}).
 rightSidebar.unreadableTitle: Okunamıyor
+sandbox.restarting: Korumalı alan yeniden başlatılıyor…
+sandbox.starting: Korumalı alan başlatılıyor…
+sandbox.stopping: Korumalı alan durduruluyor…
 sendDiagnostics.cancel: İptal
 sendDiagnostics.close: Kapat
 sendDiagnostics.copyLink: Bağlantıyı kopyala
@@ -2820,6 +3087,9 @@ settings.about.channel.stableConfirm: Stabile geç
 settings.about.channel.stableConfirmBody: Hermes en son yayınlanan sürüme geçer; bu, şu an çalıştırdığınız koddan daha eski olabilir. Yeni kodun yazdığı veriler doğru okunmayabilir, bu yüzden önce yedekleyin.
 settings.about.channel.stableConfirmTitle: Stabil sürümlere geçilsin mi?
 settings.about.channel.title: Güncelleme kanalı
+settings.about.prestageDesc: Hermes çalışırken uygulama güncellemelerini indirip hazırlayın; böylece yeniden başlatma saniyeler sürer.
+settings.about.prestageFailed: Arka plan güncelleme ayarı kaydedilemedi
+settings.about.prestageTitle: Güncellemeleri arka planda hazırlayın
 settings.about.updates: Güncellemeler
 settings.appearance.appActionsDesc: Ayarlar, Düzen ve HUD'un başlık çubuğunda nerede duracağı. Sağ, solda sekmeler için yer bırakır.
 settings.appearance.appActionsLeft: Sol
@@ -2903,6 +3173,11 @@ settings.appearance.reactionsDesc: iMessage tarzı emoji tepkileri — mesajlara
 settings.appearance.reactionsTitle: Mesaj Tepkileri
 settings.appearance.reasoningCollapsedDesc: Akışa dahil düşünmeyi, açana kadar genişletmeden kullanılabilir tutun.
 settings.appearance.reasoningCollapsedTitle: Düşünmeyi varsayılan olarak daralt
+settings.appearance.redesign.embedsTitle: Bağlantı önizlemeleri
+settings.appearance.redesign.introSplashTitle: Karşılama ekranı
+settings.appearance.redesign.product: Basit
+settings.appearance.redesign.toolViewDesc: Basit, ham araç verilerini gizler; Teknik, tam girdiyi/çıktıyı gösterir.
+settings.appearance.redesign.toolViewTitle: Araç çağrıları
 settings.appearance.removeTheme: Temayı kaldır
 settings.appearance.resumeLastSessionDesc: Etkinleştirildiğinde, uygulama soğuk başlatmada en son sohbetinizi yeniden açar. Her zaman yeni bir sohbetle başlamak için kapatın.
 settings.appearance.resumeLastSessionTitle: Açılışta Son Sohbeti Yeniden Aç
@@ -2961,6 +3236,58 @@ settings.appearance.userBubbleDesc: Kendi mesajlarınızın ne kadar görünür 
 settings.appearance.userBubbleTitle: Mesaj Balonu
 settings.appearance.vibeHeartsDesc: Teşekkür ettiğinizde, ily, good bot dediğinizde veya bir kalp gönderdiğinizde yüzen kalpler. Yukarıdaki Mesaj Tepkilerinden ayrıdır.
 settings.appearance.vibeHeartsTitle: Vibe Kalpleri
+settings.backup.acknowledge: Bunun {0} yerine geçeceğini anlıyorum
+settings.backup.backup: Yedekle
+settings.backup.backupCommand: Bu aracıyı yedekle
+settings.backup.backupFailed: Yedekleme tamamlanmadı
+settings.backup.backupHelp: 'Her şey tek dosyada: her profil, ayarlar, bellek, beceriler, zamanlamalar, sohbet geçmişi ve anahtarlar. Gizli tutun.'
+settings.backup.backupKept: '{0} konumunda aracıda saklandı'
+settings.backup.backupRunning: Yedekleniyor…
+settings.backup.backupSaved: Kaydedildi.
+settings.backup.backupTitle: Bu aracıyı yedekle
+settings.backup.botNote: İleti botları (Telegram, Discord…) {0} üzerinde kapalı olarak gelir; böylece bu bilgisayar yanıt vermeye devam eder. Hazır olduğunuzda İleti sayfasında değiştirin.
+settings.backup.botsOff: '{0}, {1} üzerinde kapalı olarak geldi. Hazır olduğunuzda İleti sayfasında değiştirin: burada kapalı, orada açık.'
+settings.backup.cancel: İptal et
+settings.backup.chooseAgent: Değiştirilecek bulut aracısını seçin
+settings.backup.confirmTitle: '{0}, bu aracıyla değiştirilsin mi?'
+settings.backup.doneHelp: '{0} artık bu aracı.'
+settings.backup.doneTitle: Aktarıldı
+settings.backup.down: Çevrim dışı
+settings.backup.errorTitle: Aktarım durdu
+settings.backup.gatewayDown: Dosyalar geldi ama {0} yeniden başlamadı; botları ve zamanlanmış işleri çalışmıyor. Hermes Cloud portalından yeniden başlatın ya da üzerinde `hermes gateway start` çalıştırın.
+settings.backup.intro: Bu aracıyı bir dosyaya kaydedin ya da bir Hermes Cloud aracısına taşıyın.
+settings.backup.keepsTitle: Bulut aracısı şunları korur
+settings.backup.newAgentHelp: Nous Portal'da bir tane oluşturun, sonra buraya dönün.
+settings.backup.newAgentTitle: Yeni bulut aracısı
+settings.backup.noAgentsHelp: Nous Portal'da bir tane oluşturun, sonra buraya dönün.
+settings.backup.noAgentsTitle: Henüz bulut aracısı yok
+settings.backup.openAgent: Aracıyı aç
+settings.backup.openPortal: Portalı aç
+settings.backup.openProviders: Sağlayıcıları aç
+settings.backup.partialHelp: '{0} kısmen değiştirilmiş olabilir. Geri al, aktarım öncesindeki hâline döndürür.'
+settings.backup.pickOrg: Bir ekip seçin
+settings.backup.provisioning: Kuruluyor…
+settings.backup.replace: '{0} aracısını değiştir'
+settings.backup.replacesTitle: Bulut aracısında değiştirilenler
+settings.backup.retry: Yeniden dene
+settings.backup.routinesPaused: '{0} zamanlanmış iş, {1} üzerinde duraklatılmış olarak geldi; böylece her biri yalnızca burada çalışır. Hazır olduğunuzda Zamanlanmış işler sayfasında taşıyın: burada duraklatın, orada sürdürün.'
+settings.backup.signIn: Oturum aç
+settings.backup.signInHelp: Bulut aracılarınızın ait olduğu Nous hesabını kullanın.
+settings.backup.signInTitle: Hermes Cloud'da oturum açın
+settings.backup.signInWebappHelp: Ayarlar ▸ Sağlayıcılar altında Nous Portal'da oturum açın, sonra buraya dönün.
+settings.backup.startAgain: Baştan başlat
+settings.backup.stepBackup: Bu aracı yedekleniyor
+settings.backup.stepRestore: '{0} üzerinde geri yükleniyor'
+settings.backup.stepUpload: Yükleniyor
+settings.backup.transferCommand: Hermes Cloud'a aktar
+settings.backup.transferHelp: Bir Hermes Cloud aracısını bununla değiştirin. Bu bilgisayarda hiçbir şey değişmez.
+settings.backup.transferTitle: Hermes Cloud'a aktar
+settings.backup.unavailableHere: 'Bu aracı için kullanılamaz: ayarları, makinesindeki bir ayar dosyası yerine uzak yapılandırmada durur ve yedekleme ile aktarım o dosyayı kopyalar.'
+settings.backup.undo: Geri al
+settings.backup.undoNote: Önce {0} için bir yedek alınır; böylece geri alabilirsiniz.
+settings.backup.undoing: Geri alınıyor…
+settings.backup.undoneHelp: '{0} eski hâline döndü.'
+settings.backup.undoneTitle: Geri alındı
 settings.billing.amountValidation.decimal: '{0}: en fazla 2 ondalık basamaklı bir dolar tutarı girin.'
 settings.billing.amountValidation.greaterThanThreshold: Yükleme hedefi tutarı eşikten büyük olmalıdır.
 settings.billing.amountValidation.maximum: '{0}: en çok {1} olmalıdır.'
@@ -2984,6 +3311,7 @@ settings.billing.buyCredits.added: '{0} eklendi. Bakiye yenileniyor.'
 settings.billing.buyCredits.buyButton: Satın al
 settings.billing.buyCredits.customAmount: Özel kredi tutarı
 settings.billing.buyCredits.openPortal: Portalı aç
+settings.billing.buyCredits.portalAction: Kredi satın al
 settings.billing.buyCredits.processing: İşleniyor… gerçekleşme denetleniyor
 settings.billing.buyCredits.retry: Yeniden dene
 settings.billing.buyCredits.title: Hemen kredi satın al
@@ -3102,6 +3430,8 @@ settings.billing.state.notice.noCard.title: Kayıtlı ödeme yöntemi yok
 settings.billing.state.notice.openPortal: Portalı aç ↗
 settings.billing.state.paymentMethod.addAction: Ödeme yöntemi ekle
 settings.billing.state.paymentMethod.description: Ek krediler ve abonelik yenilemeleri için kullanılan kartı yönetin.
+settings.billing.state.paymentMethod.manageAction: Yönet
+settings.billing.state.paymentMethod.managePaymentMethodAction: Ödeme yöntemini yönet
 settings.billing.state.paymentMethod.provenance.autoRefill: otomatik yükleme kartı
 settings.billing.state.paymentMethod.provenance.customerDefault: müşteri varsayılanı
 settings.billing.state.paymentMethod.provenance.subPin: abonelik kartı
@@ -3167,6 +3497,8 @@ settings.config.attachmentSizeUnit: MB
 settings.config.autosaveFailed: Otomatik kaydetme başarısız
 settings.config.builtinOnly: Yalnızca yerleşik
 settings.config.commaSeparated: virgülle ayrılmış değerler
+settings.config.desktopReadAloudDesc: Masaüstünde biten her yanıtı seslendirin. Oluşturucudaki düğmeyle aynı anahtardır; her açık pencereye uygulanır ve kapatmak bir yanıtı cümlenin ortasında durdurur. Aşağıdaki “Yanıtları Sesli Oku”, iletiler ve CLI içindir.
+settings.config.desktopReadAloudTitle: Bu uygulamada yanıtları sesli okuyun
 settings.config.disableF12Desc: F12'nin Geliştirici Araçları'nı açmasını engelleyin. Ctrl+Shift+I (Mac'te Cmd+Opt+I) hâlâ çalışır.
 settings.config.disableF12Title: F12 DevTools'u devre dışı bırak
 settings.config.emptyDesc: Bu bölümde ayarlanabilir ayar yok.
@@ -3244,10 +3576,13 @@ settings.connections.testFailed: Bağlantı denetimi başarısız
 settings.connections.testOk: Ulaşılabiliyor
 settings.connections.title: Kayıtlı ağ geçitleri
 settings.connections.updateAll: Tüm örnekleri güncelle
+settings.connections.updateAllConfirmDesc: Hermes, bunların her birinde güncellenip yeniden başlar. Bunlarda çalışan turlar, geri gelene kadar durur.
+settings.connections.updateAllConfirmTitle: Hermes her yerde güncellensin mi?
 settings.connections.updateAllDone: Güncellemeler gönderildi
 settings.connections.updateAllFailed: Güncelleme yaymı başarısız
 settings.connections.updateAllRunning: Tüm örnekler güncelleniyor…
 settings.connections.updateSkippedCloud: Hermes Cloud tarafından yönetiliyor
+settings.connections.updateSkippedTargetChanged: 'Güncellenmedi: onayladığınızdan farklı bir adresi gösteriyor'
 settings.connections.urlTitle: Ağ geçidi URL'si
 settings.credentials.couldNotSave: Kimlik bilgisi kaydedilemedi.
 settings.credentials.enterValueFirst: Önce bir değer girin.
@@ -3467,12 +3802,16 @@ settings.gateway.authTitle: Kimlik doğrulama
 settings.gateway.cloudActive: Bu pencerede etkin
 settings.gateway.cloudAgentProvisioning: Hazırlanıyor…
 settings.gateway.cloudAgentsTitle: Ajanlarınız
+settings.gateway.cloudBrowserPendingDesc: Varsayılan tarayıcınızda bir Hermes Cloud oturum açma sayfası açık.
+settings.gateway.cloudBrowserPendingTitle: Oturum açmayı tarayıcınızda tamamlayın
+settings.gateway.cloudCancelSignIn: Oturum açmayı iptal et
 settings.gateway.cloudConnect: Bağlan
 settings.gateway.cloudConnectFailed: Bu ajana bağlanılamadı
 settings.gateway.cloudConnectedPill: Bağlandı
 settings.gateway.cloudConnectedTitle: Bağlandı
 settings.gateway.cloudConnectedTo: '{0} bağlandı.'
 settings.gateway.cloudConnecting: Bağlanıyor…
+settings.gateway.cloudCopySignInLink: Oturum açma bağlantısını kopyala
 settings.gateway.cloudDesc: Hermes Cloud'a bir kez oturum açın ve hesabınızdaki ajanlardan birini seçin — yapıştırılacak URL yok.
 settings.gateway.cloudDiscoverFailed: Hermes Cloud ajanlarınız yüklenemedi
 settings.gateway.cloudLoadingAgents: Ajanlarınız yükleniyor…
@@ -3489,6 +3828,8 @@ settings.gateway.cloudSavedDesc: Varsayılanınızı değiştirmeden kaydedilmi�
 settings.gateway.cloudSavedTitle: Kaydedilen Bulut ağ geçitleri
 settings.gateway.cloudSignIn: Hermes Cloud'a oturum aç
 settings.gateway.cloudSignInFailed: Hermes Cloud oturum açması başarısız
+settings.gateway.cloudSignInLinkCopied: Oturum açma bağlantısı kopyalandı
+settings.gateway.cloudSignInLinkCopiedMessage: Oturum açmaya devam etmek için tarayıcınıza yapıştırın.
 settings.gateway.cloudSignInTitle: Hermes Cloud
 settings.gateway.cloudSignedIn: Hermes Cloud'a oturum açıldı
 settings.gateway.cloudSignedInDesc: Oturum açtınız. Aşağıdan bir ajan seçin; oturum otomatik olarak yenilenir.
@@ -3590,6 +3931,17 @@ settings.gateway.tokenDesc: REST ve WebSocket erişimi için kullanılan panelli
 settings.gateway.tokenTitle: Oturum tokenı
 settings.gateway.unavailableDesc: Bağlantı ayarları yalnızca onu çalıştıran bilgisayardaki Hermes Desktop uygulamasından değiştirilebilir.
 settings.gateway.unavailableTitle: Ağ geçidi ayarları kullanılamıyor
+settings.gateway.userDevice.computerUseOff: Bilgisayar kullanımı bu bilgisayara kurulmamış.
+settings.gateway.userDevice.computerUseOn: Bilgisayar kullanımı kullanılabilir.
+settings.gateway.userDevice.description: Hermes Cloud gibi başka yerde çalışan aracıların bu bilgisayarda komut çalıştırmasına, dosya okuyup düzenlemesine ve uygulamaları kullanmasına izin verin. Hermes'in komut onayları yine de geçerlidir.
+settings.gateway.userDevice.failed: Bu ayar değiştirilemedi
+settings.gateway.userDevice.modes.always: Her zaman izin ver
+settings.gateway.userDevice.modes.ask: Her seferinde sor
+settings.gateway.userDevice.modes.off: Kapalı
+settings.gateway.userDevice.noGitBash: Burada komut çalıştırmak için Git for Windows gerekir. git-scm.com adresinden kurun, sonra Hermes'i yeniden başlatın.
+settings.gateway.userDevice.section: Bilgisayarınız
+settings.gateway.userDevice.status: '{0} · {1}'
+settings.gateway.userDevice.title: Bu bilgisayarda çalıştırma
 settings.gateway.webAccess.failed: Web erişimi değiştirilemedi
 settings.gateway.webAccess.intro: Telefonunuzdan ya da başka bir bilgisayardan Hermes'i bu bilgisayarda Nous hesabınızla oturum açmış olarak açın. Kim oturum açarsa, o bu bilgisayarda komut çalıştırabilir.
 settings.gateway.webAccess.lanUnencrypted: 'Bağlantı şifrelenmemiş: bu ağdaki diğerleri gönderdiğiniz ve aldıklarınızı okuyabilir.'
@@ -3597,6 +3949,8 @@ settings.gateway.webAccess.modeLan: Bu ağ
 settings.gateway.webAccess.modeLanDetail: Wi-Fiınızdaki cihazlar {0} açar. Yalnızca güvendiğiniz bir ağda kullanın.
 settings.gateway.webAccess.modePublic: Kendi URL'im
 settings.gateway.webAccess.modePublicDetail: Tailscale Serve ya da bir tünel gibi zaten çalıştırdığınız ve http://127.0.0.1:{0} yönlendiren bir HTTPS adresi.
+settings.gateway.webAccess.multiAccount: '{0} üzerinden oturum açmak birden çok hesabın girmesine izin verebilir. Oturum açan herkes, aynı sohbetler, bellek, aracı ve terminal ile sizin gibi davranır. Her kişiye kendi profilini ya da Hermes kurulumunu verin.'
+settings.gateway.webAccess.multiAccountDocs: Her Hermes için bir sahip
 settings.gateway.webAccess.needsNous: Önce Sağlayıcılar altında Nous hesabınıza oturum açın.
 settings.gateway.webAccess.noLan: Bu bilgisayarın diğer cihazların ulaşabileceği bir ağ adresi yok.
 settings.gateway.webAccess.notRunningDetail: Başka bir cihazdan Hermes'i açmak için başlatın.
@@ -3628,6 +3982,11 @@ settings.gateway.webAccess.unavailable: Kullanılamıyor
 settings.gateway.webAccess.unavailableDetail: 'Ağ geçidi web uygulamasını sunamadı: {0}'
 settings.gateway.webappHostDesc: Webapp her zaman onu sunan Hermes ana bilgisayarını kullanır. Ağ geçidi değiştirmek için Hermes Cloud'a oturum açın veya kayıtlı bağlantıları yönetmek için Hermes Desktop uygulamasını kullanın.
 settings.gateway.webappHostTitle: Hermes ana bilgisayarı
+settings.gateway.webappOauthPaste.description: Oturum açma sekmesi yüklenmeyen bir adreste bittiyse (bu tarayıcı ağ geçidinin makinesinde değil), o adresi buraya yapıştırın.
+settings.gateway.webappOauthPaste.failed: Oturum açma tamamlanamadı
+settings.gateway.webappOauthPaste.finish: Bitir
+settings.gateway.webappOauthPaste.placeholder: http://127.0.0.1:…/webapp/gateway-connections/oauth/callback?…
+settings.gateway.webappOauthPaste.title: Oturum açmayı bitirin
 settings.hudModifier.description: Mac'te ⌘ + Option veya Windows/Linux'ta Ctrl + Alt tuşlarına dokunup bırakın; HUD her uygulamadan öne gelir. Varsayılan olarak kapalıdır; yalnızca bu cihaza uygulanır.
 settings.hudModifier.missingHelper: Bu Hermes kurulumunda HUD hareket yardımcısı eksik. Hermes'i güncelleyin veya yeniden kurun, sonra yeniden deneyin.
 settings.hudModifier.permission: Sistem Ayarları → Gizlilik ve Güvenlik → Girdi İzleme'de Hermes'e izin verin, sonra yeniden deneyin. Bu hareket tuş vuruşlarını kaydetmez veya ekranınızı yakalar.
@@ -3635,8 +3994,16 @@ settings.hudModifier.title: HUD'u çağırmak için dokunun
 settings.hudModifier.unavailable: HUD hareket yardımcısı başlatılamadı veya beklenmedik şekilde durdu. Yeniden deneyin veya Hermes'i yeniden başlatın. HUD kısayolu Hermes içinde hâlâ çalışır.
 settings.hudModifier.unsupportedSession: Bu masaüstü oturumu global değiştirici dokunuşlarını desteklemiyor. Linux için X11 gerekir; Wayland desteklenmiyor.
 settings.importConfig: Yapılandırmayı içe aktar
+settings.keys.add: Ekle
+settings.keys.addCustomKey: Özel anahtar ekle
+settings.keys.customHint: Hermes'in kendisinin tanımlamadığı .env ortam değişkenleri. Bunları beceriler, betikler, MCP sunucuları ya da kendi araçlarınız için kullanın.
+settings.keys.customKeyExists: Bu adda bir değişken zaten var.
+settings.keys.customKeyName: Değişken adı
+settings.keys.customKeyNamePlaceholder: örn. BENIM_SERVISIM_API_KEY
+settings.keys.customTitle: Özel Anahtarlar
 settings.keys.empty: Bu kategoride henüz yapılandırılmış bir şey yok.
 settings.keys.failedLoad: API anahtarları yüklenemedi
+settings.keys.invalidKeyName: Yalnızca harfler, rakamlar ve alt çizgiler kullanın (harf ya da alt çizgiyle başlamalıdır).
 settings.keys.loading: API anahtarları ve kimlik bilgileri yükleniyor...
 settings.localModels.activateDoneToast: Yeni sohbetler {0} kullanıyor.
 settings.localModels.activateFailed: '{0} geçilemedi'
@@ -3747,6 +4114,7 @@ settings.localModels.upToDateDetail: llama.cpp {0} ({1}) çalışıyor.
 settings.localModels.upToDateTitle: Motor güncel
 settings.localModels.updateAction: Motoru güncelle
 settings.localModels.updateDetail: Daha yeni bir llama.cpp derlemesi ({0}) kurulmaya hazır — siz {1} kullanıyorsunuz. Modeller indirme sırasında çalışmaya devam eder.
+settings.localModels.updateSameBuildDetail: Hermes artık çalışması için gereken dosyalarla birlikte llama.cpp {0} paketliyor. Güncelleme, motoru yeniden indirir; modeller indirme sırasında çalışmaya devam eder.
 settings.localModels.updateTitle: Motor güncellemesi var
 settings.localModels.updating: Motor güncelleniyor…
 settings.localModels.useAction: Kullan
@@ -3861,6 +4229,8 @@ settings.model.moaDefault: 'Varsayılan:'
 settings.model.moaDescription: Ajanlar Karışımı sağlayıcısı altında model olarak görünen adlandırılmış ön ayarlar yapılandırın. Toplayıcı, işleyen modeldir — aracın her adımını çalıştırır ve çalışmanın maliyetinin neredeyse tamamı onun sağlayıcısına faturalandırılır. Referanslar varsayılan olarak her kullanıcı turu bir kez tavsiye eder.
 settings.model.moaEnabled: Etkin
 settings.model.moaNewPresetPlaceholder: yeni ön ayar
+settings.model.moaNotConnected: Bağlanmadı
+settings.model.moaOpenProviders: Sağlayıcıları aç
 settings.model.moaPreset: Ön ayar
 settings.model.moaReferenceHint: varsayılan olarak her tur bir kez tavsiye eder
 settings.model.moaReferenceTitle: Referans {0}
@@ -3909,7 +4279,17 @@ settings.model.subagents.routing.blockedNotLoaded: Hermes Gelişmiş Devri yükl
 settings.model.subagents.routing.blockedPill: Çalışmıyor
 settings.model.subagents.routing.blockedUnavailable: '{0} burada çalışana kadar alt ajanlar başlamaz. Eklentisi bunu yapamadığını bildiriyor.'
 settings.model.subagents.routing.blockedUnregistered: “{0}” sağlayan bir eklenti kurulup açılana kadar alt ajanlar başlamaz.
+settings.model.subagents.routing.contextExtended: Genişletilmiş ({0})
+settings.model.subagents.routing.contextHint: Yalnızca bu yönlendirme için daha büyük bir bağlam penceresi; tur başına planınızdan daha fazlasını kullanır.
+settings.model.subagents.routing.contextLabel: Bağlam
+settings.model.subagents.routing.contextStandard: Standart
 settings.model.subagents.routing.createRoute: Rota ekle
+settings.model.subagents.routing.daybreakHint: Yalnızca bu yönlendirme için azaltılmış koruma önlemleriyle OpenAI güvenilir erişimi.
+settings.model.subagents.routing.daybreakLabel: Daybreak
+settings.model.subagents.routing.daybreakNeedsPlugin: Gelişmiş Delege Etme eklentiniz Daybreak yönlendirmelerini henüz çalıştırmıyor. Güncelleyin ya da bunu kapatın.
+settings.model.subagents.routing.daybreakOff: Kapalı
+settings.model.subagents.routing.daybreakOn: Açık
+settings.model.subagents.routing.daybreakUnlisted: Bu model hesabınızda Daybreak için listelenmiyor. Kapatın ya da başka bir model seçin.
 settings.model.subagents.routing.defaultBadge: Varsayılan
 settings.model.subagents.routing.deleteConfirmAction: Rotayı sil
 settings.model.subagents.routing.deleteConfirmBody: Alt ajanlar artık onu seçemez.
@@ -4005,9 +4385,12 @@ settings.model.tasks.voice_chat.label: Sesli sohbet
 settings.nav.about: Hakkında
 settings.nav.apiKeys: Araçlar ve Anahtarlar
 settings.nav.archivedChats: Arşivlenmiş Sohbetler
+settings.nav.backup: Yedekleme ve Aktarım
+settings.nav.backupOnly: Yedekleme
 settings.nav.billing: Faturalandırma
 settings.nav.gateway: Ağ Geçitleri
 settings.nav.keybinds: Klavye Kısayolları
+settings.nav.keysCustom: Özel
 settings.nav.keysSettings: Ayarlar
 settings.nav.keysTools: Araçlar
 settings.nav.mcp: MCP
@@ -4019,6 +4402,8 @@ settings.nav.providerCustomEndpoints: Özel Uç Noktalar
 settings.nav.providerLocalModels: Yerel Modeller
 settings.nav.providers: Sağlayıcılar
 settings.nav.sessions: Oturumlar
+settings.nav.system: Sistem
+settings.nav.usage: Kullanım
 settings.nav.vault: Parolalar ve Girişler
 settings.notifications.browserPermission.allow: İzin ver
 settings.notifications.browserPermission.states.default: Sekme arka plandayken bu tarayıcıdan gelen uyarıları göster. İzin verene kadar yalnızca sekme başlığı yanıp söner.
@@ -4040,6 +4425,8 @@ settings.notifications.kinds.backgroundDone.description: Arka plana alınan bir 
 settings.notifications.kinds.backgroundDone.label: Arka plan görevi bitti
 settings.notifications.kinds.credits.description: Kredi erişimi duraklatıldı ya da geri yüklendi.
 settings.notifications.kinds.credits.label: Kredi uyarıları
+settings.notifications.kinds.inbox.description: Zamanlanmış bir iş bitti ve sonucu Gelen Kutusu'nda.
+settings.notifications.kinds.inbox.label: Zamanlanmış iş sonuçları
 settings.notifications.kinds.input.description: Hermes bir soru sordu ya da bir parola ya da gizli bilgi gerekiyor.
 settings.notifications.kinds.input.label: Girdi gerekli
 settings.notifications.kinds.plugin.description: Bir masaüstü eklentisi Hermes arka plandayken bildirim gönderdi.
@@ -4050,12 +4437,43 @@ settings.notifications.kinds.turnError.description: Arka plan turlarındaki hata
 settings.notifications.kinds.turnError.label: Tur başarısız
 settings.notifications.muteSoundsDesc: Otomatik tamamlanma, uyandırma sözcüğü ve düşünme işaretlerini, dokunsal geri bildirimi ve İS bildirim seslerini sessize alır. Ses önizlemeleri ve sözlü yanıtlar hâlâ çalar.
 settings.notifications.muteSoundsTitle: Arayüz seslerini sessize al
+settings.notifications.phonePresence.description: Bu pencerenin burada olduğunuza ilişkin Hermes'e söyledikleri. Bir telefon bildirimi eklentisi bunlarla ne yapılacağına karar verir.
+settings.notifications.phonePresence.disconnected: Bağlanmadı.
+settings.notifications.phonePresence.title: Telefon bildirimleri için bu bilgisayar
+settings.notifications.phonePresence.unsupported: Telefon bildirimleri bu arka uçtaki etkinlikten etkilenmez.
+settings.notifications.phonePresence.watchingComputer: Bu pencerede bir konuşma açıkken Hermes'e bu bilgisayarı en son ne zaman kullandığınız söylenir. Son giriş {0} önce.
+settings.notifications.phonePresence.watchingWindow: Bu pencerede bir konuşma açıkken Hermes'e bu pencereyi en son ne zaman kullandığınız söylenir. Son giriş {0} önce.
+settings.notifications.phonePresence.watchingWindowNoInput: Bu pencerede bir konuşma açıkken Hermes'e bu pencereyi en son ne zaman kullandığınız söylenir. Henüz giriş görülmedi.
 settings.notifications.test: Deneme bildirimi gönder
 settings.notifications.testBody: Bildirimler çalışıyor.
 settings.notifications.testSent: Deneme gönderildi. Hiçbir şey görünmüyorsa İS bildirim izinlerinizi ve Odak/Rahatsız Etmeyin modunu kontrol edin.
 settings.notifications.testTitle: Hermes
 settings.notifications.testUnsupported: Bu sistem yerel bildirimleri desteklemiyor.
 settings.notifications.title: Bildirimler
+settings.personalities.cancel: İptal et
+settings.personalities.create: Oluştur
+settings.personalities.createTitle: Yeni kişilik
+settings.personalities.custom: Özel…
+settings.personalities.delete: Sil
+settings.personalities.deleteDescription: Seçili ise yeni sohbetler kişiliksiz duruma döner.
+settings.personalities.deleteTitle: '{0} kişiliği silinsin mi?'
+settings.personalities.deleteUnsupported: 'Bu aracı kişilikleri buradan silemez: Hermes''i daha eski ya da yapılandırmasını bir paket yöneticisi yönetiyor. Kaydı, yapılandırmasının tutulduğu yerden kaldırın.'
+settings.personalities.description: Açıklama
+settings.personalities.descriptionPlaceholder: Kişilik listelerinde görünen kısa bir not
+settings.personalities.dialogDescription: Bu ayarların uygulandığı aracıya kaydedilir. Seçiliyken yeni sohbetler bunu kullanır.
+settings.personalities.edit: Düzenle
+settings.personalities.editTitle: '{0} kişiliğini düzenle'
+settings.personalities.errors.nameInvalid: 'Tek sözcük kullanın: harfler, rakamlar, - ya da _.'
+settings.personalities.errors.nameRequired: Bir ad girin.
+settings.personalities.errors.nameTaken: Bu adda bir kişilik zaten var.
+settings.personalities.errors.promptRequired: Bir sistem isteği girin.
+settings.personalities.name: Ad
+settings.personalities.nameHint: 'Tek sözcük: harfler, rakamlar, - ya da _. Her sohbette /personality ile geçin.'
+settings.personalities.namePlaceholder: örn. sair
+settings.personalities.optional: istek üzerine
+settings.personalities.save: Kaydet
+settings.personalities.systemPrompt: Sistem isteği
+settings.personalities.systemPromptPlaceholder: Hermes'in nasıl konuşması ve davranması gerektiğini açıklayın.
 settings.pluginPages.agentSettings: Ajan ayarları
 settings.pluginPages.blurb: Kurulu eklentilerin eklediği seçenekler. Her eklenti kendi sayfasını alır ve bazıları onun altında alt sayfalar ekler.
 settings.pluginPages.empty: Henüz hiçbir eklentinin ayarı yok.
@@ -4108,6 +4526,7 @@ settings.plugins.installModal.repoPlaceholder: https://github.com/owner/repo
 settings.plugins.installModal.reviewRepository: Depoyu incele
 settings.plugins.installModal.reviewedByNous: Nous tarafından incelendi.
 settings.plugins.installModal.reviewedPin: İncelenen sabit {0}
+settings.plugins.installModal.runInBackground: Arka planda çalıştır
 settings.plugins.installModal.securityIntro: Yalnızca güvendiğiniz kaynaklardan kurun — nein ekleneceğini görmek istiyorsanız aşağıdaki depoyu inceleyin.
 settings.plugins.installModal.selectComponent: Kurmak için en az bir bileşen seçin.
 settings.plugins.installModal.serverNotConnected: 'MCP sunucusu {0} bağlı değil: {1}'
@@ -4135,6 +4554,8 @@ settings.providers.connectAccount: Bir hesap bağla
 settings.providers.connectAnother: Başka bir sağlayıcı bağla
 settings.providers.connected: Bağlandı
 settings.providers.disconnect: Bağlantıyı kes
+settings.providers.disconnectAccount: Hesap bağlantısını kes
+settings.providers.disconnectConfirm: Bu, Hermes'in sağlayıcıyla erişimini iptal eder ve bu cihazdaki kimlik bilgilerini kaldırır.
 settings.providers.disconnectInTerminal: Bağlantıyı kes (terminalde kaldırma komutunu çalıştırır)
 settings.providers.failedRemove: '{0} kaldırılamadı'
 settings.providers.haveApiKey: Bunun yerine API anahtarınız var mı?
@@ -4142,6 +4563,7 @@ settings.providers.intro: Bir abonelikle oturum açın — kopyalanacak API anah
 settings.providers.loading: Sağlayıcılar yükleniyor...
 settings.providers.localEndpoint.description: Hermes'i herhangi bir OpenAI uyumlu uç noktaya (Zyphra, vLLM, llama.cpp, Ollama, vb.) yönlendirin.
 settings.providers.localEndpoint.title: Yerel / özel uç nokta
+settings.providers.manageConnections: Bağlı uygulamaları yönet
 settings.providers.noKeysMatch: Aramanızla eşleşen sağlayıcı yok.
 settings.providers.noProviderKeys: Kullanılabilir sağlayıcı API anahtarı yok.
 settings.providers.otherProviders: Diğer sağlayıcılar
@@ -4152,7 +4574,12 @@ settings.providers.removeTerminalConfirm: '{0} bağlantısı kesilsin mi? Kimlik
 settings.providers.removeTerminalRunning: '{0} bağlantısı terminalde kesiliyor…'
 settings.providers.removedMessage: '{0} kaldırıldı.'
 settings.providers.removedTitle: Hesap kaldırıldı
+settings.providers.revokeFailedMessage: '{0} için yerel oturum açma kaldırıldı ama uzaktan iptal başarısız oldu.'
+settings.providers.revokeFailedMessageWithUrl: '{0} için yerel oturum açma kaldırıldı ama uzaktan iptal başarısız oldu. Erişimi {1} adresinden iptal edin.'
+settings.providers.revokeFailedTitle: Yerel kimlik bilgileri kaldırıldı — uzaktan iptal başarısız oldu
 settings.providers.searchKeys: Sağlayıcılarda ara…
+settings.providers.signOutConfirm: Bu hesaba oturum açmış diğer cihazlar bağlı kalır.
+settings.providers.signOutLocal: Bu cihazda oturumu kapat
 settings.quickEntry.active: Kısayol etkin.
 settings.quickEntry.enabledDesc: Global bir kısayolla her yerden küçük bir oluşturucu çağırın ve Hermes'i açmadan bir istem gönderin.
 settings.quickEntry.enabledTitle: Hızlı Giriş
@@ -4181,8 +4608,15 @@ settings.screenshot.screenPermission: Ekran Kaydı izni, Hermes'in bu kısayolu 
 settings.screenshot.starting: Kısayol dinleyicisi başlatılıyor. Henüz hazır değil.
 settings.screenshot.statusTitle: Ekran görüntüsü kısayolu durumu
 settings.screenshot.unavailable: Ekran görüntüsü kısayolu kullanılamıyor. Yeniden deneyin veya kapatın.
+settings.search.advancedPlaceholder: Gelişmişte ara…
+settings.search.agentPrefix: Aracı
+settings.search.appearancePlaceholder: Görünümde ara…
+settings.search.menuLabel: Ayarlarda ara
+settings.search.menuPlaceholder: Ayarlarda ara…
+settings.search.noResults: “{0}” ile eşleşen ayar yok
 settings.search.pill: Ara
 settings.search.placeholder: Tüm ayarlarda ara…
+settings.search.searchAll: Tüm ayarlarda ara
 settings.searchPlaceholder.about: Hermes Desktop Hakkında
 settings.searchPlaceholder.config: Ayarlarda ara...
 settings.searchPlaceholder.gateway: Ağ geçidi bağlantısı...
@@ -4291,6 +4725,13 @@ settings.toolsets.browserRealProfile.prompt.dontShowAgain: Bir daha gösterme
 settings.toolsets.browserRealProfile.prompt.enable: Profilimi kullan
 settings.toolsets.browserRealProfile.prompt.notNow: Şimdi değil
 settings.toolsets.browserRealProfile.prompt.title: Sitelerinizde oturum açık kalin
+settings.toolsets.browserRealProfile.reimportSignins: Oturum açmalarını yeniden içe aktar
+settings.toolsets.browserRealProfile.signinsFailed: Oturum açmalar uygulama içi tarayıcıya içe aktarılamadı
+settings.toolsets.browserRealProfile.signinsImported: Uygulama içi tarayıcı, tarayıcı profilinizden {0} çerezle oturum açtı.
+settings.toolsets.browserRealProfile.signinsImportedTitle: Uygulama içi tarayıcı oturum açmaları
+settings.toolsets.browserRealProfile.signinsRemote: Bu arka uç başka bir makinede çalışıyor; bu nedenle tarayıcı profili uygulama içi tarayıcıya aktarılmaz.
+settings.toolsets.browserRealProfile.unavailable: 'Kullanılamaz: Hermes''i çalıştıran makinenin varsayılan tarayıcısı olarak Chrome, Edge, Brave ya da Chromium ayarlanmamış; kopyalanacak profil yok. Bulut aracılarında hiç yoktur.'
+settings.toolsets.browserRealProfile.unavailableNoProfile: 'Henüz kullanılamaz: Hermes''i çalıştıran makinenin varsayılan tarayıcısı hiç açılmamış; kopyalanacak profili yok. Bir tane oluşturmak için bir kez açın, sonra geri dönün.'
 settings.toolsets.failedLoad: Araç yapılandırması yüklenemedi
 settings.toolsets.failedRemove: '{0} kaldırılamadı'
 settings.toolsets.failedReveal: '{0} gösterilemedi'
@@ -4416,6 +4857,11 @@ settings.vault.deleteAction: Kayıtlı ögeyi kaldır
 settings.vault.deleteConfirm: Sil
 settings.vault.deleteDescription: '"{0}" kaldırılacak. Bu geri alınamaz.'
 settings.vault.deleteTitle: Bu öge silinsin mi?
+settings.vault.editAction: Kayıtlı öğeyi düzenle
+settings.vault.editConfirm: Değişiklikleri kaydet
+settings.vault.editDescription: Kayıtlı sırlar bir daha asla gösterilmez. Kayıtlı değerini korumak için bir sır alanını boş bırakın.
+settings.vault.editTitle: Kayıtlı öğeyi düzenle
+settings.vault.editUnsupported: Bu Hermes sürümü kayıtlı öğeleri henüz düzenleyemez. Hermes'i güncelleyin ya da bu öğeyi silip yeniden ekleyin.
 settings.vault.empty: Henüz kaydedilmiş bir şey yok
 settings.vault.emptyDesc: Buraya bir şey eklemek zorunda değilsiniz. Ajanın bir siteye oturum açmasını isteyin; girişi bir kez, tam orada ister. Önceden girmeyi tercih ederseniz Ekle'yi kullanın.
 settings.vault.expMonthField: Son kullanma ayı
@@ -4426,6 +4872,7 @@ settings.vault.identifierTypeField: Tanımlayıcı türü
 settings.vault.identifierTypes.email: E-posta
 settings.vault.identifierTypes.phone: Telefon
 settings.vault.identifierTypes.username: Kullanıcı adı
+settings.vault.keepSecretPlaceholder: Korumak için boş bırakın
 settings.vault.kindField: Tür
 settings.vault.kinds.address: Adres
 settings.vault.kinds.login: Giriş
@@ -4445,6 +4892,7 @@ settings.vault.otpHint: 2FA'yı açtığınızda sitenin gösterdiği "kurulum a
 settings.vault.otpPlaceholder: Base32 gizli anahtar ya da otpauth:// bağlantısı
 settings.vault.passwordField: Parola
 settings.vault.postalField: Posta kodu
+settings.vault.saving: Kaydediliyor…
 settings.vault.sources.blurb: Kurulu parola yöneticileri otomatik algılanır. Ajan, onlardan bir girişe ilk kez ihtiyaç duyduğunda kilidini açmanızı ister (oturum başına bir kez); bellekte yalnızca bir oturum tokenı kalır ve ajan ana parolanızı ya da herhangi bir girişi asla görmez.
 settings.vault.sources.disabledDesc: Algılandı ama Hermes için kapalı.
 settings.vault.sources.lock: Kilitle
@@ -4466,6 +4914,7 @@ settings.vault.sources.unlocking: Kilit açılıyor…
 settings.vault.stateField: Eyalet / bölge
 settings.vault.title: Parolalar ve Girişler
 settings.vault.twoFactorBadge: 2FA otomatik
+settings.vault.updated: Kayıtlı öğe güncellendi
 sharedMetrics.collectedActivity: 'Oturumlar: süre, sonuç, hata türü, günlük aktif süre'
 sharedMetrics.collectedMachine: 'Makine: işletim sistemi, RAM aralığı, GPU türü, Hermes sürümü, yerel model kullanımı'
 sharedMetrics.collectedMilestones: 'Kurulum: hangi adımların tamamlandığı, sağlayıcı bağlantıları, kaç beceri, eklenti ve iş'
@@ -4496,22 +4945,41 @@ shell.approvalMode.manual: Elle
 shell.approvalMode.manualDescription: Onay gerektiren eylemlerden önce sor
 shell.approvalMode.off: Kapalı
 shell.approvalMode.offDescription: Onay istemleri olmadan çalıştır
+shell.approvalMode.perProfile: Profil başına
+shell.approvalMode.perProfileDescription: Onay modları profil başına ayarlanır. Modunu değiştirmek için bir bot ya da profil açın.
 shell.approvalMode.smart: Akıllı
 shell.approvalMode.smartDescription: Eylemleri otomatik değerlendir ve gerektiğinde sor
 shell.approvalMode.title: Onay modu
+shell.gatewayMenu.address: Adres
+shell.gatewayMenu.checkAgain: Yeniden denetle
 shell.gatewayMenu.checkingInference: Çıkarım denetleniyor
+shell.gatewayMenu.collapseAgentsFor: '{0} için aracıları daralt'
 shell.gatewayMenu.connected: Bağlı
 shell.gatewayMenu.connecting: Bağlanıyor
 shell.gatewayMenu.connection: 'Bağlantı: {0}'
+shell.gatewayMenu.connectionLabel: Bağlantı
+shell.gatewayMenu.deviceActions: 'Cihaz ayrıntıları ve eylemleri: {0}'
 shell.gatewayMenu.disconnected: Bağlantı kesik
+shell.gatewayMenu.expandAgentsFor: '{0} için aracıları genişlet'
 shell.gatewayMenu.gateway: Ağ geçidi
+shell.gatewayMenu.inferenceLabel: Çıkarım
 shell.gatewayMenu.inferenceNotReady: Çıkarım hazır değil
 shell.gatewayMenu.inferenceReady: Çıkarım hazır
+shell.gatewayMenu.machineSettings: Ağ geçitleri
+shell.gatewayMenu.machineStatus: '{0} durumu: {1}'
 shell.gatewayMenu.messagingPlatforms: Mesajlaşma platformları
 shell.gatewayMenu.offline: Çevrimdışı
+shell.gatewayMenu.openInSettings: Ayarlarda aç
 shell.gatewayMenu.openSystem: Sistem panelini aç
+shell.gatewayMenu.ordering: Sıralama
 shell.gatewayMenu.recentActivity: Son etkinlik
+shell.gatewayMenu.reconnectDevice: Bu cihazı yeniden bağla
 shell.gatewayMenu.reconnectGateway: Ağ geçidine yeniden bağlan
+shell.gatewayMenu.restartBody: Bu ağ geçidinde çalışan turlar durur. Birkaç saniye içinde geri gelir ve kendi kendine yeniden bağlanılır.
+shell.gatewayMenu.restartTitle: Ağ geçidi yeniden başlatılsın mı?
+shell.gatewayMenu.switchToMachine: Bu ağ geçidine geç
+shell.gatewayMenu.troubleshootConnection: Bağlantı sorununu gider
+shell.gatewayMenu.viewActivity: Etkinliği görüntüle
 shell.gatewayMenu.viewAllLogs: Tüm günlükleri gör →
 shell.modelMenu.addFavorite: Favorilere ekle
 shell.modelMenu.cacheRead: önbellek okuması
@@ -4546,6 +5014,7 @@ shell.modelMenu.usageWindow: '{0}: %{1} kaldı, {2} sıfırlanıyor'
 shell.modelOptions.daybreak: Daybreak
 shell.modelOptions.daybreakFailed: Daybreak güncellenemedi
 shell.modelOptions.effort: Çaba
+shell.modelOptions.extendedContext: '{0} bağlam'
 shell.modelOptions.fast: Hızlı
 shell.modelOptions.fastFailed: Hızlı mod güncellenemedi
 shell.modelOptions.high: Yüksek
@@ -4632,6 +5101,10 @@ shell.statusbar.openModelPicker: Model seçiciyi aç
 shell.statusbar.openStarmap: Bellek grafiğini aç
 shell.statusbar.openWebhooks: Webhookları aç
 shell.statusbar.planUsageTitle: Planınızın kullanımının {0} kullanıldı · {1} yenileniyor · Faturalandırmayı aç
+shell.statusbar.promptCacheCold: Önbellek soğuk
+shell.statusbar.promptCacheColdTitle: İstek önbelleği soğuk — sonraki iletiniz tüm isteği tam ücretle yeniden işler
+shell.statusbar.promptCacheLive: Önbellek canlı
+shell.statusbar.promptCacheLiveTitle: İstek önbelleği {0} zamanına kadar canlı — sonraki iletiniz bunu yeniden kullanır; böylece daha ucuza gelir ve daha hızlı başlar
 shell.statusbar.providerModelTitle: '{0} · {1}'
 shell.statusbar.releaseAvailable: Sürüm {0} mevcut.
 shell.statusbar.resetStatusbar: Varsayılanlara sıfırla
@@ -4655,6 +5128,7 @@ shell.statusbar.toggleCommandCenter: Komut Merkezi
 shell.statusbar.toggleContextUsage: Bağlam ölçeri
 shell.statusbar.toggleFreeTier: Ücretsiz kat
 shell.statusbar.togglePlanUsage: Plan kullanımı
+shell.statusbar.togglePromptCache: İstek önbelleği
 shell.statusbar.toggleRunningTimer: Tur süresi
 shell.statusbar.toggleSessionTimer: Oturum süresi
 shell.statusbar.toggleTerminal: Terminal
@@ -4723,6 +5197,7 @@ sidebar.groupTitleGrouped: Oturumları gruplamayı kaldır
 sidebar.groupTitleUngrouped: Çalışma alanına göre grupla
 sidebar.loadCount: '{0} tane daha yükle'
 sidebar.loadMore: Daha fazla yükle
+sidebar.loadOlder: Eskileri yükle
 sidebar.loading: Yükleniyor…
 sidebar.logs: Günlükler
 sidebar.markAllRead: Tümünü okundu olarak işaretle
@@ -4730,6 +5205,7 @@ sidebar.messageCount: '{0} mesaj'
 sidebar.nav.artifacts: Artefaktlar
 sidebar.nav.capabilities: Yetenekler
 sidebar.nav.cron: Zamanlanmış işler
+sidebar.nav.inbox: Gelen Kutusu
 sidebar.nav.messaging: Mesajlaşma
 sidebar.nav.new-session: Yeni oturum
 sidebar.newSessionIn: '{0} içinde yeni oturum'
@@ -4823,9 +5299,11 @@ sidebar.row.ageDay: g
 sidebar.row.ageHour: s
 sidebar.row.ageMin: d
 sidebar.row.ageNow: şimdi
+sidebar.row.alreadyOpen: Zaten açık
 sidebar.row.archive: Arşivle
 sidebar.row.backgroundRunning: Arka plan görevi çalışıyor
 sidebar.row.branchFrom: Dal
+sidebar.row.branchTag: dal {0}
 sidebar.row.copyId: Kimliği kopyala
 sidebar.row.copyIdFailed: Oturum kimliği kopyalanamadı
 sidebar.row.deleteDesc: Bu, “{0}” kalıcı olarak silecek. Bu geri alınamaz.
@@ -4843,17 +5321,38 @@ sidebar.row.messageCount: '{0} mesaj'
 sidebar.row.needsInput: Sizden girdi bekliyor
 sidebar.row.newWindow: Yeni pencere
 sidebar.row.openInNewTab: Yeni sekmede aç
+sidebar.row.openInNewTabAlreadyOpen: Yeni sekmede aç, kullanılamaz, zaten açık
 sidebar.row.openInSplit: Bölünmüş görünümde aç
 sidebar.row.openInTerminal: Terminalde aç
 sidebar.row.ownedByProfile: 'Profil: {0}'
 sidebar.row.pin: Sabitle
+sidebar.row.popoverDelegatingAdvanced: '{0} alt aracı çalışıyor'
+sidebar.row.popoverDelegatingSimple: Bitiriliyor · {0} görev kaldı
+sidebar.row.popoverWorkingAdvanced: Yanıt yazılıyor · {0} alt aracı çalışıyor
+sidebar.row.popoverWorkingSimple: Yanıt yazılıyor · {0} görev çalışıyor
 sidebar.row.rename: Yeniden adlandır…
 sidebar.row.renameDesc: Temizlemek için boş bırakın.
 sidebar.row.renameFailed: Yeniden adlandırma başarısız
 sidebar.row.renameTitle: Oturumu yeniden adlandır
 sidebar.row.renamed: Yeniden adlandırıldı
+sidebar.row.rollupNeedsYou: '{0} size ihtiyaç duyuyor'
+sidebar.row.rollupRunning: '{0} çalışıyor'
+sidebar.row.rollupWorking: '{0} çalışıyor'
 sidebar.row.sessionActions: Oturum eylemleri
 sidebar.row.sessionRunning: Oturum çalışıyor
+sidebar.row.srAllTasksDoneAdvanced: tüm alt aracılar bitti
+sidebar.row.srAllTasksDoneSimple: tüm görevler bitti
+sidebar.row.srDelegatingAdvanced: yanıt hazır, {0} alt aracı hâlâ çalışıyor
+sidebar.row.srDelegatingSimple: yanıt hazır, {0} görev hâlâ çalışıyor
+sidebar.row.statusBackgroundAdvanced: Arka plan işi
+sidebar.row.statusBackgroundSimple: Çalışıyor
+sidebar.row.statusDelegatingAdvanced: '{0} alt aracı'
+sidebar.row.statusDelegatingSimple: '{0} çalışıyor'
+sidebar.row.statusNeedsInput: Girdi gerekiyor
+sidebar.row.statusNeedsYou: Size ihtiyaç duyuyor
+sidebar.row.statusWorking: Çalışılıyor
+sidebar.row.taskStatusDone: Bitti
+sidebar.row.taskStatusRunning: Çalışıyor
 sidebar.row.todoProgress: Tamamlanan görevler
 sidebar.row.unarchive: Arşivden çıkar
 sidebar.row.unpin: Sabitlemeyi kaldır
@@ -4876,6 +5375,32 @@ sidebar.storageCorrupt.guide: Kurtarma kılavuzu
 sidebar.storageCorrupt.title: Oturum veritabanı bozuk
 sidebar.terminal: Terminal
 sidebar.toolCallCount: '{0} araç çağrısı'
+simplifiedAgents.agents: Aracılar
+simplifiedAgents.chatCount: '{0} sohbet'
+simplifiedAgents.chatCountAtLeast: '{0}+ sohbet'
+simplifiedAgents.chats: Sohbetler
+simplifiedAgents.description: Yeni gezinti, kenar çubuğu ve sohbet düzenini kullanın. Klasik arayüze dönmek için kapatın.
+simplifiedAgents.feedbackPlaceholder: Bir neden seçin
+simplifiedAgents.feedbackReasons.hard_to_navigate: Gezinmek daha zordu
+simplifiedAgents.feedbackReasons.missing_chats: Sohbetlerimi bulamadım
+simplifiedAgents.feedbackReasons.missing_features: İhtiyacım olan bir özellik eksikti
+simplifiedAgents.feedbackReasons.other: Başka bir şey
+simplifiedAgents.feedbackReasons.performance: Yavaş ya da hatalı hissettirdi
+simplifiedAgents.feedbackReasons.prefer_classic: Klasik arayüzü yeğliyorum
+simplifiedAgents.feedbackThanks: Geri bildiriminiz için teşekkürler.
+simplifiedAgents.feedbackTitle: Neden geri dönüyorsunuz? (istek üzerine)
+simplifiedAgents.hideChats: Sohbetleri gizle
+simplifiedAgents.hidePanel: Paneli gizle
+simplifiedAgents.library: Kitaplık
+simplifiedAgents.noChats: Henüz sohbet yok
+simplifiedAgents.settings: Aracı ayarları
+simplifiedAgents.showAllChats: Tümünü göster ({0})
+simplifiedAgents.showChats: Sohbetleri göster
+simplifiedAgents.showFewerChats: Daha az göster
+simplifiedAgents.showMoreChats: Daha fazla göster
+simplifiedAgents.showPanel: Paneli göster
+simplifiedAgents.switchBackToClassic: Klasiğe dön
+simplifiedAgents.title: Yeniden tasarlanan arayüz
 skillDeepLink.destinationChanged: Hedef değişti. Bu iletişim kutusunu kapatıp kurulum bağlantısını tekrar açın.
 skillDeepLink.installComplete: “{0}” kuruldu
 skillDeepLink.installDescription: Bu beceri yeni oturumlarda kullanılabilir olacak. Yalnızca güvendiğiniz kaynakları kurun.
@@ -4885,6 +5410,7 @@ skillDeepLink.installed: Kuruldu
 skillDeepLink.installing: Kuruluyor…
 skillDeepLink.source: Kaynak
 skillDeepLink.thisComputer: Bu bilgisayar
+skills.agentScopeHint: Değişiklikler yalnızca bu araca uygulanır. Var olan konuşmalar şimdiki araçlarını korur.
 skills.all: Tümü
 skills.appliesToNewSessions: '{0} yeni oturumlara uygulanır.'
 skills.archive: Arşivle
@@ -4954,6 +5480,7 @@ skills.hub.verdictCaution: Dikkat
 skills.hub.verdictDangerous: Tehlikeli
 skills.hub.verdictSafe: Güvenli
 skills.hub.viewScan: Taramayı görüntüle
+skills.inventoryScopeHint: Kurulumlar seçili araca ve makineye kapsamlanır. Araca özgü araç etkinleştirmeleri ve geçersiz kılmalar Aracı ayarlarında durur. Barındırılan bağlayıcı hesapları, aynı Nous hesabını kullanan aracılar tarafından paylaşılır.
 skills.loading: Yetenekler yükleniyor...
 skills.lock: Kilitle
 skills.lockHint: Ajan bu beceriyi kilitliyken değiştiremez. Siz yine de kendiniz düzenleyebilirsiniz.
@@ -4966,6 +5493,8 @@ skills.noToolsetsDesc: Daha genel bir arama deneyin.
 skills.noToolsetsTitle: Araç seti bulunamadı
 skills.officialCatalog: Kurulabilir
 skills.officialPill: Resmi
+skills.openAgentSettings: Profil ayarları
+skills.openToolLibrary: Araç kitaplığına göz at
 skills.plugins.agentBlurb: Seçili profil için ajanı genişletin — araçlar, kancalar, sağlayıcılar. Ağ geçidi yeniden başlatıldıktan sonra etkinleşir.
 skills.plugins.agentTitle: Ajan eklentileri
 skills.plugins.alreadyInstalled: '{0} bu profilde zaten kurulu.'
@@ -4973,6 +5502,10 @@ skills.plugins.autoUpdate: Otomatik güncelleme
 skills.plugins.autoUpdateFailed: Eklenti otomatik güncellemesi değiştirilemedi
 skills.plugins.autoUpdateTip: Ağ geçidi denetlediğinde (her {0} saatte) eklenti güncellemelerini otomatik uygulayın. Güncellenen kod yeni oturumlarda yüklenir.
 skills.plugins.catalogProvenance: Hermes kataloğundan {0} sabitlemesiyle kuruldu.
+skills.plugins.checkFailed: Güncellemeler denetlenemedi
+skills.plugins.checkForUpdates: Güncellemeleri denetle
+skills.plugins.checkUnsupported: Bu arka uç eklenti güncellemelerini denetleyemez. Etkinleştirmek için Hermes'i güncelleyin
+skills.plugins.checkingForUpdates: Denetleniyor…
 skills.plugins.deepLinkCatalogInvalidName: Bağlantının katalog adı eksik ya da geçersiz.
 skills.plugins.deepLinkCatalogUnavailable: Hermes eklenti kataloğu yüklenemedi. Bağlantınızı kontrol edin ve bağlantıyı tekrar açın.
 skills.plugins.deepLinkCatalogUnknown: “{0}” Hermes eklenti kataloğunda yok. Hiçbir şey kurulmadı.
@@ -5022,6 +5555,10 @@ skills.plugins.previewScriptPromptTitle: '{0} bu sayfada betik çalıştırsın 
 skills.plugins.previewScriptRevoke: '{0} erişimini geri al'
 skills.plugins.previewScriptRevokeUnsaved: Bu değişiklik kaydedilemedi, bu yüzden yalnızca Hermes yeniden başlatılıncaya kadar geçerli. {0} şimdilik {1} engelli.
 skills.plugins.previewScriptRevoked: '{0} artık {1} betik çalıştıramaz.'
+skills.plugins.restartRequired: Yeniden başlatma gerekiyor
+skills.plugins.restartRequiredBanner: '{0} eklentinin yürürlüğe girmesi için Hermes''in yeniden başlatılması gerekiyor: {1}.'
+skills.plugins.restartRequiredTip: Bu eklentinin yürürlüğe girmesi için Hermes'i yeniden başlatın.
+skills.plugins.restartRequiredToast: '{0} açık. Yürürlüğe girmesi için Hermes''i yeniden başlatın.'
 skills.plugins.serverStates.app_not_running: uygulama çalışmıyor
 skills.plugins.serverStates.connected: bağlı
 skills.plugins.serverStates.endpoint_unavailable: uç nokta kullanılamıyor
@@ -5069,14 +5606,17 @@ skills.plugins.updateScanTitle: Güvenlik taraması {0} işaretledi
 skills.plugins.updateToPin: '{0} güncelle'
 skills.plugins.updated: '{0} güncel katalog sabitlemesine güncellendi. Uygulamak için ağ geçidini yeniden başlatın.'
 skills.plugins.updatedGit: '{0} en son commitle güncellendi.'
+skills.plugins.updatesAvailable: '{0} eklenti güncellemesi kullanılabilir'
 skills.plugins.updatingAll: Güncelleniyor…
 skills.provenance.agent: Öğrenildi
 skills.provenance.bundled: Yerleşik
 skills.provenance.hub: Hub
 skills.refresh: Becerileri yenile
 skills.refreshing: Beceriler yenileniyor
+skills.remotePluginHint: Eklentilerini yönetmek için bu profili kendi ağ geçidinde açın. Eklenti kurulumu bağlı ağ geçidini kullanır.
 skills.searchSkills: Becerilerde ara...
 skills.searchToolsets: Araçlarda ara...
+skills.showAllToolsets: Tümünü göster ({0})
 skills.skillArchivedMessage: hermes curator restore ile geri yüklenebilir.
 skills.skillArchivedTitle: Beceri arşivlendi
 skills.skillDisabled: Beceri kapatıldı
@@ -5091,6 +5631,7 @@ skills.tabPlugins: Eklentiler
 skills.tabSkills: Beceriler
 skills.tabToolsets: Araçlar
 skills.toggleToolset: '{0} araç setini aç'
+skills.toolSecretsHint: Bu aracının kullandığı API anahtarları, uç noktalar ve sağlayıcılar. Sağlayıcı oturum açmaları aracılar arasında paylaşılabilir; barındırılan bağlayıcı hesapları aynı Nous hesabını kullanan aracılar tarafından paylaşılır.
 skills.toolsetDisabled: Araç seti kapatıldı
 skills.toolsetEnabled: Araç seti açıldı
 skills.toolsetsEnabled: '{0}/{1} araç seti açık'
@@ -5126,11 +5667,13 @@ starmap.title: Bellek Grafiği
 starmap.viewGraph: Grafik
 statusStack.agents: Ajanlar
 statusStack.background: '{0} Arka plan'
+statusStack.backgroundTask: Arka plan görevi
 statusStack.coding.agentShip: Hermes'ten PR açmasını iste
 statusStack.coding.agentShipPrompt: Mevcut değişiklikleri inceleyin, net bir conventional-commit mesajıyla commit edin, dalı itin ve bir pull request açın.
 statusStack.coding.agentShipUnavailable: Bu değişikliklerin sahibi olan sohbet ekranda değil.
 statusStack.coding.ahead: '{0} ileride'
 statusStack.coding.behind: '{0} geride'
+statusStack.coding.branchInFolder: '{0} dalı, {1} klasöründen denetlendi'
 statusStack.coding.branchOffFrom: '{0} üzerinden yeni dal'
 statusStack.coding.changed: '{0} değişti'
 statusStack.coding.clean: Temiz
@@ -5142,6 +5685,7 @@ statusStack.coding.createPr: PR oluştur
 statusStack.coding.detached: ayrık
 statusStack.coding.generateCommitMessage: Commit mesajı oluştur
 statusStack.coding.ghMissing: PR açmak için GitHub CLI'yi (gh) kurun ve oturum açın
+statusStack.coding.mainLane: Bu sohbet
 statusStack.coding.newBranch: Yeni dal
 statusStack.coding.noBranch: Dal yok
 statusStack.coding.noChanges: Değişiklik yok
@@ -5159,6 +5703,8 @@ statusStack.coding.review: İncele
 statusStack.coding.scopeBranch: Dal
 statusStack.coding.scopeLastTurn: Son tur
 statusStack.coding.scopeUncommitted: Kaydedilmemiş
+statusStack.coding.sessionBranches: '{0} dal'
+statusStack.coding.sessionBranchesTitle: Bu sohbetin üzerinde çalıştığı dallar
 statusStack.coding.stage: Sahnele
 statusStack.coding.stageAll: Tümünü sahnele
 statusStack.coding.staged: Sahnelendi
@@ -5269,7 +5815,9 @@ statusStack.previousTodos: Önceki görevler {0}/{1}
 statusStack.running: Çalışıyor
 statusStack.showStack: Durum yığınını göster
 statusStack.stop: Durdur
+statusStack.subagent: Alt aracı
 statusStack.subagents: '{0} Alt ajan'
+statusStack.tasksRunning: '{0} görev çalışıyor'
 statusStack.todos: Görevler {0}/{1}
 tips.close: Bu ipucunu bir daha gösterme
 tips.items.artifacts.text: Her oturumdan görüntüler, dosyalar ve bağlantılar, tek bir yerde dizinlenir.
@@ -5399,6 +5947,8 @@ updates.justNowSuffix: ' · az önce'
 updates.lastChecked: Son denetleme {0}
 updates.latestBody: En son sürümü kullanıyorsunuz.
 updates.latestBodyBackend: Arka uç en son sürümü çalıştırıyor.
+updates.latestBodyBackendAhead: Arka uç, en güncel sürümün ({0}) önünde.
+updates.latestBodyBackendTrack: Arka uç en güncel sürümü ({0}) çalıştırıyor.
 updates.localPreview: Yerel önizleme
 updates.manualBody: 'Hermes''i komut satırından kurduğunuz için güncellemeler de orada çalışır. Şunu terminalinize yapıştırın:'
 updates.manualBodyBackend: 'Hermes arka ucu bu uygulamanın dışında yönetiliyor. Barındıran sunucuda şunu çalıştırın:'
@@ -5419,6 +5969,7 @@ updates.pidLabel: PID {0}
 updates.portLabel: Port {0}
 updates.releaseAvailable: Sürüm {0} mevcut.
 updates.releaseNotes: Sürüm notları
+updates.restartToUpdate: Güncellemek için yeniden başlat
 updates.seeWhatsNew: Yenilikleri gör
 updates.stages.done: Güncelleme tamamlandı
 updates.stages.error: Güncelleme duraklatıldı
@@ -5437,8 +5988,10 @@ updates.technicalDetails: Teknik ayrıntılar
 updates.tryAgain: Yeniden dene
 updates.unsupportedMessage: Hermes'in bu sürümü uygulama içinden kendini güncelleyemiyor.
 updates.updateNow: Şimdi güncelle
+updates.updatePreparingBackground: Güncelleme arka planda hazırlanıyor…
 updates.updateReady: Yeni bir güncelleme hazır ({0} değişiklik var).
 updates.updateReadyUnknown: Yeni bir güncelleme hazır.
+updates.updateStagedReady: Güncelleme hazır — uygulamak için yeniden başlatın
 updates.version: Sürüm {0}
 updates.versionDetailsBackend: Bağlı arka uç
 updates.versionDetailsBody: Bu kurulum uygulamanın dışında yönetiliyor. Aynı şekilde kurduğunuzda güncelleyin.
@@ -5462,6 +6015,33 @@ updates.versionDetailsTitle: Sürüm ayrıntıları
 updates.versionDetailsUncommittedChanges: kaydedilmemiş değişiklikler
 updates.versionDetailsVersion: Sürüm
 updates.versionUnavailable: Sürüm bilinmiyor
+updates.wait.cancelUnavailable: Güncelleme uygulanmaya çoktan başladı ve artık iptal edilemez.
+updates.wait.cancelUpdate: Güncellemeyi iptal et
+updates.wait.cancelling: İptal ediliyor…
+updates.wait.continueInBackground: Arka planda devam et
+updates.wait.forceAction: Etkin işi durdur ve şimdi güncelle
+updates.wait.forceConfirmAction: Durdur ve şimdi güncelle
+updates.wait.forceConfirmBody: Bu, arka ucun hemen yeniden başlaması için çalışan {0} görevi kesintiye uğratır.
+updates.wait.forceConfirmTitle: Etkin iş durdurulup şimdi güncellensin mi?
+updates.wait.forcing: Etkin iş durduruluyor…
+updates.wait.keepWaiting: Beklemeye devam et
+updates.wait.kindChat: Etkin sohbet
+updates.wait.kindProcess: Arka plan komutu
+updates.wait.kindRoutine: Zamanlanmış görev
+updates.wait.kindSubagent: Alt aracı
+updates.wait.kindWork: Etkin görev
+updates.wait.openChat: Sohbeti aç
+updates.wait.pillHint: bekleniyor · {0}
+updates.wait.pillTooltip: Arka uç güncellemesi {0} etkin görevi bekliyor — görüntülemek için tıklayın
+updates.wait.preflightBody: Canlı iş hiçbir zaman kesintiye uğratılmaz. Güncellemeyi şimdi başlatmak, yeniden başlamadan önce bunların bitmesini bekler.
+updates.wait.preflightErrorHeading: Etkin görevler denetlenemedi
+updates.wait.preflightHeading: '{0} etkin görev çalışıyor'
+updates.wait.retryCheck: Denetimi yeniden dene
+updates.wait.updateWhenIdle: Boştayken güncelle
+updates.wait.waitingBody: Canlı iş hiçbir zaman kesintiye uğratılmaz. Bunlar bitince güncelleme otomatik olarak devam eder.
+updates.wait.waitingCountdown: 'Bekleme süresi: {0} kaldı'
+updates.wait.waitingForAnswer: Yanıtınız gerekiyor
+updates.wait.waitingTitle: Etkin işin bitmesi bekleniyor
 webhooks.all: (tümü)
 webhooks.copy: Kopyala
 webhooks.create: Oluştur
@@ -5505,6 +6085,8 @@ webhooks.fieldName: Ad
 webhooks.fieldNamePlaceholder: örn. github-push
 webhooks.fieldPrompt: İstem
 webhooks.fieldPromptPlaceholder: Bu webhook ateşlendiğinde ajana verilecek talimatlar (isteğe bağlı)
+webhooks.fieldSignature: İmza
+webhooks.fieldSignatureHint: Bu rotanın kabul ettiği tek imza düzeni. GitHub, GitLab ve Linear teslimlerinin kendi sabitlemesi gerekir.
 webhooks.fieldSkills: Beceriler
 webhooks.fieldSkillsPlaceholder: virgülle ayrılmış beceri adları (isteğe bağlı)
 webhooks.hint: Alıcı çalışır durumdayken abonelik değişiklikleri sıcak yeniden yüklenir. Devre dışı abonelikler gelen olayları reddeder.
@@ -5519,6 +6101,10 @@ webhooks.restarting: Ağ geçidi yeniden başlatılıyor...
 webhooks.restartingGateway: Yeniden başlatılıyor...
 webhooks.search: Webhooklarda ara...
 webhooks.secretOnce: Gizli anahtar (bir kez gösterilir)
+webhooks.signatureOptions.generic: Genel (zaman damgalı)
+webhooks.signatureOptions.github: GitHub
+webhooks.signatureOptions.gitlab: GitLab
+webhooks.signatureOptions.linear: Linear
 webhooks.subscriptions: Abonelikler ({0})
 webhooks.toggleFailed: '"{0}" açılamadı'
 webhooks.webhookUrl: Webhook URL'si
@@ -5552,6 +6138,7 @@ zones.pluginDisabled: “{0}” eklentisi devre dışı
 zones.pluginDisabledBody: Paneli geri getirmek için Yetenekler → Eklentiler'den tekrar açın.
 zones.reload: Yenile
 zones.reset: Sıfırla
+zones.resizePanes: Bölmeleri yeniden boyutlandır
 zones.restore: Geri yükle
 zones.saveApply: Kaydet ve uygula
 zones.saveCurrentAs: Mevcut düzeni şablon olarak kaydet
