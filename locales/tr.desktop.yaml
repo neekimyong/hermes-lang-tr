@@ -717,10 +717,10 @@ catalog.source: Kaynak
 catalog.tags: Etiketler
 catalog.thisComputer: Bu bilgisayar
 catalog.tier: Katman
+catalog.tiers.official.blurb: Nous Research tarafından oluşturulan ve bakımı yapılan eklentiler.
 catalog.tierLabels.community: Topluluk
 catalog.tierLabels.official: Resmi
 catalog.tierLabels.verified: Doğrulanmış
-catalog.tiers.official.blurb: Nous Research tarafından oluşturulur ve sürdürülür.
 catalog.tiers.official.title: Resmi Eklentiler
 catalog.tiers.verified.blurb: Entegrasyonun arkasındaki şirketten, Nous tarafından doğrulanmış.
 catalog.tiers.verified.title: Doğrulanmış Eklentiler
@@ -836,12 +836,12 @@ commandCenter.maintenance.curatorPaused: Duraklatıldı
 commandCenter.maintenance.debugShare: Hata paylaşımı
 commandCenter.maintenance.debugShareConfirm: Hata ayıklama raporu herkese açık bir yapıştırma hizmetine yüklensin mi?
 commandCenter.maintenance.debugShareConfirmDesc: 'Her şeyin özetini halka açık bir yapıştırma hizmetine yükler: Hermes, Python ve işletim sistemi sürümleri, bağlı platform ve araç kümesi adları, yapılandırma anahtarı adları (değerler değil) ile uyarı/hata sayıları. Günlük satırları ya da ileti metni içermez. Yapıştırmalar 6 saat sonra otomatik olarak silinir; paste.rs''ye ulaşılamazsa dpaste.com yedeği bunları 1 gün herkese açık tutar ve erken silinemezler.'
-commandCenter.maintenance.debugShareDesc: Gizli bilgileri gizlenmiş rapor + günlükleri yükle, paylaşılabilir bağlantılar al (6 saatte otomatik silinir)
+commandCenter.maintenance.debugShareDesc: Sürüm bilgilerini, yapılandırma anahtarlarını ve hata sayılarını içeren bir özet yükler (günlük metni yok), paylaşılabilir bir bağlantı alırsınız (6 saat sonra otomatik silinir)
 commandCenter.maintenance.debugShareFailed: Hata paylaşımı başarısız
 commandCenter.maintenance.debugShareLinks: Paylaşım bağlantıları
 commandCenter.maintenance.debugShareRunning: Hata raporu yükleniyor...
 commandCenter.maintenance.doctor: Doktoru çalıştır
-commandCenter.maintenance.doctorDesc: Kurulumu, yapılandırmayı ve sağlayıcıları sağlık denetimine tabi tut
+commandCenter.maintenance.doctorDesc: Kurulumu, yapılandırmayı ve sağlayıcıları denetler.
 commandCenter.maintenance.empty: boş
 commandCenter.maintenance.linkCopied: Bağlantı kopyalandı
 commandCenter.maintenance.memoryData: Bellek verisi
@@ -858,7 +858,7 @@ commandCenter.maintenance.runNow: Şimdi çalıştır
 commandCenter.maintenance.runOps: Tanılama
 commandCenter.maintenance.running: Çalışıyor...
 commandCenter.maintenance.securityAudit: Güvenlik denetimi
-commandCenter.maintenance.securityAuditDesc: Yapılandırmada ve becerilerde riskli ayarları tara
+commandCenter.maintenance.securityAuditDesc: Yapılandırmadaki ve becerilerdeki riskli ayarları tarar.
 commandCenter.maintenance.userFile: Kullanıcı profili (USER.md)
 commandCenter.maintenance.viewLog: Eylem günlüğü
 commandCenter.mcpServers: MCP sunucuları
@@ -1429,7 +1429,7 @@ connectorsPage.tools.notInstalledBody: Getirdiği araçları görmek için bu ci
 connectorsPage.tools.offBody: Getirdiği araçları okumak için yukarıdaki anahtarla açın.
 connectorsPage.tools.offTitle: '{0} kapalı.'
 connectorsPage.tools.quickEverythingOn: Her şey açık
-connectorsPage.tools.quickNoDestructive: Yıkıcı olanları kapat
+connectorsPage.tools.quickNoDestructive: Silme araçlarını kapat
 connectorsPage.tools.quickReadOnly: Yalnızca okuma
 connectorsPage.tools.remove: Kaldır
 connectorsPage.tools.retry: Yeniden dene
@@ -1458,7 +1458,7 @@ connectorsPage.tools.turnToolOff: '{0} kapat'
 connectorsPage.tools.turnToolOn: '{0} aç'
 connectorsPage.tools.unavailableLine: Araç listesi kullanılamıyor.
 connectorsPage.uncategorised: Kategorisiz
-connectorsPage.vocabulary.facetDestructive.label: Yıkıcı
+connectorsPage.vocabulary.facetDestructive.label: Silme
 connectorsPage.vocabulary.facetDestructive.long: Bu uygulamada bir şeyi kalıcı olarak kaldırabilir.
 connectorsPage.vocabulary.facetRead.label: Okuma
 connectorsPage.vocabulary.facetRead.long: Bu uygulamadan veri okur. Hiçbir şeyi değiştirmez.
@@ -1470,7 +1470,7 @@ connectorsPage.vocabulary.hintCreate.label: Oluşturur
 connectorsPage.vocabulary.hintCreate.long: Yeni bir şey yapar.
 connectorsPage.vocabulary.hintDelete.label: Siler
 connectorsPage.vocabulary.hintDelete.long: Bir şeyi kaldırır.
-connectorsPage.vocabulary.hintDestructive.label: Yıkıcı
+connectorsPage.vocabulary.hintDestructive.label: Silme
 connectorsPage.vocabulary.hintDestructive.long: Yaptığı değişiklik burada geri alınamaz.
 connectorsPage.vocabulary.hintIdempotent.label: Tekrarlanabilir
 connectorsPage.vocabulary.hintIdempotent.long: İki kez çalıştırmak, bir kez çalıştırmakla aynıdır.
@@ -1774,7 +1774,7 @@ firstRun.guide.checking: Denetleniyor…
 firstRun.guide.finish: Kurulumu bitir
 firstRun.guide.freeModel: Ücretsiz modeli kullan
 firstRun.guide.freeUnavailable: Ücretsiz model burada kullanılamıyor. Bir sağlayıcı bağlayın ya da daha sonra seçin.
-firstRun.guide.intro: Birkaç isteğe bağlı tercih, ardından alışılmış sohbetiniz. Kurulum hiçbir zaman bir sohbet oluşturmaz.
+firstRun.guide.intro: Birkaç isteğe bağlı tercihten sonra alışılagelmiş sohbetiniz. Kurulum hiçbir zaman sohbet oluşturmaz.
 firstRun.guide.model: Bir model seçin
 firstRun.guide.privacy: Kullanım ölçümlerinin paylaşılması isteğe bağlıdır.
 firstRun.guide.providerNeeded: İleti göndermeden önce bir sağlayıcı bağlayın ya da ücretsiz modeli kullanın.
@@ -2083,7 +2083,7 @@ keybinds.actions.view.newTerminal: Yeni terminal
 keybinds.actions.view.nextTerminal: Sonraki terminal
 keybinds.actions.view.prevTerminal: Önceki terminal
 keybinds.actions.view.reopenTab: Kapatılan sekmeyi yeniden aç
-keybinds.actions.view.selectionToComposer: Seçimi oluşturucuya gönder
+keybinds.actions.view.selectionToComposer: Seçimi yazı alanına gönder
 keybinds.actions.view.showBrowser: Tarayıcıyı aç/kapat
 keybinds.actions.view.showFiles: Dosya tarayıcısını göster
 keybinds.actions.view.showTerminal: Terminali aç/kapat
@@ -2182,65 +2182,395 @@ messaging.failedClear: '{0} temizlenemedi'
 messaging.failedRevoke: '{0} geri alınamadı'
 messaging.failedSave: '{0} kaydedilemedi'
 messaging.failedUpdate: '{0} güncellenemedi'
-messaging.fieldCopy.BLUEBUBBLES_ALLOW_ALL_USERS.help: Doğruyken BlueBubbles izin listesi atlanır.
-messaging.fieldCopy.BLUEBUBBLES_ALLOW_ALL_USERS.label: Tüm iMessage kullanıcılarına izin ver
-messaging.fieldCopy.DISCORD_ALLOWED_USERS.help: Önerilen. Discord kullanıcı kimlikleri, her kutuya bir tane.
-messaging.fieldCopy.DISCORD_ALLOWED_USERS.label: İzin verilen Discord kullanıcı kimlikleri
-messaging.fieldCopy.DISCORD_ALLOW_ALL_USERS.help: Yalnızca geliştirme için. Doğruyken herkes izin listesi olmadan botunuza mesaj gönderebilir.
-messaging.fieldCopy.DISCORD_ALLOW_ALL_USERS.label: Tüm Discord kullanıcılarına izin ver
-messaging.fieldCopy.DISCORD_BOT_TOKEN.help: Discord Geliştirici Portalı'nda bir uygulama oluşturun, bot ekleyin, sonra tokenını yapıştırın.
-messaging.fieldCopy.DISCORD_BOT_TOKEN.label: Bot tokenı
-messaging.fieldCopy.DISCORD_HOME_CHANNEL.help: Botun proaktif mesajları gönderdiği kanal (cron çıktısı, anımsatıcılar).
-messaging.fieldCopy.DISCORD_HOME_CHANNEL.label: Ana kanal kimliği
-messaging.fieldCopy.DISCORD_HOME_CHANNEL_NAME.help: Günlüklerde ve durum çıktısında ana kanal için görünen ad.
-messaging.fieldCopy.DISCORD_HOME_CHANNEL_NAME.label: Ana kanal adı
-messaging.fieldCopy.DISCORD_REPLY_TO_MODE.help: first, all ya da off.
-messaging.fieldCopy.DISCORD_REPLY_TO_MODE.label: Yanıt stili
-messaging.fieldCopy.MATRIX_ACCESS_TOKEN.label: Erişim tokenı
-messaging.fieldCopy.MATRIX_ALLOWED_USERS.help: Önerilen. @user:server biçiminde kullanıcı kimlikleri, her kutuya bir tane.
-messaging.fieldCopy.MATRIX_ALLOWED_USERS.label: İzin verilen Matrix kullanıcı kimlikleri
-messaging.fieldCopy.MATRIX_HOMESERVER.label: Homeserver URL'si
+messaging.fieldCopy.BLUEBUBBLES_ALLOW_ALL_USERS.help: "İzin listesi olmadan tüm BlueBubbles kullanıcılarına izin verin"
+messaging.fieldCopy.BLUEBUBBLES_ALLOW_ALL_USERS.label: "Tüm BlueBubbles kullanıcılarına izin verilsin mi? (true/false)"
+messaging.fieldCopy.DISCORD_ALLOWED_USERS.help: "Botu kullanmasına izin verilen, virgülle ayrılmış Discord kullanıcı kimlikleri"
+messaging.fieldCopy.DISCORD_ALLOWED_USERS.label: "İzin verilen Discord kullanıcı kimlikleri (virgülle ayrılmış)"
+messaging.fieldCopy.DISCORD_ALLOW_ALL_USERS.help: "Herhangi bir Discord kullanıcısının botu tetiklemesine izin verin (yalnızca geliştirme)"
+messaging.fieldCopy.DISCORD_ALLOW_ALL_USERS.label: "Tüm kullanıcılara izin verilsin mi? (true/false)"
+messaging.fieldCopy.DISCORD_BOT_TOKEN.help: "Geliştirici Portalı'ndaki Discord bot jetonu"
+messaging.fieldCopy.DISCORD_BOT_TOKEN.label: "Discord bot jetonu"
+messaging.fieldCopy.DISCORD_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için varsayılan kanal kimliği"
+messaging.fieldCopy.DISCORD_HOME_CHANNEL.label: "Ana kanal kimliği"
+messaging.fieldCopy.DISCORD_HOME_CHANNEL_NAME.help: "Discord ana kanalının görünen adı"
+messaging.fieldCopy.DISCORD_HOME_CHANNEL_NAME.label: "Ana kanal görünen adı"
+messaging.fieldCopy.DISCORD_REPLY_TO_MODE.help: "Discord yanıt dizisi kipi: 'off' (yanıt başvurusu yok), 'first' (yalnızca ilk parçada yanıt; varsayılan), 'all' (her parçada yanıt)"
+messaging.fieldCopy.DISCORD_REPLY_TO_MODE.label: "Yanıt kipi"
+messaging.fieldCopy.MATRIX_ACCESS_TOKEN.label: "Matrix erişim jetonu"
+messaging.fieldCopy.MATRIX_ALLOWED_USERS.help: "Botu kullanmasına izin verilen, virgülle ayrılmış Matrix kullanıcı kimlikleri (@kullanıcı:sunucu biçiminde)"
+messaging.fieldCopy.MATRIX_ALLOWED_USERS.label: "İzin verilen Matrix kullanıcı kimlikleri (virgülle ayrılmış)"
+messaging.fieldCopy.MATRIX_HOMESERVER.label: "Matrix ana sunucu adresi"
 messaging.fieldCopy.MATRIX_HOMESERVER.placeholder: https://matrix.org
-messaging.fieldCopy.MATRIX_USER_ID.label: Bot kullanıcı kimliği
+messaging.fieldCopy.MATRIX_USER_ID.label: "Matrix kullanıcı kimliği (@kullanıcı:sunucu)"
 messaging.fieldCopy.MATRIX_USER_ID.placeholder: '@hermes:example.org'
-messaging.fieldCopy.MATTERMOST_ALLOWED_USERS.help: Önerilen. Mattermost kullanıcı kimlikleri, her kutuya bir tane.
-messaging.fieldCopy.MATTERMOST_ALLOWED_USERS.label: İzin verilen kullanıcı kimlikleri
-messaging.fieldCopy.MATTERMOST_ALLOW_ALL_USERS.label: Tüm Mattermost kullanıcılarına izin ver
-messaging.fieldCopy.MATTERMOST_HOME_CHANNEL.label: Ana kanal
-messaging.fieldCopy.MATTERMOST_TOKEN.label: Bot tokenı
-messaging.fieldCopy.MATTERMOST_URL.label: Sunucu URL'si
+messaging.fieldCopy.MATTERMOST_ALLOWED_USERS.help: "Botu kullanmasına izin verilen, virgülle ayrılmış Mattermost kullanıcı kimlikleri"
+messaging.fieldCopy.MATTERMOST_ALLOWED_USERS.label: "İzin verilen Mattermost kullanıcı kimlikleri (virgülle ayrılmış)"
+messaging.fieldCopy.MATTERMOST_ALLOW_ALL_USERS.label: "Tüm kullanıcılara izin verilsin mi? (true/false)"
+messaging.fieldCopy.MATTERMOST_HOME_CHANNEL.label: "Ana kanal kimliği"
+messaging.fieldCopy.MATTERMOST_TOKEN.label: "Mattermost bot jetonu"
+messaging.fieldCopy.MATTERMOST_URL.label: "Mattermost sunucu adresi"
 messaging.fieldCopy.MATTERMOST_URL.placeholder: https://mattermost.example.com
-messaging.fieldCopy.QQBOT_HOME_CHANNEL.help: Cron teslimatı için varsayılan kanal veya grup.
-messaging.fieldCopy.QQBOT_HOME_CHANNEL.label: QQ ana kanalı
-messaging.fieldCopy.QQBOT_HOME_CHANNEL_NAME.label: QQ ana kanal adı
-messaging.fieldCopy.QQ_ALLOW_ALL_USERS.label: Tüm QQ kullanıcılarına izin ver
-messaging.fieldCopy.SIGNAL_ACCOUNT.help: signal-cli köprünüzde kayıtlı numara.
-messaging.fieldCopy.SIGNAL_ACCOUNT.label: Telefon numarası
-messaging.fieldCopy.SIGNAL_ALLOWED_USERS.help: Önerilen. Signal tanımlayıcıları, her kutuya bir tane.
-messaging.fieldCopy.SIGNAL_ALLOWED_USERS.label: İzin verilen Signal kullanıcıları
-messaging.fieldCopy.SIGNAL_HTTP_URL.help: Çalışan bir signal-cli REST köprüsünün URL'si.
-messaging.fieldCopy.SIGNAL_HTTP_URL.label: Signal köprü URL'si
+messaging.fieldCopy.QQBOT_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için varsayılan kanal ya da grup."
+messaging.fieldCopy.QQBOT_HOME_CHANNEL.label: "QQ ana kanalı"
+messaging.fieldCopy.QQBOT_HOME_CHANNEL_NAME.label: "QQ ana kanal adı"
+messaging.fieldCopy.QQ_ALLOW_ALL_USERS.label: "Tüm kullanıcılara izin verilsin mi? (true/false)"
+messaging.fieldCopy.SIGNAL_ACCOUNT.help: "E.164 biçiminde Signal hesap telefon numarası (ör. +15551234567)"
+messaging.fieldCopy.SIGNAL_ACCOUNT.label: "Signal hesap numarası"
+messaging.fieldCopy.SIGNAL_ALLOWED_USERS.help: "Bota özel mesaj göndermesine izin verilen, virgülle ayrılmış telefon numaraları ya da UUID'ler"
+messaging.fieldCopy.SIGNAL_ALLOWED_USERS.label: "İzin verilen kullanıcılar (virgülle ayrılmış)"
+messaging.fieldCopy.SIGNAL_HTTP_URL.help: "signal-cli HTTP deamon adresi (ör. http://127.0.0.1:8080)"
+messaging.fieldCopy.SIGNAL_HTTP_URL.label: "signal-cli HTTP adresi"
 messaging.fieldCopy.SIGNAL_HTTP_URL.placeholder: http://127.0.0.1:8080
-messaging.fieldCopy.SLACK_ALLOWED_USERS.help: Önerilen. Slack kullanıcı kimlikleri, her kutuya bir tane.
-messaging.fieldCopy.SLACK_ALLOWED_USERS.label: İzin verilen Slack kullanıcı kimlikleri
-messaging.fieldCopy.SLACK_APP_TOKEN.help: Socket Mode için gereken uygulama düzeyinde token.
-messaging.fieldCopy.SLACK_APP_TOKEN.label: Slack uygulama tokenı
+messaging.fieldCopy.SLACK_ALLOWED_USERS.help: "Hermes'i kullanmasına izin verilen, virgülle ayrılmış Slack üye kimlikleri, ör. U01ABCDEF. Bu olmadan Slack bağlanabilir ama mesajları varsayılan olarak reddeder."
+messaging.fieldCopy.SLACK_ALLOWED_USERS.label: "İzin verilen kullanıcılar (virgülle ayrılmış)"
+messaging.fieldCopy.SLACK_APP_TOKEN.help: "Socket Mode için Slack uygulama düzeyi jetonu (xapp-). Temel Bilgiler → Uygulama Düzeyi Jetonları'ndan alın. Ayrıca Olay Abonelikleri'nin message.im ve message.channels içerdiğinden emin olun."
+messaging.fieldCopy.SLACK_APP_TOKEN.label: "Slack uygulama düzeyi jetonu"
 messaging.fieldCopy.SLACK_APP_TOKEN.placeholder: Slack uygulama tokenını yapıştırın
-messaging.fieldCopy.SLACK_BOT_TOKEN.help: Slack uygulamanızı kurduktan sonra OAuth & Permissions bölümündeki bot tokenını kullanın.
-messaging.fieldCopy.SLACK_BOT_TOKEN.label: Slack bot tokenı
+messaging.fieldCopy.SLACK_BOT_TOKEN.help: "Slack bot jetonu (xoxb-). Uygulamanızı kurduktan sonra OAuth ve İzinler'den alın. Gerekli kapsamlar: chat:write, app_mentions:read, channels:history, groups:history"
+messaging.fieldCopy.SLACK_BOT_TOKEN.label: "Slack bot jetonu"
 messaging.fieldCopy.SLACK_BOT_TOKEN.placeholder: Slack bot tokenını yapıştırın
-messaging.fieldCopy.TELEGRAM_ALLOWED_USERS.help: Önerilen. @userinfobot'tan sayısal kimlikler, her kutuya bir tane. Bu olmadan herkes botunuza mesaj gönderebilir.
-messaging.fieldCopy.TELEGRAM_ALLOWED_USERS.label: İzin verilen Telegram kullanıcı kimlikleri
-messaging.fieldCopy.TELEGRAM_BOT_TOKEN.help: '@BotFather ile bir bot oluşturun, sonra size verdiği tokenı yapıştırın.'
-messaging.fieldCopy.TELEGRAM_BOT_TOKEN.label: Bot tokenı
+messaging.fieldCopy.TELEGRAM_ALLOWED_USERS.help: "Hemen izin verilen, virgülle ayrılmış sayısal Telegram kullanıcı kimlikleri (isteğe bağlı; boş bırakırsanız yeni kullanıcılar DM eşleştirmesiyle onaylanır)"
+messaging.fieldCopy.TELEGRAM_ALLOWED_USERS.label: "İzin verilen kullanıcılar (virgülle ayrılmış)"
+messaging.fieldCopy.TELEGRAM_BOT_TOKEN.help: "@BotFather ile oluşturulan tam Telegram bot jetonu (sayısal bot kimliği, iki nokta ve gizli anahtar)"
+messaging.fieldCopy.TELEGRAM_BOT_TOKEN.label: "Telegram bot jetonu"
 messaging.fieldCopy.TELEGRAM_BOT_TOKEN.placeholder: Telegram bot tokenını yapıştırın
-messaging.fieldCopy.TELEGRAM_PROXY.help: Yalnızca Telegram'ın engellendiği ağlarda gerekir.
-messaging.fieldCopy.TELEGRAM_PROXY.label: Vekil sunucu URL'si
-messaging.fieldCopy.WHATSAPP_ALLOWED_USERS.help: Önerilen. Telefon numaraları veya WhatsApp kimlikleri, her kutuya bir tane.
-messaging.fieldCopy.WHATSAPP_ALLOWED_USERS.label: İzin verilen WhatsApp kullanıcıları
-messaging.fieldCopy.WHATSAPP_ENABLED.help: Aşağıdaki anahtarla otomatik ayarlanır. Neyin gerekli olduğunu bilmiyorsanız ellemeyin.
-messaging.fieldCopy.WHATSAPP_ENABLED.label: WhatsApp köprüsünü aç
-messaging.fieldCopy.WHATSAPP_MODE.label: Köprü modu
+messaging.fieldCopy.TELEGRAM_PROXY.help: "Telegram bağlantıları için vekil sunucu adresi (HTTPS_PROXY'yı geçersiz kılar). http://, https://, socks5:// destekler"
+messaging.fieldCopy.TELEGRAM_PROXY.label: "Telegram vekil sunucusu adresi"
+messaging.fieldCopy.WHATSAPP_ALLOWED_USERS.help: "Botla görüşmesine izin verilen, virgülle ayrılmış WhatsApp kullanıcı kimlikleri"
+messaging.fieldCopy.WHATSAPP_ALLOWED_USERS.label: "İzin verilen kullanıcılar (virgülle ayrılmış)"
+messaging.fieldCopy.WHATSAPP_CLOUD_PHONE_NUMBER_ID.label: "WhatsApp Cloud telefon numarası kimliği"
+messaging.fieldCopy.WHATSAPP_CLOUD_PHONE_NUMBER_ID.help: "Meta Uygulama Panosu'ndaki WhatsApp telefon numarası kimliği (WhatsApp → API Kurulumu)"
+messaging.fieldCopy.WHATSAPP_CLOUD_ACCESS_TOKEN.label: "WhatsApp Cloud erişim jetonu"
+messaging.fieldCopy.WHATSAPP_CLOUD_ACCESS_TOKEN.help: "Kalıcı Sistem Kullanıcısı erişim jetonu"
+messaging.fieldCopy.WHATSAPP_CLOUD_APP_SECRET.label: "WhatsApp Cloud uygulama gizli anahtarı"
+messaging.fieldCopy.WHATSAPP_CLOUD_APP_SECRET.help: "Uygulama gizli anahtarı — X-Hub-Signature-256 webhook doğrulaması için HMAC anahtarı"
+messaging.fieldCopy.WHATSAPP_CLOUD_VERIFY_TOKEN.label: "WhatsApp Cloud doğrulama jetonu"
+messaging.fieldCopy.WHATSAPP_CLOUD_VERIFY_TOKEN.help: "Webhook doğrulama el sıkışması için paylaşılan gizli anahtar (hub.verify_token)"
+messaging.fieldCopy.WHATSAPP_CLOUD_APP_ID.label: "WhatsApp Cloud uygulama kimliği"
+messaging.fieldCopy.WHATSAPP_CLOUD_APP_ID.help: "Meta uygulama kimliği (isteğe bağlı)"
+messaging.fieldCopy.WHATSAPP_CLOUD_WABA_ID.label: "WhatsApp Business Account kimliği"
+messaging.fieldCopy.WHATSAPP_CLOUD_WABA_ID.help: "WhatsApp Business Account kimliği; ayarlıysa gelen webhook'lar bununla eşleşmelidir"
+messaging.fieldCopy.WHATSAPP_CLOUD_WEBHOOK_HOST.label: "Webhook ana bilgisayarı"
+messaging.fieldCopy.WHATSAPP_CLOUD_WEBHOOK_HOST.help: "Webhook bağlama adresi (ayarlı değilse çift yığınlı tüm arabirimler)"
+messaging.fieldCopy.WHATSAPP_CLOUD_WEBHOOK_PORT.label: "Webhook bağlantı noktası"
+messaging.fieldCopy.WHATSAPP_CLOUD_WEBHOOK_PORT.help: "Webhook bağlama bağlantı noktası (varsayılan: 8090)"
+messaging.fieldCopy.WHATSAPP_CLOUD_WEBHOOK_PATH.label: "Webhook yolu"
+messaging.fieldCopy.WHATSAPP_CLOUD_WEBHOOK_PATH.help: "Webhook yolu (varsayılan: /whatsapp/webhook)"
+messaging.fieldCopy.WHATSAPP_CLOUD_API_VERSION.label: "Graph API sürümü"
+messaging.fieldCopy.WHATSAPP_CLOUD_API_VERSION.help: "Graph API sürümü (varsayılan: v20.0)"
+messaging.fieldCopy.WHATSAPP_CLOUD_ALLOWED_USERS.label: "İzin verilen telefon numaraları (virgülle ayrılmış)"
+messaging.fieldCopy.WHATSAPP_CLOUD_ALLOWED_USERS.help: "Botla görüşmesine izin verilen, virgülle ayrılmış WhatsApp telefon numaraları"
+messaging.fieldCopy.WHATSAPP_CLOUD_ALLOW_ALL_USERS.label: "Tüm kullanıcılara izin verilsin mi? (true/false)"
+messaging.fieldCopy.WHATSAPP_CLOUD_ALLOW_ALL_USERS.help: "Herhangi bir WhatsApp kullanıcısının botu tetiklemesine izin verin (yalnızca geliştirme)"
+messaging.fieldCopy.WHATSAPP_CLOUD_DM_POLICY.label: "DM politikası"
+messaging.fieldCopy.WHATSAPP_CLOUD_DM_POLICY.help: "DM politikası: open | allowlist | disabled (ayarlı değilse WHATSAPP_DM_POLICY kullanılır)"
+messaging.fieldCopy.WHATSAPP_CLOUD_HOME_CHANNEL.label: "Ana kanal telefon numarası"
+messaging.fieldCopy.WHATSAPP_CLOUD_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için varsayılan telefon numarası"
+messaging.fieldCopy.A2A_AGENT_NAME.label: "A2A ajan adı"
+messaging.fieldCopy.A2A_AGENT_NAME.help: "Bu ajanın Agent Card'ında duyurulan adı (varsayılan: ana bilgisayar adından türetilir)."
+messaging.fieldCopy.A2A_ALLOW_ALL_USERS.label: "Tüm A2A eşlerine izin verilsin mi? (true/false)"
+messaging.fieldCopy.A2A_ALLOW_ALL_USERS.help: "Kimliği doğrulanmış herhangi bir A2A eşinin ajana erişmesine izin verin (yalnızca geliştirme)."
+messaging.fieldCopy.A2A_BEARER_TOKEN.label: "A2A paylaşılan bearer jetonu (yalnızca yerel için boş bırakın)"
+messaging.fieldCopy.A2A_BEARER_TOKEN.help: "Gelen A2A çağrıları için paylaşılan bearer jetonu (kimlik çağıranın IP adresine döner). Hiçbir türde jeton yoksa yalnızca 127.0.0.1'e bağlanır (uzaktan erişim yok)."
+messaging.fieldCopy.A2A_HOME_CHANNEL.label: "A2A ana kanalı (ya da boş)"
+messaging.fieldCopy.A2A_HOME_CHANNEL.help: "deliver=a2a için zamanlanmış görev ve bildirim teslim hedefi olarak kullanılan görev/bağlam kimliği."
+messaging.fieldCopy.A2A_HOST.label: "A2A bağlama ana bilgisayarı (varsayılan 127.0.0.1)"
+messaging.fieldCopy.A2A_HOST.help: "Gelen bağlama ana bilgisayarı. Varsayılan 127.0.0.1; yalnızca bir bearer jetonu ayarlıysa VE burada izin verirseniz 0.0.0.0 olur."
+messaging.fieldCopy.A2A_PEER_TOKENS.label: "A2A eş başına jetonlar (ad:jeton, virgülle ayrılmış; ya da boş)"
+messaging.fieldCopy.A2A_PEER_TOKENS.help: "Eş başına bearer jetonları ('alice:tok1,bob:tok2'). Her uzak ajan kendi kimlik bilgisini alır; eşleşen ad, hız sınırı, güven ve denetim için kullanılan doğrulanmış kimliktir."
+messaging.fieldCopy.A2A_PORT.label: "A2A bağlantı noktası (varsayılan 9900)"
+messaging.fieldCopy.A2A_PORT.help: "Gelen A2A sunucu bağlantı noktası (varsayılan 9900)."
+messaging.fieldCopy.A2A_PUSH_SECRET.label: "A2A anlık bildirim imzalama gizli anahtarı (ya da boş)"
+messaging.fieldCopy.A2A_PUSH_SECRET.help: "Anlık bildirimleri imzalamak için HMAC gizli anahtarı (varsayılan: paylaşılan bearer jetonu)."
+messaging.fieldCopy.BLUEBUBBLES_ALLOWED_USERS.label: "İzin verilen iMessage adresleri (virgülle ayrılmış)"
+messaging.fieldCopy.BLUEBUBBLES_ALLOWED_USERS.help: "Botla görüşmesine izin verilen, virgülle ayrılmış iMessage adresleri (telefon/eposta)"
+messaging.fieldCopy.BLUEBUBBLES_HOME_CHANNEL.label: "Ana kanal adresi"
+messaging.fieldCopy.BLUEBUBBLES_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için varsayılan iMessage adresi / sohbet GUID'i"
+messaging.fieldCopy.BLUEBUBBLES_HOME_CHANNEL_NAME.label: "Ana kanal adı"
+messaging.fieldCopy.BLUEBUBBLES_HOME_CHANNEL_NAME.help: "Ana kanalın görünen adı"
+messaging.fieldCopy.BLUEBUBBLES_MENTION_PATTERNS.label: "Bahsetme kalıpları"
+messaging.fieldCopy.BLUEBUBBLES_MENTION_PATTERNS.help: "Grup uyandırma sözcüğü düzenli ifadeleri (JSON listesi ya da virgül/satırla ayrılmış); varsayılan Hermes uyandırma sözcükleri"
+messaging.fieldCopy.BLUEBUBBLES_PASSWORD.label: "BlueBubbles sunucu parolası"
+messaging.fieldCopy.BLUEBUBBLES_PASSWORD.help: "BlueBubbles sunucu parolası (BlueBubbles Server → Ayarlar → API)"
+messaging.fieldCopy.BLUEBUBBLES_REQUIRE_MENTION.label: "Gruplarda bahsetme zorunlu olsun mu? (true/false)"
+messaging.fieldCopy.BLUEBUBBLES_REQUIRE_MENTION.help: "Grup sohbetlerinde uyandırma sözcüğü gerekli (varsayılan false)"
+messaging.fieldCopy.BLUEBUBBLES_SEND_READ_RECEIPTS.label: "Okundu bilgisi gönderilsin mi? (true/false)"
+messaging.fieldCopy.BLUEBUBBLES_SEND_READ_RECEIPTS.help: "Gelen mesajları otomatik okundu işaretle (varsayılan true; Private API yardımcısına gerek var)"
+messaging.fieldCopy.BLUEBUBBLES_SERVER_URL.label: "BlueBubbles sunucu adresi"
+messaging.fieldCopy.BLUEBUBBLES_SERVER_URL.help: "BlueBubbles sunucu adresi (ör. http://192.168.1.10:1234)"
+messaging.fieldCopy.BLUEBUBBLES_WEBHOOK_HOST.label: "Webhook ana bilgisayarı"
+messaging.fieldCopy.BLUEBUBBLES_WEBHOOK_HOST.help: "Webhook dinleyicisi bağlama ana bilgisayarı (varsayılan 127.0.0.1)"
+messaging.fieldCopy.BLUEBUBBLES_WEBHOOK_PATH.label: "Webhook yolu"
+messaging.fieldCopy.BLUEBUBBLES_WEBHOOK_PATH.help: "Webhook dinleyici yolu (varsayılan /bluebubbles-webhook)"
+messaging.fieldCopy.BLUEBUBBLES_WEBHOOK_PORT.label: "Webhook bağlantı noktası"
+messaging.fieldCopy.BLUEBUBBLES_WEBHOOK_PORT.help: "Webhook dinleyici bağlantı noktası (varsayılan 8645)"
+messaging.fieldCopy.BUZZ_ALLOWED_USERS.label: "İzin verilen kullanıcılar (virgülle ayrılmış)"
+messaging.fieldCopy.BUZZ_ALLOWED_USERS.help: "Ajanla görüşmesine izin verilen, virgülle ayrılmış npub'lar ya da onaltılık genel anahtarlar"
+messaging.fieldCopy.BUZZ_ALLOW_ALL_USERS.label: "Tüm kullanıcılara izin verilsin mi? (true/false)"
+messaging.fieldCopy.BUZZ_ALLOW_ALL_USERS.help: "Topluluk üyesinin ajanla görüşmesine izin verin (true/false)"
+messaging.fieldCopy.BUZZ_AUTH_TAG.label: "NIP-OA kimlik doğrulama etiketi JSON (ya da boş)"
+messaging.fieldCopy.BUZZ_AUTH_TAG.help: "NIP-42 WebSocket kimlik doğrulaması için isteğe bağlı NIP-OA sahip onayı etiketi JSON"
+messaging.fieldCopy.BUZZ_CHANNELS.label: "Kanal UUID'leri (virgülle ayrılmış)"
+messaging.fieldCopy.BUZZ_CHANNELS.help: "İzlenecek, virgülle ayrılmış kanal UUID'leri (varsayılan: katılınan tüm kanallar)"
+messaging.fieldCopy.BUZZ_CLI_PATH.label: "buzz CLI yolu (ya da boş)"
+messaging.fieldCopy.BUZZ_CLI_PATH.help: "buzz CLI ikili dosyasının yolu (varsayılan: PATH'teki 'buzz', sonra ~/bin/buzz)"
+messaging.fieldCopy.BUZZ_CREDENTIALS_FILE.label: "Kimlik bilgileri dosyası yolu (ya da boş)"
+messaging.fieldCopy.BUZZ_CREDENTIALS_FILE.help: "nsec'i tutan JSON kimlik bilgileri dosyası (BUZZ_PRIVATE_KEY ayarlı değilse yedek)"
+messaging.fieldCopy.BUZZ_HOME_CHANNEL.label: "Ana kanal UUID (ya da boş)"
+messaging.fieldCopy.BUZZ_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için kanal UUID'si (varsayılan: izlenen ilk kanal)"
+messaging.fieldCopy.BUZZ_POLL_INTERVAL.label: "Yoklama aralığı (saniye)"
+messaging.fieldCopy.BUZZ_POLL_INTERVAL.help: "Gelen yoklama taramaları arasındaki saniye (varsayılan: 4)"
+messaging.fieldCopy.BUZZ_PRIVATE_KEY.label: "Nostr özel anahtarı (nsec ya da onaltılık)"
+messaging.fieldCopy.BUZZ_PRIVATE_KEY.help: "Ajanın Buzz kimliği için Nostr özel anahtarı (nsec ya da onaltılık) — tek Buzz gizli anahtarı"
+messaging.fieldCopy.BUZZ_RELAY_URL.label: "Buzz aktarıcı adresi"
+messaging.fieldCopy.BUZZ_RELAY_URL.help: "Buzz topluluk aktarıcısının temel adresi (ör. https://mycommunity.communities.buzz.xyz)"
+messaging.fieldCopy.BUZZ_REPLY_IN_THREAD.label: "Dizide yanıt verilsin mi? (true/false)"
+messaging.fieldCopy.BUZZ_REPLY_IN_THREAD.help: "Yanıtları tetikleyen mesajın altında diziye gönderin (true/false, varsayılan: true); false kanal zaman çizelgesine düz gönderir"
+messaging.fieldCopy.BUZZ_TRANSPORT.label: "Aktarım (auto/websocket/poll)"
+messaging.fieldCopy.BUZZ_TRANSPORT.help: "Gelen aktarımı: auto (WebSocket, yoksa yoklama yedeği; varsayılan), websocket ya da poll"
+messaging.fieldCopy.DINGTALK_CLIENT_ID.label: "İstemci kimliği"
+messaging.fieldCopy.DINGTALK_CLIENT_ID.help: "DingTalk istemci kimliği (Uygulama anahtarı)"
+messaging.fieldCopy.DINGTALK_CLIENT_SECRET.label: "İstemci gizli anahtarı"
+messaging.fieldCopy.DINGTALK_CLIENT_SECRET.help: "DingTalk istemci gizli anahtarı (Uygulama gizli anahtarı)"
+messaging.fieldCopy.EMAIL_ADDRESS.label: "E-posta adresi"
+messaging.fieldCopy.EMAIL_ADDRESS.help: "E-posta hesabı adresi"
+messaging.fieldCopy.EMAIL_ALLOWED_USERS.label: "İzin verilen kullanıcılar (virgülle ayrılmış)"
+messaging.fieldCopy.EMAIL_ALLOWED_USERS.help: "Botla görüşmesine izin verilen, virgülle ayrılmış e-posta adresleri"
+messaging.fieldCopy.EMAIL_AUTHSERV_ID.label: "Alan MTA kimlik doğrulama hizmeti kimliği"
+messaging.fieldCopy.EMAIL_AUTHSERV_ID.help: "Posta sunucunuzun en üstteki Authentication-Results başlığındaki tam kimlik doğrulama hizmeti kimliği, ör. mx.google.com (EMAIL_TRUST_FROM_HEADER=true değilse gerekli)"
+messaging.fieldCopy.EMAIL_HOME_ADDRESS.label: "Ana adres"
+messaging.fieldCopy.EMAIL_HOME_ADDRESS.help: "Zamanlanmış görev ve bildirim teslimi için varsayılan adres"
+messaging.fieldCopy.EMAIL_IMAP_HOST.label: "IMAP ana bilgisayarı"
+messaging.fieldCopy.EMAIL_IMAP_HOST.help: "Gelen yoklama için IMAP ana bilgisayarı (ör. imap.gmail.com)"
+messaging.fieldCopy.EMAIL_PASSWORD.label: "E-posta parolası"
+messaging.fieldCopy.EMAIL_PASSWORD.help: "E-posta hesabı parolası / uygulama parolası"
+messaging.fieldCopy.EMAIL_SMTP_HOST.label: "SMTP ana bilgisayarı"
+messaging.fieldCopy.EMAIL_SMTP_HOST.help: "SMTP ana bilgisayarı (ör. smtp.gmail.com)"
+messaging.fieldCopy.EMAIL_SMTP_PORT.label: "SMTP bağlantı noktası"
+messaging.fieldCopy.EMAIL_SMTP_PORT.help: "SMTP bağlantı noktası (varsayılan 587)"
+messaging.fieldCopy.GOOGLE_CHAT_ALLOWED_USERS.label: "İzin verilen kullanıcı e-postaları (virgülle ayrılmış)"
+messaging.fieldCopy.GOOGLE_CHAT_ALLOWED_USERS.help: "Botla etkileşmesine izin verilen, virgülle ayrılmış kullanıcı e-postaları."
+messaging.fieldCopy.GOOGLE_CHAT_HOME_CHANNEL.label: "Ana alan kimliği (ya da boş)"
+messaging.fieldCopy.GOOGLE_CHAT_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için varsayılan alan (ör. spaces/AAAA...)."
+messaging.fieldCopy.GOOGLE_CHAT_HTTP_EVENTS_AUDIENCE.label: "HTTP olay jetonu hedef kitlesi"
+messaging.fieldCopy.GOOGLE_CHAT_HTTP_EVENTS_AUDIENCE.help: "Google tarafından imzalanmış HTTP olay bearer jetonları için beklenen hedef kitle. Varsayılanı GOOGLE_CHAT_HTTP_EVENTS_URL."
+messaging.fieldCopy.GOOGLE_CHAT_HTTP_EVENTS_SERVICE_ACCOUNT_EMAIL.label: "HTTP olay hizmet hesabı e-postası"
+messaging.fieldCopy.GOOGLE_CHAT_HTTP_EVENTS_SERVICE_ACCOUNT_EMAIL.help: "HTTP olay bearer jetonları için beklenen Google hizmet hesabı e-postası."
+messaging.fieldCopy.GOOGLE_CHAT_HTTP_EVENTS_URL.label: "HTTP olay geri çağrı adresi"
+messaging.fieldCopy.GOOGLE_CHAT_HTTP_EVENTS_URL.help: "Sohbet mesaj olayları için kimliği doğrulanmış HTTP uç noktası."
+messaging.fieldCopy.GOOGLE_CHAT_PROJECT_ID.label: "GCP proje kimliği"
+messaging.fieldCopy.GOOGLE_CHAT_PROJECT_ID.help: "İsteğe bağlı Pub/Sub gelen kipi için GCP proje kimliği. GOOGLE_CLOUD_PROJECT'e döner."
+messaging.fieldCopy.GOOGLE_CHAT_SERVICE_ACCOUNT_JSON.label: "SA JSON yolu (ADC için ya da boş)"
+messaging.fieldCopy.GOOGLE_CHAT_SERVICE_ACCOUNT_JSON.help: "Hizmet Hesabı JSON anahtarının yolu (ya da satır içi JSON). Cloud Run / GCE'de Uygulama Varsayılan Kimlik Bilgilerini kullanmak için boş bırakın. GOOGLE_APPLICATION_CREDENTIALS'a döner."
+messaging.fieldCopy.GOOGLE_CHAT_SUBSCRIPTION_NAME.label: "Pub/Sub abonelik adı"
+messaging.fieldCopy.GOOGLE_CHAT_SUBSCRIPTION_NAME.help: "Çekme kipli gelen olaylar için isteğe bağlı Pub/Sub abonelik yolu."
+messaging.fieldCopy.HERMES_SIMPLEX_TEXT_BATCH_DELAY.label: "Metin toplu gönderim bekleme süresi (saniye, varsayılan 0.8)"
+messaging.fieldCopy.HERMES_SIMPLEX_TEXT_BATCH_DELAY.help: "Hızlı gelen metin mesajlarını tek MessageEvent'te birleştirmek için sakin dönem saniyesi (varsayılan: 0.8) — Telegram'ın metin toplamasıyla aynı kalıp."
+messaging.fieldCopy.IRC_ALLOWED_USERS.label: "İzin verilen takma adlar (virgülle ayrılmış)"
+messaging.fieldCopy.IRC_ALLOWED_USERS.help: "Botla görüşmesine izin verilen, virgülle ayrılmış IRC takma adları"
+messaging.fieldCopy.IRC_ALLOW_ALL_USERS.label: "Tüm kullanıcılara izin verilsin mi? (true/false)"
+messaging.fieldCopy.IRC_ALLOW_ALL_USERS.help: "Kanaldaki herkesin botla görüşmesine izin verin (yalnızca geliştirme)"
+messaging.fieldCopy.IRC_CHANNEL.label: "IRC kanalı"
+messaging.fieldCopy.IRC_CHANNEL.help: "Katılınacak kanal (ör. #hermes — birden çok kanal için virgülle ayırın)"
+messaging.fieldCopy.IRC_HOME_CHANNEL.label: "Ana kanal (ya da boş)"
+messaging.fieldCopy.IRC_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için kanal (varsayılan: IRC_CHANNEL)"
+messaging.fieldCopy.IRC_NICKNAME.label: "Bot takma adı"
+messaging.fieldCopy.IRC_NICKNAME.help: "IRC'de bot takma adı (varsayılan: hermes-bot)"
+messaging.fieldCopy.IRC_NICKSERV_PASSWORD.label: "NickServ parolası (isteğe bağlı)"
+messaging.fieldCopy.IRC_NICKSERV_PASSWORD.help: "Bağlantıda otomatik IDENTIFY için NickServ parolası (isteğe bağlı)"
+messaging.fieldCopy.IRC_PORT.label: "IRC bağlantı noktası"
+messaging.fieldCopy.IRC_PORT.help: "IRC sunucu bağlantı noktası (varsayılan: TLS ile 6697, olmadan 6667)"
+messaging.fieldCopy.IRC_SERVER.label: "IRC sunucusu"
+messaging.fieldCopy.IRC_SERVER.help: "IRC sunucu ana bilgisayar adı (ör. irc.libera.chat)"
+messaging.fieldCopy.IRC_SERVER_PASSWORD.label: "Sunucu parolası (isteğe bağlı)"
+messaging.fieldCopy.IRC_SERVER_PASSWORD.help: "IRC PASS komutu için sunucu parolası (isteğe bağlı)"
+messaging.fieldCopy.IRC_USE_TLS.label: "TLS kullanılsın mı? (true/false)"
+messaging.fieldCopy.IRC_USE_TLS.help: "IRC bağlantısında TLS kullanın (etkinleştirmek için 1/true/yes, varsayılan: 6697 bağlantı noktasında true)"
+messaging.fieldCopy.LINE_ALLOWED_GROUPS.label: "İzin verilen grup kimlikleri (virgülle ayrılmış)"
+messaging.fieldCopy.LINE_ALLOWED_GROUPS.help: "Botun yanıt vereceği, virgülle ayrılmış LINE grup kimlikleri (C önekli)"
+messaging.fieldCopy.LINE_ALLOWED_ROOMS.label: "İzin verilen oda kimlikleri (virgülle ayrılmış)"
+messaging.fieldCopy.LINE_ALLOWED_ROOMS.help: "Botun yanıt vereceği, virgülle ayrılmış LINE oda kimlikleri (R önekli)"
+messaging.fieldCopy.LINE_ALLOWED_USERS.label: "İzin verilen kullanıcı kimlikleri (virgülle ayrılmış)"
+messaging.fieldCopy.LINE_ALLOWED_USERS.help: "Bota özel mesaj göndermesine izin verilen, virgülle ayrılmış LINE kullanıcı kimlikleri (U önekli)"
+messaging.fieldCopy.LINE_ALLOW_ALL_USERS.label: "Tüm kullanıcılara izin verilsin mi? (true/false)"
+messaging.fieldCopy.LINE_ALLOW_ALL_USERS.help: "Herhangi bir LINE kullanıcısının botla görüşmesine izin verin (yalnızca geliştirme — izin listesini devre dışı bırakır)"
+messaging.fieldCopy.LINE_CHANNEL_ACCESS_TOKEN.label: "LINE kanal erişim jetonu"
+messaging.fieldCopy.LINE_CHANNEL_ACCESS_TOKEN.help: "LINE kanal uzun ömürlü erişim jetonu (LINE Geliştirici Konsolu > Mesajlaşma API'si > Kanal erişim jetonu)"
+messaging.fieldCopy.LINE_CHANNEL_SECRET.label: "LINE kanal gizli anahtarı"
+messaging.fieldCopy.LINE_CHANNEL_SECRET.help: "LINE kanal gizli anahtarı (HMAC-SHA256 webhook imza doğrulaması için kullanılır)"
+messaging.fieldCopy.LINE_HOME_CHANNEL.label: "Ana kanal kimliği (ya da boş)"
+messaging.fieldCopy.LINE_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için varsayılan kullanıcı/grup/oda kimliği"
+messaging.fieldCopy.LINE_HOST.label: "Webhook ana bilgisayarı"
+messaging.fieldCopy.LINE_HOST.help: "Webhook bağlama ana bilgisayarı (varsayılan: ayarlı değil → çift yığınlı, IPv4+IPv6 tüm arabirimler)"
+messaging.fieldCopy.LINE_PORT.label: "Webhook bağlantı noktası"
+messaging.fieldCopy.LINE_PORT.help: "Webhook dinleme bağlantı noktası (varsayılan: 8646)"
+messaging.fieldCopy.LINE_PUBLIC_URL.label: "Genel HTTPS temel adresi"
+messaging.fieldCopy.LINE_PUBLIC_URL.help: "LINE'a görsel/ses/video sunmak için genel HTTPS temel adresi (ör. https://my-tunnel.example.com). Bağlama adresi doğrudan erişilebilir değilken medya gönderimi için gerekli."
+messaging.fieldCopy.LINE_SLOW_RESPONSE_THRESHOLD.label: "Yavaş yanıt eşiği (saniye)"
+messaging.fieldCopy.LINE_SLOW_RESPONSE_THRESHOLD.help: "Yavaş LLM geri gönderi düğmesinin tetiklenmesinden önceki saniye (varsayılan: 45; devre dışı bırakmak ve her zaman Push yedeği kullanmak için 0)"
+messaging.fieldCopy.MATRIX_ALLOW_ALL_USERS.label: "Tüm kullanıcılara izin verilsin mi? (true/false)"
+messaging.fieldCopy.MATRIX_ALLOW_ALL_USERS.help: "Herhangi bir Matrix kullanıcısının botu tetiklemesine izin verin (yalnızca geliştirme)"
+messaging.fieldCopy.MATRIX_HOME_CHANNEL.label: "Ana oda kimliği"
+messaging.fieldCopy.MATRIX_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için varsayılan oda kimliği"
+messaging.fieldCopy.MATRIX_HOME_CHANNEL_NAME.label: "Ana oda görünen adı"
+messaging.fieldCopy.MATRIX_HOME_CHANNEL_NAME.help: "Matrix ana odasının görünen adı"
+messaging.fieldCopy.MATRIX_PASSWORD.label: "Matrix parolası"
+messaging.fieldCopy.MATRIX_PASSWORD.help: "Matrix hesabı parolası (MATRIX_ACCESS_TOKEN'a alternatif)"
+messaging.fieldCopy.MATTERMOST_ALLOWED_CHANNELS.label: "İzin verilen kanal kimlikleri (virgülle ayrılmış)"
+messaging.fieldCopy.MATTERMOST_ALLOWED_CHANNELS.help: "Ayarlıysa bot yalnızca bu kanallarda yanıt verir (izin listesi)."
+messaging.fieldCopy.MATTERMOST_FREE_RESPONSE_CHANNELS.label: "Serbest yanıt kanal kimlikleri (virgülle ayrılmış)"
+messaging.fieldCopy.MATTERMOST_FREE_RESPONSE_CHANNELS.help: "@bahsetmenin gerekli olmadığı, virgülle ayrılmış kanal kimlikleri."
+messaging.fieldCopy.MATTERMOST_REPLY_MODE.label: "Yanıt kipi (thread|off)"
+messaging.fieldCopy.MATTERMOST_REPLY_MODE.help: "Yanıtların gönderilme biçimi: 'thread' (iç içe) ya da 'off' (düz). Varsayılan: off."
+messaging.fieldCopy.MATTERMOST_REQUIRE_MENTION.label: "@bahsetme gerekli olsun mu? (true/false)"
+messaging.fieldCopy.MATTERMOST_REQUIRE_MENTION.help: "Kanallarda @bot bahsetmesi gerekli (varsayılan true). Her yerde serbest yanıt için false yapın."
+messaging.fieldCopy.NTFY_ALLOWED_USERS.label: "İzin verilen konu adları (virgülle ayrılmış)"
+messaging.fieldCopy.NTFY_ALLOWED_USERS.help: "İzin verilen, virgülle ayrılmış konu adları (izin listesi)"
+messaging.fieldCopy.NTFY_ALLOW_ALL_USERS.label: "Tüm konulara izin verilsin mi? (true/false)"
+messaging.fieldCopy.NTFY_ALLOW_ALL_USERS.help: "Herhangi bir konunun botla görüşmesine izin verin (yalnızca geliştirme — izin listesini devre dışı bırakır)"
+messaging.fieldCopy.NTFY_HOME_CHANNEL.label: "Ana kanal konusu (ya da boş)"
+messaging.fieldCopy.NTFY_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için varsayılan konu"
+messaging.fieldCopy.NTFY_HOME_CHANNEL_NAME.label: "Ana kanal görünen adı (ya da boş)"
+messaging.fieldCopy.NTFY_HOME_CHANNEL_NAME.help: "Ana kanalın insan tarafından okunabilir etiketi (varsayılan: konu adı)"
+messaging.fieldCopy.NTFY_MARKDOWN.label: "Markdown biçimlendirmesi etkin olsun mu? (true/false)"
+messaging.fieldCopy.NTFY_MARKDOWN.help: "Yanıtları X-Markdown: true başlığıyla gönderin (true/false, varsayılan: false)"
+messaging.fieldCopy.NTFY_PUBLISH_TOPIC.label: "ntfy yayınlama konusu (ya da boş)"
+messaging.fieldCopy.NTFY_PUBLISH_TOPIC.help: "Yanıtların yayınlanacağı konu (varsayılanı NTFY_TOPIC)"
+messaging.fieldCopy.NTFY_SERVER_URL.label: "ntfy sunucu adresi"
+messaging.fieldCopy.NTFY_SERVER_URL.help: "ntfy sunucu adresi (varsayılan: https://ntfy.sh)"
+messaging.fieldCopy.NTFY_TOKEN.label: "ntfy kimlik doğrulama jetonu (ya da boş)"
+messaging.fieldCopy.NTFY_TOKEN.help: "Bearer jetonu ya da Temel kimlik doğrulama için 'kullanıcı:parola' (isteğe bağlı)"
+messaging.fieldCopy.NTFY_TOPIC.label: "ntfy abonelik konusu"
+messaging.fieldCopy.NTFY_TOPIC.help: "Abone olunacak konu adı (ör. hermes-in)"
+messaging.fieldCopy.PHOTON_ALLOWED_USERS.label: "İzin verilen kullanıcılar (virgülle ayrılmış)"
+messaging.fieldCopy.PHOTON_ALLOWED_USERS.help: "Botla görüşmesine izin verilen, virgülle ayrılmış E.164 telefon numaraları"
+messaging.fieldCopy.PHOTON_ALLOW_ALL_USERS.label: "Tüm kullanıcılara izin verilsin mi? (true/false)"
+messaging.fieldCopy.PHOTON_ALLOW_ALL_USERS.help: "Herhangi bir göndericinin botu tetiklemesine izin verin (yalnızca geliştirme — izin listesini devre dışı bırakır)"
+messaging.fieldCopy.PHOTON_DASHBOARD_HOST.label: "Pano ana bilgisayarı"
+messaging.fieldCopy.PHOTON_DASHBOARD_HOST.help: "Photon Dashboard API ana bilgisayarı (varsayılan https://app.photon.codes)"
+messaging.fieldCopy.PHOTON_HOME_CHANNEL.label: "Ana Photon hedefi"
+messaging.fieldCopy.PHOTON_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için varsayılan Photon hedefi: Spectrum alan kimliği, DM GUID'i ya da çıplak E.164 telefon numarası"
+messaging.fieldCopy.PHOTON_HOME_CHANNEL_NAME.label: "Ana kanal görünen adı"
+messaging.fieldCopy.PHOTON_HOME_CHANNEL_NAME.help: "Ana kanalın insan tarafından okunabilir etiketi"
+messaging.fieldCopy.PHOTON_MARKDOWN.label: "Yanıtlar markdown olarak işlensin mi? (true/false)"
+messaging.fieldCopy.PHOTON_MARKDOWN.help: "Ajan yanıtlarını markdown olarak gönderin — iMessage bunu yerel işler, diğer Spectrum platformları düz metne düşürür (true/false, varsayılan true)"
+messaging.fieldCopy.PHOTON_MENTION_PATTERNS.label: "Grup bahsetme kalıpları"
+messaging.fieldCopy.PHOTON_MENTION_PATTERNS.help: "Grup sohbetleri için bahsetme uyandırma sözcüğü düzenli ifadeleri (JSON listesi ya da virgül/satırla ayrılmış; varsayılan Hermes uyandırma sözcükleri)"
+messaging.fieldCopy.PHOTON_NODE_BIN.label: "Node çalıştırılabilir yolu"
+messaging.fieldCopy.PHOTON_NODE_BIN.help: "Node ikili dosyasının yolu (varsayılan: PM'nin sabitlenmiş Node'u, sonra PATH)"
+messaging.fieldCopy.PHOTON_PROJECT_ID.label: "Photon Spectrum proje kimliği"
+messaging.fieldCopy.PHOTON_PROJECT_ID.help: "Spectrum proje kimliği (projenin spectrumProjectId değeri; `hermes photon setup` ile ayarlanır)"
+messaging.fieldCopy.PHOTON_PROJECT_SECRET.label: "Photon proje gizli anahtarı"
+messaging.fieldCopy.PHOTON_PROJECT_SECRET.help: "Spectrum proje kimliğiyle eşleşen proje gizli anahtarı (`hermes photon setup` ile ayarlanır)"
+messaging.fieldCopy.PHOTON_REACTIONS.label: "Tepki dokunmaları etkin olsun mu? (true/false)"
+messaging.fieldCopy.PHOTON_REACTIONS.help: "Mesajlara işlem durumu olarak 👀/👍/👎 dokunması gönderin ve bot mesajlarındaki dokunmaları ajana yönlendirin (true/false, varsayılan false)"
+messaging.fieldCopy.PHOTON_READ_RECEIPTS.label: "Okundu bilgisi gönderilsin mi? (true/false)"
+messaging.fieldCopy.PHOTON_READ_RECEIPTS.help: "Hermes'e iletildikten sonra gelen iMessage'ları okundu işaretleyin (true/false, varsayılan true)"
+messaging.fieldCopy.PHOTON_REQUIRE_MENTION.label: "Grup sohbetlerinde bahsetme gerekli olsun mu?"
+messaging.fieldCopy.PHOTON_REQUIRE_MENTION.help: "Grup sohbeti mesajlarını, bir bahsetme uyandırma sözcüğüyle eşleşmedikçe yok sayın (true/false, varsayılan false)"
+messaging.fieldCopy.PHOTON_SIDECAR_AUTOSTART.label: "Yan araba otomatik başlasın mı?"
+messaging.fieldCopy.PHOTON_SIDECAR_AUTOSTART.help: "Bağlantıda Node yan arabasını başlatın (true/false, varsayılan true)"
+messaging.fieldCopy.PHOTON_SIDECAR_PORT.label: "Yan araba denetim bağlantı noktası"
+messaging.fieldCopy.PHOTON_SIDECAR_PORT.help: "Node yan araba denetimi ve gelen kanal için geri döngü bağlantı noktası (varsayılan 8789)"
+messaging.fieldCopy.PHOTON_SIDECAR_TOKEN.label: "Yan araba jetonu"
+messaging.fieldCopy.PHOTON_SIDECAR_TOKEN.help: "Geri döngü yan araba kanalı için paylaşılan gizli anahtar (varsayılan: başlatma başına rastgele)"
+messaging.fieldCopy.PHOTON_SPECTRUM_HOST.label: "Spectrum API ana bilgisayarı"
+messaging.fieldCopy.PHOTON_SPECTRUM_HOST.help: "Photon Spectrum API ana bilgisayarı (varsayılan https://spectrum.photon.codes)"
+messaging.fieldCopy.PHOTON_TELEMETRY.label: "Spectrum telemetrisi etkin olsun mu? (true/false)"
+messaging.fieldCopy.PHOTON_TELEMETRY.help: "Yan arabada Spectrum SDK telemetrisini etkinleştirin (true/false, varsayılan false; `hermes photon telemetry on|off` ile değiştirin)"
+messaging.fieldCopy.QQ_APP_ID.label: "QQ Uygulama kimliği"
+messaging.fieldCopy.QQ_APP_ID.help: "QQ Open Platform'dan QQ Bot Uygulama kimliği (q.qq.com)"
+messaging.fieldCopy.QQ_CLIENT_SECRET.label: "QQ İstemci gizli anahtarı"
+messaging.fieldCopy.QQ_CLIENT_SECRET.help: "QQ Open Platform'dan QQ Bot İstemci gizli anahtarı"
+messaging.fieldCopy.RAFT_PROFILE.label: "Raft ajan profili"
+messaging.fieldCopy.RAFT_PROFILE.help: "Raft ajan profil takma adı — ayarlandığında bağdaştırıcıyı otomatik etkinleştirir"
+messaging.fieldCopy.SIGNAL_ALLOW_ALL_USERS.label: "Tüm kullanıcılara izin verilsin mi? (true/false)"
+messaging.fieldCopy.SIGNAL_ALLOW_ALL_USERS.help: "Herhangi bir Signal kullanıcısının botla görüşmesine izin verin (yalnızca geliştirme)"
+messaging.fieldCopy.SIGNAL_GROUP_ALLOWED_USERS.label: "İzin verilen grup kimlikleri"
+messaging.fieldCopy.SIGNAL_GROUP_ALLOWED_USERS.help: "Botla görüşmesine izin verilen, virgülle ayrılmış grup kimlikleri (tüm gruplar için *)"
+messaging.fieldCopy.SIGNAL_HOME_CHANNEL.label: "Ana kanal"
+messaging.fieldCopy.SIGNAL_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için varsayılan sohbet (telefon numarası ya da group:<id>)"
+messaging.fieldCopy.SIGNAL_HOME_CHANNEL_NAME.label: "Ana kanal adı"
+messaging.fieldCopy.SIGNAL_HOME_CHANNEL_NAME.help: "Signal ana kanalının görünen adı"
+messaging.fieldCopy.SIGNAL_IGNORE_STORIES.label: "Hikâyeler yok sayılsın mı? (true/false)"
+messaging.fieldCopy.SIGNAL_IGNORE_STORIES.help: "Signal hikâyelerini yok sayın (true/false, varsayılan: true)"
+messaging.fieldCopy.SIGNAL_REQUIRE_MENTION.label: "Gruplarda bahsetme gerekli olsun mu? (true/false)"
+messaging.fieldCopy.SIGNAL_REQUIRE_MENTION.help: "Yalnızca botdan bahseden grup mesajlarını yanıtlayın (true/false, varsayılan: false)"
+messaging.fieldCopy.SIMPLEX_ALLOWED_USERS.label: "İzin verilen kişi kimlikleri (virgülle ayrılmış)"
+messaging.fieldCopy.SIMPLEX_ALLOWED_USERS.help: "Botla görüşmesine izin verilen, virgülle ayrılmış SimpleX kişi kimlikleri"
+messaging.fieldCopy.SIMPLEX_ALLOW_ALL_USERS.label: "Tüm kişilere izin verilsin mi? (true/false)"
+messaging.fieldCopy.SIMPLEX_ALLOW_ALL_USERS.help: "Herhangi bir kişinin botla görüşmesine izin verin (yalnızca geliştirme — izin listesini devre dışı bırakır)"
+messaging.fieldCopy.SIMPLEX_AUTO_ACCEPT.label: "Kişi istekleri otomatik kabul edilsin mi? (true/false)"
+messaging.fieldCopy.SIMPLEX_AUTO_ACCEPT.help: "Gelen kişi isteklerini otomatik kabul edin (varsayılan: true)"
+messaging.fieldCopy.SIMPLEX_GROUP_ALLOWED.label: "İzin verilen grup kimlikleri (virgülle ayrılmış ya da herhangi biri için '*')"
+messaging.fieldCopy.SIMPLEX_GROUP_ALLOWED.help: "Botun katılacağı, virgülle ayrılmış SimpleX grup kimlikleri ya da herhangi bir gruba izin için '*'. Boş bırakırsanız grup mesajları tümüyle yok sayılır (daha güvenli varsayılan — bir gruptaki bot her üyenin trafiğini işler)."
+messaging.fieldCopy.SIMPLEX_HOME_CHANNEL.label: "Ana kanal kişi/grup kimliği (ya da boş)"
+messaging.fieldCopy.SIMPLEX_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için varsayılan kişi/grup kimliği"
+messaging.fieldCopy.SIMPLEX_HOME_CHANNEL_NAME.label: "Ana kanal görünen adı (ya da boş)"
+messaging.fieldCopy.SIMPLEX_HOME_CHANNEL_NAME.help: "Ana kanalın insan tarafından okunabilir etiketi (varsayılan: kimlik)"
+messaging.fieldCopy.SIMPLEX_WS_URL.label: "SimpleX deamon WebSocket adresi"
+messaging.fieldCopy.SIMPLEX_WS_URL.help: "simplex-chat deamonunun WebSocket adresi (ör. ws://127.0.0.1:5225)"
+messaging.fieldCopy.SLACK_ALLOW_ALL_USERS.label: "Tüm kullanıcılara izin verilsin mi? (true/false)"
+messaging.fieldCopy.SLACK_ALLOW_ALL_USERS.help: "Herhangi bir Slack kullanıcısının botu tetiklemesine izin verin (yalnızca geliştirme)"
+messaging.fieldCopy.SLACK_HOME_CHANNEL.label: "Ana kanal kimliği"
+messaging.fieldCopy.SLACK_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için varsayılan kanal kimliği (C ile başlar)"
+messaging.fieldCopy.SLACK_HOME_CHANNEL_NAME.label: "Ana kanal görünen adı"
+messaging.fieldCopy.SLACK_HOME_CHANNEL_NAME.help: "Slack ana kanalının görünen adı"
+messaging.fieldCopy.SLACK_THREAD_REQUIRE_MENTION.label: "Slack dizilerinde bahsetme gerekli olsun mu? (true/false)"
+messaging.fieldCopy.SLACK_THREAD_REQUIRE_MENTION.help: "Üst düzey serbest yanıt kanallarını korurken Slack dizi yanıtları için açık @bahsetme gerekli"
+messaging.fieldCopy.SMS_ALLOWED_USERS.label: "İzin verilen kullanıcılar (virgülle ayrılmış)"
+messaging.fieldCopy.SMS_ALLOWED_USERS.help: "Botla görüşmesine izin verilen, virgülle ayrılmış telefon numaraları"
+messaging.fieldCopy.SMS_HOME_CHANNEL.label: "Ana numara"
+messaging.fieldCopy.SMS_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için varsayılan telefon numarası"
+messaging.fieldCopy.TEAMS_ALLOWED_USERS.label: "İzin verilen kullanıcılar (virgülle ayrılmış)"
+messaging.fieldCopy.TEAMS_ALLOWED_USERS.help: "Botla görüşmesine izin verilen, virgülle ayrılmış Teams kullanıcı kimlikleri / UPN'ler"
+messaging.fieldCopy.TEAMS_ALLOW_ALL_USERS.label: "Tüm kullanıcılara izin verilsin mi? (true/false)"
+messaging.fieldCopy.TEAMS_ALLOW_ALL_USERS.help: "Herhangi bir Teams kullanıcısının botu tetiklemesine izin verin (yalnızca geliştirme)"
+messaging.fieldCopy.TEAMS_CLIENT_ID.label: "Teams / Azure AD istemci kimliği"
+messaging.fieldCopy.TEAMS_CLIENT_ID.help: "Azure AD uygulama (Bot Framework) istemci kimliği"
+messaging.fieldCopy.TEAMS_CLIENT_SECRET.label: "Teams / Azure AD istemci gizli anahtarı"
+messaging.fieldCopy.TEAMS_CLIENT_SECRET.help: "Azure AD uygulama istemci gizli anahtarı"
+messaging.fieldCopy.TEAMS_GRAPH_ACCESS_TOKEN.label: "Graph erişim jetonu (ya da boş)"
+messaging.fieldCopy.TEAMS_GRAPH_ACCESS_TOKEN.help: "graph kipinde toplantı özeti teslimi için Microsoft Graph erişim jetonu"
+messaging.fieldCopy.TEAMS_HOME_CHANNEL.label: "Ana kanal (ya da boş)"
+messaging.fieldCopy.TEAMS_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için varsayılan sohbet/kanal kimliği"
+messaging.fieldCopy.TEAMS_HOME_CHANNEL_NAME.label: "Ana kanal görünen adı"
+messaging.fieldCopy.TEAMS_HOME_CHANNEL_NAME.help: "Teams ana kanalının görünen adı"
+messaging.fieldCopy.TEAMS_HOST.label: "Webhook ana bilgisayarı"
+messaging.fieldCopy.TEAMS_HOST.help: "Webhook bağlama ana bilgisayarı (varsayılan: ayarlı değil → çift yığınlı, IPv4+IPv6 tüm arabirimler)"
+messaging.fieldCopy.TEAMS_INCOMING_WEBHOOK_URL.label: "Gelen webhook adresi (ya da boş)"
+messaging.fieldCopy.TEAMS_INCOMING_WEBHOOK_URL.help: "webhook kipinde toplantı özeti teslimi için gelen webhook adresi (adresin kendisi kimlik bilgisidir)"
+messaging.fieldCopy.TEAMS_PORT.label: "Webhook bağlantı noktası"
+messaging.fieldCopy.TEAMS_PORT.help: "Webhook dinleme bağlantı noktası (Bot Framework varsayılanı: 3978)"
+messaging.fieldCopy.TEAMS_REQUIRE_MENTION.label: "Kanallarda ve grup sohbetlerinde @bahsetme gerekli olsun mu? (true/false)"
+messaging.fieldCopy.TEAMS_REQUIRE_MENTION.help: "Yalnızca botdan @bahseden ya da bota yanıt veren kanal/grup sohbeti mesajlarını yanıtlayın (varsayılan false; uygulama RSC mesaj okuma onayı aldıktan sonra gerekli)"
+messaging.fieldCopy.TEAMS_TENANT_ID.label: "Teams / Azure AD kiracı kimliği"
+messaging.fieldCopy.TEAMS_TENANT_ID.help: "Bot uygulamasını barındıran Azure AD kiracı kimliği"
+messaging.fieldCopy.TELEGRAM_ALLOW_ALL_USERS.label: "Tüm kullanıcılara izin verilsin mi? (true/false)"
+messaging.fieldCopy.TELEGRAM_ALLOW_ALL_USERS.help: "Herhangi bir Telegram kullanıcısının botu tetiklemesine izin verin (yalnızca geliştirme)"
+messaging.fieldCopy.TELEGRAM_HOME_CHANNEL.label: "Ana kanal kimliği"
+messaging.fieldCopy.TELEGRAM_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için varsayılan sohbet kimliği"
+messaging.fieldCopy.TELEGRAM_HOME_CHANNEL_NAME.label: "Ana kanal görünen adı"
+messaging.fieldCopy.TELEGRAM_HOME_CHANNEL_NAME.help: "Telegram ana kanalının görünen adı"
+messaging.fieldCopy.TELEGRAM_WEBHOOK_SECRET.label: "Webhook gizli anahtarı"
+messaging.fieldCopy.TELEGRAM_WEBHOOK_SECRET.help: "Telegram'ın her webhook güncellemesiyle gönderdiği gizli jeton (TELEGRAM_WEBHOOK_URL ile gerekli)"
+messaging.fieldCopy.TWILIO_ACCOUNT_SID.label: "Twilio Hesap SID'si"
+messaging.fieldCopy.TWILIO_ACCOUNT_SID.help: "Twilio Hesap SID'si"
+messaging.fieldCopy.TWILIO_AUTH_TOKEN.label: "Twilio Kimlik Doğrulama Jetonu"
+messaging.fieldCopy.TWILIO_AUTH_TOKEN.help: "Twilio Kimlik Doğrulama Jetonu"
+messaging.fieldCopy.TWILIO_PHONE_NUMBER.label: "Twilio telefon numarası"
+messaging.fieldCopy.TWILIO_PHONE_NUMBER.help: "Twilio telefon numarası (SMS gönderebilen, E.164 biçiminde)"
+messaging.fieldCopy.WHATSAPP_ALLOW_ALL_USERS.label: "Tüm kullanıcılara izin verilsin mi? (true/false)"
+messaging.fieldCopy.WHATSAPP_ALLOW_ALL_USERS.help: "Herhangi bir WhatsApp kullanıcısının botu tetiklemesine izin verin (yalnızca geliştirme)"
+messaging.fieldCopy.WHATSAPP_DM_POLICY.label: "WhatsApp DM politikası"
+messaging.fieldCopy.WHATSAPP_DM_POLICY.help: "WhatsApp özel mesajlarının nasıl yetkilendirildiği"
+messaging.fieldCopy.WHATSAPP_HOME_CHANNEL.label: "Ana kanal kimliği"
+messaging.fieldCopy.WHATSAPP_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için varsayılan sohbet kimliği"
+messaging.fieldCopy.WHATSAPP_HOME_CHANNEL_NAME.label: "Ana kanal görünen adı"
+messaging.fieldCopy.WHATSAPP_HOME_CHANNEL_NAME.help: "WhatsApp ana kanalının görünen adı"
+messaging.fieldCopy.WHATSAPP_ENABLED.help: "WhatsApp bağdaştırıcısını etkinleştirin (Node.js köprüsünün çalışması gerekir)"
+messaging.fieldCopy.WHATSAPP_ENABLED.label: "WhatsApp etkin olsun mu? (true/false)"
+messaging.fieldCopy.WHATSAPP_MODE.label: "Köprü kipi"
 messaging.filter: Süzgeç
 messaging.filterShow: Göster
 messaging.gatewayStopped: Mesajlaşma ağ geçidi durdu
@@ -2248,7 +2578,7 @@ messaging.getCredentials: Kimlik bilgilerinizi alın
 messaging.hintGatewayStopped: Bağlanmak için ağ geçidini durum çubuğundan başlatın.
 messaging.hintPendingRestart: Bu değişikliği uygulamak için ağ geçidini durum çubuğundan yeniden başlatın.
 messaging.keyCleared: '{0} temizlendi'
-messaging.listEntryPlaceholder: Bir kimlik girin
+messaging.listEntryPlaceholder: Kimlik girin
 messaging.loadFailed: Mesajlaşma platformları yüklenemedi
 messaging.loading: Mesajlaşma platformları yükleniyor...
 messaging.manage: Yönet
@@ -3073,7 +3403,7 @@ sessionImport.you: Siz
 settings.about.channel.allChanges: Tüm değişiklikleri gör
 settings.about.channel.branch: 'Dal: {0}'
 settings.about.channel.change: Değiştir
-settings.about.channel.description: Stable yalnızca yayınlanan sürümler kurar. Every commit, değişiklikler girildikçe ana dalı izler.
+settings.about.channel.description: Kararlı kanal yalnızca yayınlanmış sürümleri kurar. Her commit kanalı, değişiklikler geldikçe ana dalı izler.
 settings.about.channel.detailsLabel: Kanal
 settings.about.channel.failed: Güncelleme kanalı değiştirilemedi
 settings.about.channel.heldBody: Bu derleme, {0} stabil sürümünden daha yeni. Oturumlarınız zaten {0} tarafından açılamayan bir ağ geçidi çalışma zamanı kullanıyor, bu yüzden Hermes daha yeni bir stabil sürüm çıkana kadar bu derlemede kalır.
@@ -3095,19 +3425,19 @@ settings.appearance.appActionsDesc: Ayarlar, Düzen ve HUD'un başlık çubuğun
 settings.appearance.appActionsLeft: Sol
 settings.appearance.appActionsRight: Sağ
 settings.appearance.appActionsTitle: Uygulama Eylemleri
-settings.appearance.backdropDesc: Konuşmanın arkasındaki soluk heykel görüntüsü.
+settings.appearance.backdropDesc: Sohbetin arka planında soluk bir heykel görüntüsü.
 settings.appearance.backdropTitle: Sohbet Arkaplanı
 settings.appearance.chatFontDesc: Sohbet ve uygulamasının geri kalanı için yüklü bir yazı tipi seçin. OpenDyslexic gibi okunabilirlik yüzleri için kullanışlıdır; tema yazı tipini kullanmak için boş bırakın.
 settings.appearance.chatFontPlaceholder: OpenDyslexic veya bir CSS yazı tipi yığını
 settings.appearance.chatFontPreview: Önizleme
 settings.appearance.chatFontReset: Tema yazı tipini kullan
-settings.appearance.chatFontSample: The quick brown fox jumps over the lazy dog. 0123456789
+settings.appearance.chatFontSample: Pijamalı hasta, yağız şoföre çabucak güvendi. 0123456789
 settings.appearance.chatFontTitle: Sohbet Yazı Tipi
 settings.appearance.chatTextScaleDesc: Konuşma metnini ve mesaj düzenleyiciyi UI Scale'e göre ölçekler. Kenar çubukları ve denetimler aynı boyutta kalır.
 settings.appearance.chatTextScaleTitle: Sohbet Metni Boyutu
 settings.appearance.colorMode: Renk Modu
 settings.appearance.colorModeDesc: Sabit bir mod seçin veya Hermes'in sistem ayarınızı izlemesine izin verin.
-settings.appearance.composerPopoutDesc: Oluşturucunun yuvasından sürüklenmesine izin verin. Kapalıyken altta yerinde kalır.
+settings.appearance.composerPopoutDesc: Yazı alanının bağlı olduğu yerden sürüklenmesine izin verin. Kapalıyken altta yerinde kalır.
 settings.appearance.composerPopoutTitle: Yüzen Oluşturucu
 settings.appearance.embedsAlways: Her zaman
 settings.appearance.embedsAsk: Sor
@@ -3115,7 +3445,7 @@ settings.appearance.embedsDesc: Zengin önizlemeler üçüncü taraf sitelerden 
 settings.appearance.embedsOff: Kapalı
 settings.appearance.embedsReset: '{0} izin verilen hizmeti sıfırla'
 settings.appearance.embedsTitle: Satır İçi Yerleştirmeler
-settings.appearance.fileBrowserDesc: Bir çalışma alanı açıkken sohbetin yanında dosya tarayıcısını gösterin. Başlık çubuğundaki anahtar da bunu değiştirir.
+settings.appearance.fileBrowserDesc: Bir çalışma alanı açıkken sohbetin yanında dosya tarayıcısını gösterin. Başlık çubuğundaki düğme de bunu değiştirir.
 settings.appearance.fileBrowserTitle: Dosya Tarayıcısı
 settings.appearance.hideCodeDiffsDesc: Dosya düzenlemelerini kod olmadan, eklenen/kaldırılan satır sayılarıyla satır içi araç satırları olarak gösterin.
 settings.appearance.hideCodeDiffsTitle: Kod farklarını gizle
@@ -3191,11 +3521,11 @@ settings.appearance.tabStripAuto: Otomatik
 settings.appearance.tabStripDesc: Bir bölgenin üstünde sekmeleri gösterin. Tek bir panel için otomatik gizlenir, başka bir sohbet veya karo bölgesi açıkken gösterilir.
 settings.appearance.tabStripNever: Hiçbir zaman
 settings.appearance.tabStripTitle: Sekme Şeridi
-settings.appearance.technical: Technical
+settings.appearance.technical: Teknik
 settings.appearance.technicalDesc: Ham araç argümanlarını/sonuçlarını ve düşük seviyeli ayrıntıları içerir.
 settings.appearance.terminalFontDesc: Masaüstü terminalleri için yüklü bir yazı tipi seçin. Nerd Fonts, Powerlevel10k ve kabuk simgelerini görüntüler; yerleşik JetBrains Mono'yi kullanmak için boş bırakın.
 settings.appearance.terminalFontPlaceholder: MesloLGS NF veya bir CSS yazı tipi yığını
-settings.appearance.terminalFontPreview: Glyph önizleme
+settings.appearance.terminalFontPreview: Simge önizlemesi
 settings.appearance.terminalFontReset: Varsayılanı kullan
 settings.appearance.terminalFontTitle: Terminal Yazı Tipi
 settings.appearance.textDirection.auto: Otomatik
@@ -3507,7 +3837,7 @@ settings.config.failedLoad: Ayarlar yüklenemedi
 settings.config.imported: Yapılandırma içe aktarıldı
 settings.config.invalidJson: Geçersiz yapılandırma JSON'u
 settings.config.keepAwakeAlways: Her zaman
-settings.config.keepAwakeDesc: Bu makinanın uyumasını engelleyin. “Çalışırken” yalnızca bir tur devam ederken tutar, böylece gece boyunca süren çalıştırmalar dizüstü bilgisayarı hafta boyunca uyanık tutmaya gerek kalmadan hayatta kalır. Ekran hâlâ kararabilir.
+settings.config.keepAwakeDesc: Bu makinenin uyumasını engelleyin. “Çalışırken” yalnızca bir tur sürerken etkin kalır; böylece gece boyunca süren çalıştırmalar, dizüstü bilgisayarı hafta boyunca uyanık tutmaya gerek kalmadan çalışmaya devam eder. Ekran hâlâ kararabilir.
 settings.config.keepAwakeOff: Kapalı
 settings.config.keepAwakeTitle: Bilgisayarı uyanık tut
 settings.config.keepAwakeWhileWorking: Çalışırken
@@ -3641,6 +3971,7 @@ settings.exportConfig: Yapılandırmayı dışa aktar
 settings.exportFailed: Dışa aktarma başarısız
 settings.fieldDescriptions.agent.imageInputMode: Görüntü eklerinin modele nasıl gönderildiğini denetler.
 settings.fieldDescriptions.agent.maxTurns: Hermes'in bir çalıştırmayı durdurmadan önceki araç çağrısı turlarının üst sınırı.
+settings.fieldDescriptions.agent.serviceTier: "Hızlı kip: fast = her zaman, auto = her turun ilk N saniyesi, cold = yalnızca ilk tur"
 settings.fieldDescriptions.approvals.mode: Hermes'in açık onay gerektiren komutları nasıl ele aldığı.
 settings.fieldDescriptions.approvals.timeout: Onay istemlerinin zaman aşımına uğramadan önce bekleme süresi.
 settings.fieldDescriptions.auxiliary.compression.timeout: Yardımcı sıkıştırma modelini çağrı başına beklenecek saniye (varsayılan 120). Yavaş yerel modeller için artırın.
@@ -3689,7 +4020,7 @@ settings.fieldDescriptions.voice.gptLive.voice: GPT-Live modu için ses. Özel s
 settings.fieldDescriptions.voice.voiceChatMode: 'zincirli: konuşmadan metne → Hermes → metinden konuşmaya, aşağıdaki sağlayıcılarla. gpt-live: tam çift yönlü bir OpenAI ses modeli (gpt-live-1) dinler ve konuşur, her gerçek isteği Hermes''e devreder — seçtiğiniz her model tüm araç setiyle yanıtlar. Bir OpenAI API anahtarı gerekir; ses katmanı dakikada $0.05 faturalandırır.'
 settings.fieldLabels.agent.apiMaxRetries: API Yeniden Denemesi
 settings.fieldLabels.agent.imageInputMode: Görüntü Eki
-settings.fieldLabels.agent.maxTurns: Maks. Ajan Adımı
+settings.fieldLabels.agent.maxTurns: Maks. ajan adımı
 settings.fieldLabels.agent.serviceTier: Hizmet Katmanı
 settings.fieldLabels.agent.toolUseEnforcement: Araç Kullanımı Zorlaması
 settings.fieldLabels.approvals.mcpReloadConfirm: MCP Yeniden Yüklemelerini Onayla
@@ -3853,9 +4184,9 @@ settings.gateway.incompleteTitle: Uzak ağ geçidi eksik
 settings.gateway.incompleteToken: Uzak'a geçmeden önce bir uzak URL ve oturum tokenı girin.
 settings.gateway.incompleteTokenTest: Denetlemeden önce bir uzak URL ve oturum tokenı girin.
 settings.gateway.intro: Varsayılan olarak yerel. Bu uygulamanın başka bir yerde bir Hermes arka ucunu sürmesi gerektiğinde uzak'ı kullanın. Ağ geçidi bağlantıları makine düzeyindedir; profiller bağlandığınız ağ geçitlerinden keşfedilir.
-settings.gateway.keychainEncryptionDesc: Varsayılan olarak kapalı. Açıkken, ağ geçidi tokenları ve oturum açma kimlik bilgileri sistem keychain'inizle şifrelenir (Keychain Access, GNOME Keyring ya da Windows DPAPI) — sisteminiz izin ya da parola isteyebilir. Kapalıyken, yalnızca kullanıcı hesabınız tarafından okunabilir düz dosyalar olarak saklanır.
+settings.gateway.keychainEncryptionDesc: Varsayılan olarak kapalı. Açıkken, ağ geçidi tokenları ve oturum açma kimlik bilgileri işletim sistemi anahtar zincirinizle şifrelenir (Keychain Access, GNOME Keyring ya da Windows DPAPI) — sisteminiz izin ya da parola isteyebilir. Kapalıyken, yalnızca kullanıcı hesabınızın okuyabildiği düz metin dosyaları olarak saklanır.
 settings.gateway.keychainEncryptionFailed: Gizli bilgi şifrelemesi değiştirilemedi
-settings.gateway.keychainEncryptionTitle: Kayıtlı gizli bilgileri OS keychain'iyle şifrele
+settings.gateway.keychainEncryptionTitle: Kayıtlı gizli bilgiler için işletim sistemi anahtar zinciriyle şifreleme
 settings.gateway.loading: Ağ geçidi ayarları yükleniyor...
 settings.gateway.localDesc: localhost üzerinde özel bir Hermes arka ucu başlatın. Bu varsayılandır ve çevrimdışı çalışır.
 settings.gateway.localTitle: Yerel ağ geçidi
@@ -3871,7 +4202,7 @@ settings.gateway.probeError: Hermes bu adrese ulaşamıyor. URL'yi ve diğer bil
 settings.gateway.probing: Bu ağ geçidinin nasıl kimlik doğruladığı denetleniyor…
 settings.gateway.reachableTitle: Uzak ağ geçidiye ulaşılabiliyor
 settings.gateway.remoteAuthHint: Barındırılan ağ geçitleri OAuth ya da kullanıcı adı ve parola kullanır; kendi barındırdıklarınız bir oturum tokenı kullanabilir.
-settings.gateway.remoteDesc: Bu masaüstü kabuğunu uzak bir Hermes arka ucuna bağlayın.
+settings.gateway.remoteDesc: Bu masaüstü uygulamasını uzak bir Hermes arka ucuna bağlayın.
 settings.gateway.remoteTitle: Uzak ağ geçidi
 settings.gateway.remoteUrlDesc: Uzak panelli arka uç için temel URL. Yol önekleri desteklenir, örneğin /hermes.
 settings.gateway.remoteUrlTitle: Uzak URL
@@ -3893,7 +4224,7 @@ settings.gateway.signedOutMessage: Uzak ağ geçidi oturumu temizlendi.
 settings.gateway.signedOutTitle: Oturumdan çıkıldı
 settings.gateway.sshButtonsHint: Kaydet bir sonraki başlatmada uygulanır. Bağlan şimdi yeniden bağlanır.
 settings.gateway.sshConnect: Bağlan
-settings.gateway.sshDesc: Hermes uzak makinede SSH üzerinden başlatılır ve bu uygulamaya tünelenir — sizin başlatacağınız ya da açığa çıkaracağınız bir şey yok. Ana bilgisayara anahtar tabanlı SSH erişimi gerekir.
+settings.gateway.sshDesc: Hermes uzak makinede SSH üzerinden başlatılır ve bu uygulamaya tünel üzerinden bağlanır; sizin başlatmanız ya da dışa açmanız gereken bir şey yoktur. Ana bilgisayara anahtar tabanlı SSH erişimi gerekir.
 settings.gateway.sshErrAuth: SSH kimlik doğrulaması başarısız. Anahtarınızı ssh-agent'a yükleyin (ssh-add) ya da ~/.ssh/config'te bir IdentityFile ayarlayın — Hermes ssh'yi etkileşimsiz çalıştırır.
 settings.gateway.sshErrHostKey: Ana bilgisayar anahtarı son bağlandığınızdan beri DEĞİŞTİ. Bunun beklenen bir şey olduğunu doğrulayın, sonra ssh-keygen -R <host> çalıştırıp yeniden bağlanın.
 settings.gateway.sshErrInteractiveAuth: Tailscale SSH etkileşimli bir tarayıcı denetimi gerektiriyor. Terminal'de `ssh <host> true` çalıştırın, denetimi tamamlayıp yeniden deneyin — Hermes SSH'yi etkileşimsiz çalıştırır.
@@ -4210,6 +4541,8 @@ settings.model.change: Değiştir
 settings.model.chooseFromList: Listeden seç
 settings.model.customModel: Özel model…
 settings.model.customModelPlaceholder: Model kimliği
+settings.model.searchModels: Model ara
+settings.model.noModelsMatch: Aramanıza uygun model yok.
 settings.model.defaultsFailed: Model varsayılanları kaydedilemedi
 settings.model.defaultsLabel: Varsayılanlar
 settings.model.fallbackAdd: Yedek ekle
@@ -4581,7 +4914,7 @@ settings.providers.searchKeys: Sağlayıcılarda ara…
 settings.providers.signOutConfirm: Bu hesaba oturum açmış diğer cihazlar bağlı kalır.
 settings.providers.signOutLocal: Bu cihazda oturumu kapat
 settings.quickEntry.active: Kısayol etkin.
-settings.quickEntry.enabledDesc: Global bir kısayolla her yerden küçük bir oluşturucu çağırın ve Hermes'i açmadan bir istem gönderin.
+settings.quickEntry.enabledDesc: Evrensel bir kısayolla her yerden hızlı sohbet penceresini çağırın ve Hermes’i açmadan bir istem gönderin.
 settings.quickEntry.enabledTitle: Hızlı Giriş
 settings.quickEntry.invalidShortcut: Geçerli bir kısayol değil. En az bir değiştirici tuşu ekleyin.
 settings.quickEntry.shortcutDesc: En az bir değiştirici tuşu gerekir, örn. CommandOrControl+Shift+Space.
@@ -4817,7 +5150,7 @@ settings.toolsets.webUsedForExtract: Çıkarma arka ucu
 settings.toolsets.webUsedForSearch: Arama arka ucu
 settings.uninstallSection.appLabel: 'Uygulama:'
 settings.uninstallSection.checkingInstalled: Nein yüklü olduğu denetleniyor…
-settings.uninstallSection.chooseHowMuch: Ne kadarının kaldırılacağını seçin. Uygulama işi bitirmek için kapanır; geri dönmek için yükleyiciyi istediğiniz zaman yeniden açın.
+settings.uninstallSection.chooseHowMuch: Ne kaldırılacağını seçin. Uygulama, işi bitirmek için kapanır; geri dönmek için yükleyiciyi istediğiniz zaman yeniden açın.
 settings.uninstallSection.confirmBody: Bu, {0} kaldırır. Bu geri alınamaz.
 settings.uninstallSection.confirmUninstall: Kaldırmayı onayla
 settings.uninstallSection.couldNotStart: Kaldırma başlatılamadı.
@@ -4952,7 +5285,7 @@ shell.approvalMode.smartDescription: Eylemleri otomatik değerlendir ve gerekti�
 shell.approvalMode.title: Onay modu
 shell.gatewayMenu.address: Adres
 shell.gatewayMenu.checkAgain: Yeniden denetle
-shell.gatewayMenu.checkingInference: Çıkarım denetleniyor
+shell.gatewayMenu.checkingInference: Model çıkarımı denetleniyor
 shell.gatewayMenu.collapseAgentsFor: '{0} için aracıları daralt'
 shell.gatewayMenu.connected: Bağlı
 shell.gatewayMenu.connecting: Bağlanıyor
@@ -4962,9 +5295,9 @@ shell.gatewayMenu.deviceActions: 'Cihaz ayrıntıları ve eylemleri: {0}'
 shell.gatewayMenu.disconnected: Bağlantı kesik
 shell.gatewayMenu.expandAgentsFor: '{0} için aracıları genişlet'
 shell.gatewayMenu.gateway: Ağ geçidi
-shell.gatewayMenu.inferenceLabel: Çıkarım
-shell.gatewayMenu.inferenceNotReady: Çıkarım hazır değil
-shell.gatewayMenu.inferenceReady: Çıkarım hazır
+shell.gatewayMenu.inferenceLabel: Model çıkarımı
+shell.gatewayMenu.inferenceNotReady: Model çıkarımı hazır değil
+shell.gatewayMenu.inferenceReady: Model çıkarımı hazır
 shell.gatewayMenu.machineSettings: Ağ geçitleri
 shell.gatewayMenu.machineStatus: '{0} durumu: {1}'
 shell.gatewayMenu.messagingPlatforms: Mesajlaşma platformları
@@ -6156,3 +6489,94 @@ zones.zoneCount: '{0} bölge'
 zones.zoneEditorTitle: Bölge düzenleyici
 zones.zoneMenuLabel: '{0} için bölge seçenekleri'
 zones.zoneTag: '{0} bölge'
+
+messaging.fieldCopy.MATTERMOST_TOKEN.help: "Mattermost bot jetonu ya da kişisel erişim jetonu"
+messaging.fieldCopy.MATTERMOST_URL.help: "Mattermost sunucu adresi (ör. https://mm.example.com)"
+messaging.fieldCopy.MATTERMOST_ALLOW_ALL_USERS.help: "Herhangi bir Mattermost kullanıcısının botu tetiklemesine izin verin (yalnızca geliştirme)"
+messaging.fieldCopy.MATTERMOST_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için varsayılan kanal kimliği"
+messaging.fieldCopy.MATRIX_ACCESS_TOKEN.help: "Matrix erişim jetonu (parola oturum açmasına yeğlenir)"
+messaging.fieldCopy.MATRIX_HOMESERVER.help: "Matrix ana sunucu adresi (ör. https://matrix.example.org)"
+messaging.fieldCopy.MATRIX_USER_ID.help: "Matrix kullanıcı kimliği (ör. @hermes:example.org)"
+messaging.fieldCopy.MATRIX_REQUIRE_MENTION.label: "@bahsetme gerekli olsun mu? (true/false)"
+messaging.fieldCopy.MATRIX_REQUIRE_MENTION.help: "Matrix odalarında @bahsetme gerekli (varsayılan: true). Tüm mesajlara yanıt vermek için false yapın."
+messaging.fieldCopy.MATRIX_FREE_RESPONSE_ROOMS.label: "Serbest yanıt oda kimlikleri (virgülle ayrılmış)"
+messaging.fieldCopy.MATRIX_FREE_RESPONSE_ROOMS.help: "Botun @bahsetmesiz yanıt verdiği, virgülle ayrılmış Matrix oda kimlikleri"
+messaging.fieldCopy.MATRIX_AUTO_THREAD.label: "Odalarda otomatik dizi oluşturulsun mu? (true/false)"
+messaging.fieldCopy.MATRIX_AUTO_THREAD.help: "Matrix odalarındaki mesajlar için otomatik dizi oluşturun (varsayılan: true)"
+messaging.fieldCopy.MATRIX_DM_AUTO_THREAD.label: "Özel mesajlarda otomatik dizi oluşturulsun mu? (true/false)"
+messaging.fieldCopy.MATRIX_DM_AUTO_THREAD.help: "Matrix özel mesajları için otomatik dizi oluşturun (varsayılan: false)"
+messaging.fieldCopy.MATRIX_DEVICE_ID.label: "Matrix cihaz kimliği (yeniden başlatmalarda aynı kalır)"
+messaging.fieldCopy.MATRIX_DEVICE_ID.help: "E2EE kalıcılığı için yeniden başlatmalarda aynı kalan Matrix cihaz kimliği (ör. HERMES_BOT)"
+messaging.fieldCopy.MATRIX_RECOVERY_KEY.label: "Matrix kurtarma anahtarı"
+messaging.fieldCopy.MATRIX_RECOVERY_KEY.help: "Cihaz anahtarı döndürmesinden sonra çapraz imzalama doğrulaması için Matrix kurtarma anahtarı (Element: Ayarlar → Güvenlik → Kurtarma Anahtarı)"
+messaging.fieldCopy.QQ_ALLOW_ALL_USERS.help: "Herhangi bir QQ kullanıcısının botu tetiklemesine izin verin (yalnızca geliştirme)"
+messaging.fieldCopy.QQBOT_HOME_CHANNEL_NAME.help: "QQ ana kanalının görünen adı"
+messaging.fieldCopy.WHATSAPP_MODE.help: "WhatsApp köprüsünün çalışma kipi (bağdaştırıcı)"
+messaging.fieldCopy.API_SERVER_ENABLED.label: "API sunucusu etkin olsun mu? (true/false)"
+messaging.fieldCopy.API_SERVER_ENABLED.help: "OpenAI uyumlu API sunucusunu etkinleştirin (true/false). Open WebUI, LobeChat vb. ön uçların bağlanmasına izin verir."
+messaging.fieldCopy.API_SERVER_KEY.label: "API sunucusu anahtarı"
+messaging.fieldCopy.API_SERVER_KEY.help: "API sunucusu kimlik doğrulaması için bearer jetonu. API sunucusu etkinken gerekli; anahtar yoksa sunucu başlamaz."
+messaging.fieldCopy.API_SERVER_PORT.label: "API sunucusu bağlantı noktası"
+messaging.fieldCopy.API_SERVER_PORT.help: "API sunucusu bağlantı noktası (varsayılan: 8642)."
+messaging.fieldCopy.API_SERVER_HOST.label: "API sunucusu ana bilgisayarı"
+messaging.fieldCopy.API_SERVER_HOST.help: "API sunucusu ana bilgisayarı/bağlama adresi (varsayılan: 127.0.0.1). API_SERVER_KEY geri döngü bağlamalarında bile gereklidir."
+messaging.fieldCopy.API_SERVER_MODEL_NAME.label: "API sunucusu model adı"
+messaging.fieldCopy.API_SERVER_MODEL_NAME.help: "/v1/models'de duyurulan model adı. Varsayılan: profil adı (ya da 'hermes-agent'). Çok kullanıcılı OpenWebUI kurulumlarında yararlıdır."
+messaging.fieldCopy.GATEWAY_ALLOW_ALL_USERS.label: "Tüm kullanıcılara izin verilsin mi? (true/false)"
+messaging.fieldCopy.GATEWAY_ALLOW_ALL_USERS.help: "Tüm kullanıcıların mesajlaşma botlarıyla etkileşmesine izin verin (true/false). Varsayılan: false."
+messaging.fieldCopy.GATEWAY_PROXY_URL.label: "Uzak Hermes API sunucusu adresi"
+messaging.fieldCopy.GATEWAY_PROXY_URL.help: "Mesajları iletmek için uzak bir Hermes API sunucusunun adresi (vekil kip). Ayarlıysa ağ geçidi yalnızca platform G/Ç'sini işler; tüm ajan işi uzak sunucuya devredilir."
+messaging.fieldCopy.GATEWAY_PROXY_KEY.label: "Uzak API sunucusu kimlik doğrulama anahtarı"
+messaging.fieldCopy.GATEWAY_PROXY_KEY.help: "Uzak Hermes API sunucusuyla kimlik doğrulamak için bearer jetonu (vekil kip). Uzak ana bilgisayardaki API_SERVER_KEY ile eşleşmelidir."
+messaging.fieldCopy.WEBHOOK_ENABLED.label: "Webhook'lar etkin olsun mu? (true/false)"
+messaging.fieldCopy.WEBHOOK_ENABLED.help: "GitHub, GitLab vb. kaynaklardan olay almak için webhook platformu bağdaştırıcısını etkinleştirin."
+messaging.fieldCopy.WEBHOOK_PORT.label: "Webhook bağlantı noktası"
+messaging.fieldCopy.WEBHOOK_PORT.help: "Webhook HTTP sunucusu bağlantı noktası (varsayılan: 8644)."
+messaging.fieldCopy.WEBHOOK_SECRET.label: "Webhook gizli anahtarı"
+messaging.fieldCopy.WEBHOOK_SECRET.help: "Webhook imza doğrulaması için genel HMAC gizli anahtarı (config.yaml'da rota başına değiştirilebilir)."
+messaging.fieldCopy.HERMES_MOBILE_PUSH_RELAY_URL.label: "Aktarıcı adresi"
+messaging.fieldCopy.HERMES_MOBILE_PUSH_RELAY_URL.help: "Anlık bildirim aktarıcısı bildirimlerinin ve cihaz uyandırma isteklerinin gönderildiği temel adres"
+messaging.fieldCopy.HERMES_MOBILE_PUSH_INSTALL_KEY.label: "Kurulum anahtarı"
+messaging.fieldCopy.HERMES_MOBILE_PUSH_INSTALL_KEY.help: "Bu Hermes kurulumunu cihazlarınızla eşleştiren kurulum anahtarı (mobil uygulamadan oluşturulur)"
+messaging.fieldCopy.QQ_ALLOWED_USERS.label: "İzin verilen QQ kullanıcıları"
+messaging.fieldCopy.QQ_ALLOWED_USERS.help: "Botu kullanmasına izin verilen, virgülle ayrılmış QQ kullanıcı OpenID'leri"
+messaging.fieldCopy.QQ_GROUP_ALLOWED_USERS.label: "İzin verilen QQ grupları"
+messaging.fieldCopy.QQ_GROUP_ALLOWED_USERS.help: "Botla etkileşmesine izin verilen, virgülle ayrılmış QQ grup OpenID'leri"
+messaging.fieldCopy.QQBOT_HOME_CHANNEL_THREAD_ID.label: "QQ ana kanal dizi kimliği"
+messaging.fieldCopy.QQBOT_HOME_CHANNEL_THREAD_ID.help: "Hedef bir dizi olduğunda QQ ana kanalı için dizi kimliği"
+messaging.fieldCopy.QQ_MARKDOWN_SUPPORT.label: "QQ markdown desteği"
+messaging.fieldCopy.QQ_MARKDOWN_SUPPORT.help: "Bot izinliyken QQ mesajlarını markdown olarak gönderin (true/false)"
+messaging.fieldCopy.QQ_SANDBOX.label: "QQ korumalı alan kipi"
+messaging.fieldCopy.QQ_SANDBOX.help: "Geliştirme testi için QQ korumalı alan kipini etkinleştirin (true/false)"
+messaging.fieldCopy.QQ_PORTAL_HOST.label: "QQ Open Platform portal ana bilgisayarı"
+messaging.fieldCopy.QQ_PORTAL_HOST.help: "QQ Open Platform portal ana bilgisayarı (varsayılan q.qq.com)"
+messaging.fieldCopy.QQ_STT_API_KEY.label: "QQ ses yazısı API anahtarı"
+messaging.fieldCopy.QQ_STT_API_KEY.help: "QQ ses yazısı yedeği için API anahtarı"
+messaging.fieldCopy.QQ_STT_BASE_URL.label: "QQ ses yazısı temel adresi"
+messaging.fieldCopy.QQ_STT_BASE_URL.help: "QQ ses yazısı sağlayıcısının temel adresi"
+messaging.fieldCopy.QQ_STT_MODEL.label: "QQ ses yazısı modeli"
+messaging.fieldCopy.QQ_STT_MODEL.help: "QQ ses yazısı sağlayıcısının model adı"
+messaging.fieldCopy.WEIXIN_ACCOUNT_ID.label: "iLink Bot hesap kimliği"
+messaging.fieldCopy.WEIXIN_ACCOUNT_ID.help: "hermes gateway setup ile QR oturum açmasıyla alınan iLink Bot hesap kimliği"
+messaging.fieldCopy.WEIXIN_TOKEN.label: "iLink Bot jetonu"
+messaging.fieldCopy.WEIXIN_TOKEN.help: "hermes gateway setup ile QR oturum açmasıyla alınan iLink Bot jetonu"
+messaging.fieldCopy.WEIXIN_BASE_URL.label: "iLink API temel adresi"
+messaging.fieldCopy.WEIXIN_BASE_URL.help: "QR oturum açmasıyla kaydedilen iLink API temel adresi (varsayılan: https://ilinkai.weixin.qq.com)"
+messaging.fieldCopy.WEIXIN_CDN_BASE_URL.label: "iLink CDN temel adresi"
+messaging.fieldCopy.WEIXIN_CDN_BASE_URL.help: "iLink medya CDN temel adresi (varsayılan: https://novac2c.cdn.weixin.qq.com/c2c)"
+messaging.fieldCopy.WEIXIN_DM_POLICY.label: "DM politikası (pairing|open|allowlist|disabled)"
+messaging.fieldCopy.WEIXIN_DM_POLICY.help: "Özel mesaj politikası: pairing, open, allowlist ya da disabled (varsayılan: pairing)"
+messaging.fieldCopy.WEIXIN_GROUP_POLICY.label: "Grup politikası (disabled|open|allowlist)"
+messaging.fieldCopy.WEIXIN_GROUP_POLICY.help: "Grup sohbeti politikası: disabled, open ya da allowlist (varsayılan: disabled)"
+messaging.fieldCopy.WEIXIN_ALLOWED_USERS.label: "İzin verilen kullanıcılar (virgülle ayrılmış)"
+messaging.fieldCopy.WEIXIN_ALLOWED_USERS.help: "Bota özel mesaj göndermesine izin verilen, virgülle ayrılmış Weixin kullanıcı kimlikleri"
+messaging.fieldCopy.WEIXIN_GROUP_ALLOWED_USERS.label: "İzin verilen grup sohbeti kimlikleri (virgülle ayrılmış)"
+messaging.fieldCopy.WEIXIN_GROUP_ALLOWED_USERS.help: "WEIXIN_GROUP_POLICY=allowlist iken izin verilen, virgülle ayrılmış grup sohbeti kimlikleri"
+messaging.fieldCopy.WEIXIN_ALLOW_ALL_USERS.label: "Tüm kullanıcılara izin verilsin mi? (true/false)"
+messaging.fieldCopy.WEIXIN_ALLOW_ALL_USERS.help: "Herhangi bir Weixin kullanıcısının botu tetiklemesine izin verin"
+messaging.fieldCopy.WEIXIN_HOME_CHANNEL.label: "Ana kanal kimliği"
+messaging.fieldCopy.WEIXIN_HOME_CHANNEL.help: "Zamanlanmış görev ve bildirim teslimi için varsayılan sohbet kimliği"
+messaging.fieldCopy.WEIXIN_HOME_CHANNEL_NAME.label: "Ana kanal görünen adı"
+messaging.fieldCopy.WEIXIN_HOME_CHANNEL_NAME.help: "Weixin ana kanalının görünen adı"
+messaging.fieldCopy.WEIXIN_SPLIT_MULTILINE_MESSAGES.label: "Çok satırlı mesajlar bölünsün mü? (true/false)"
+messaging.fieldCopy.WEIXIN_SPLIT_MULTILINE_MESSAGES.help: "Çok satırlı yanıtın her satırını ayrı mesaj olarak gönderin (varsayılan: false)"
