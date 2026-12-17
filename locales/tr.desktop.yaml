@@ -2093,7 +2093,7 @@ freeTier.setupFailed.gateClosed: Hermes'in bu sürümü bir Nous hesabı olmadan
   Oturum açın ya da bir tane oluşturun; ücretsizdir ve yalnızca bir dakika sürer.
 freeTier.setupFailed.generic: Hermes oturum açmadan ücretsiz erişimi kuramadı. Oturum
   açmak ücretsizdir ya da başka bir sağlayıcı bağlayın.
-freeTier.setupFailed.locked: Bu oturum oturum açmadan devam edemez. Devam etmek için
+freeTier.setupFailed.locked: Oturum açmadan devam edemez. Devam etmek için
   oturum açın ya da ücretsiz bir Nous hesabı oluşturun.
 freeTier.setupFailed.paused: Oturum açmadan Hermes kullanmak bir an için duraklatıldı.
   Hermes denetlemeye devam edecek. Oturum açmak ücretsizdir ve sizi hemen harekete
