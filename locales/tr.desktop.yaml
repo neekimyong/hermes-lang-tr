@@ -6120,8 +6120,7 @@ shell.statusbar.customizeTitle: Durum çubuğunda göster
 shell.statusbar.desktopVersion: Hermes Desktop v{0}
 shell.statusbar.failed: '{0} başarısız'
 shell.statusbar.focusedSince: Odaklandığı süre
-shell.statusbar.focusedSinceTitle: Bu sohbetin odağa geldiği andan beri geçen süre
-  — bir turun ne kadar çalıştığı değil
+shell.statusbar.focusedSinceTitle: Bu sohbet odasına odaklandığınızdan beri geçen süre — bir turun süresi değil
 shell.statusbar.gateway: Ağ geçidi
 shell.statusbar.gatewayChecking: denetleniyor
 shell.statusbar.gatewayConnecting: bağlanıyor
