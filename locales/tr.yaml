@@ -5011,8 +5011,6 @@ tips:
   t065: hermes sessions stats platforma göre oturum sayılarını ve veritabanı boyutunu
     gösterir.
   t066: hermes sessions prune --older-than 30 eski oturumları temizler.
-  t067: hermes skills search react --source skills-sh skills.sh genel dizininde arama
-    yapar.
   t068: hermes skills check kurulu hub becerilerini yukarı akış güncellemeleri için
     tarar.
   t069: hermes skills tap add myorg/skills-repo özel bir GitHub beceri kaynağı ekler.
