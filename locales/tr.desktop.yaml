@@ -3058,10 +3058,10 @@ preview.unsavedChanges: Kaydedilmemiş değişiklikler
 preview.web.addComments: '{0} yorum ekle'
 preview.web.address: Adres
 preview.web.addressPlaceholder: Adres girin
-preview.web.annotate: Ekle
-preview.web.annotateFailed: Mod ekleme modu başlatılamadı
+preview.web.annotate: Not ekle
+preview.web.annotateFailed: Not ekleme modu başlatılamadı
 preview.web.annotateNeedPage: Önce uygulama içi tarayıcıda bir sayfa açın.
-preview.web.annotateOn: Eklemeyi durdur
+preview.web.annotateOn: Not eklemeyi durdur
 preview.web.appFailedToBoot: Önizleme uygulaması başlatılamadı
 preview.web.askRestart: Hermes'ten sunucuyu yeniden başlatmasını iste
 preview.web.blankPageBody: Gezinmek için yukarıya bir adres yazın ya da Hermes'ten
@@ -8950,7 +8950,7 @@ commandCenter.maintenance.debugShareSentDesc: Bu bağlantıyı yalnızca Nous ç
 commandCenter.maintenance.debugShareViewLink: Çalışan bağlantısı
 commandCenter.maintenance.idCopied: Referans kimliği kopyalandı
 composer.followUpPlaceholders.0: Bir takip gönder
-composer.followUpPlaceholders.1: daha fazla bağlam ekle
+composer.followUpPlaceholders.1: ekle more context
 composer.followUpPlaceholders.2: İsteği iyileştir
 composer.followUpPlaceholders.3: Sırada ne var?
 composer.followUpPlaceholders.4: Devam et
@@ -9032,7 +9032,7 @@ desktop.branchHistoryUnreadable: Sohbetin kayıtlı geçmişi okunamadı, bu yü
 desktop.sttCheckFailed: Bu ajan için konuşma metnine çevirme açık olup olmadığını
   kontrol edemedi. Tekrar deneyin.
 intro.custom: ()=>[]
-keybinds.actions.session.undoArchive: geri al arşiv
+keybinds.actions.session.undoArchive: geri al archive
 modelPicker.customModelUse: '{0} adlı modeli {1} üzerinde özel model olarak kullan'
 notifications.actions.undoArchive: geri al
 notifications.errors.gatewayConnectionChanged: Bu işlem sürerken Hermes yeniden bağlandı.
@@ -9255,8 +9255,8 @@ settings.quickEntry.ask: Hermes'e sor…
 settings.quickEntry.attachWindow: Pencere…
 settings.quickEntry.captureExpired: Bu pencere yakalama süresi doldu.
 settings.quickEntry.currentChat: Mevcut sohbet
-settings.quickEntry.disconnected: bağlı değil — yeniden bağlanmak için Hermes'i aç
-settings.quickEntry.newSession: yeni sohbet
+settings.quickEntry.disconnected: bağlı değil — open Hermes to reconnect
+settings.quickEntry.newSession: yeni chat
 settings.quickEntry.sendFailed: İstem gönderilemedi.
 settings.quickEntry.sendTo: Gönder
 settings.quickEntry.targetSession: Hedef sohbet
@@ -9294,8 +9294,8 @@ shell.gatewayMenu.cloudMachine: Hermes Bulut Makinesi
 shell.modelMenu.allowanceRemaining: '%{0} kaldı'
 shell.modelMenu.allowanceUsed: '%{0} kullanıldı'
 shell.modelMenu.modelShares: Modellere göre kullanım payı
-shell.modelMenu.sessionExpired: Oturum doldu
-shell.modelMenu.sessionExpiredDetail: Oturumun süresi doldu. Devam etmek için yeniden bağlanın.
+shell.modelMenu.sessionExpired: oturum expired
+shell.modelMenu.sessionExpiredDetail: Your oturum expired. Reconnect to resume.
 shell.modelMenu.signInExpired: Giriş süresi doldu
 shell.modelMenu.usageLastKnown: '%{0} kaldı ({1})'
 shell.modelMenu.usageUnavailable: Kullanım geçici olarak kullanılamıyor
