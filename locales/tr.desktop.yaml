@@ -6119,7 +6119,7 @@ shell.statusbar.cron: Cron
 shell.statusbar.customizeTitle: Durum çubuğunda göster
 shell.statusbar.desktopVersion: Hermes Desktop v{0}
 shell.statusbar.failed: '{0} başarısız'
-shell.statusbar.focusedSince: Odağındayken
+shell.statusbar.focusedSince: Odaklandığı süre
 shell.statusbar.focusedSinceTitle: Bu sohbetin odağa geldiği andan beri geçen süre
   — bir turun ne kadar çalıştığı değil
 shell.statusbar.gateway: Ağ geçidi
@@ -8966,7 +8966,7 @@ composer.newSessionPlaceholders.6: Bir hedefle başla
 composer.portalPlaceholders.0: '{0}''a sorabilirsiniz'
 composer.portalPlaceholders.1: '{0} bir görev verin'
 composer.portalPlaceholders.2: '{0} ile bir şey otomatikleştir'
-composer.turnOffDictation: Turn kapalı dictation
+composer.turnOffDictation: Sözlü kaydı kapat
 composer.voiceAccessAddKey: API anahtarı ekle
 composer.voiceAccessApiKeyOnly: Yalnızca {0} API anahtarı
 composer.voiceAccessAuto: Önce abonelik, sonra API anahtarı
