@@ -9231,3 +9231,8 @@ statusStack.control.dismissGoal: kapat goal
 statusStack.control.goalIdleDays: boşta {0} gün
 statusStack.control.goalIdleHours: boşta {0} saat
 statusStack.goalNeedsYou: Goal bekleniyor açık you
+redesign.agentDirectory.yourAgents: Ajanlarınız
+redesign.agentDirectory.allAgents: Tüm ajanlar
+redesign.agentDirectory.aiAccountsKeys: Yapay zeka hesapları ve anahtarları
+redesign.agentDirectory.sharedByAllAgents: "Tüm ajanlarınız tarafından paylaşılır. Ayarlar'dan yönetilir."
+redesign.agentDirectory.openInSettings: "Ayarlar'da aç"
