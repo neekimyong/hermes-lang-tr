@@ -130,8 +130,7 @@ assistant.approval.deny: Reddet
 assistant.approval.denyReason: Reddetme nedeni
 assistant.approval.denyReasonPlaceholder: Hermes'e nedenini söyleyin (istek üzerine)
 assistant.approval.device.badge: Bilgisayarınız
-assistant.approval.device.badgeHint: Bu, aracının çalıştığı yerden değil, bilgisayarınızda
-  çalıştı.
+assistant.approval.device.badgeHint: 'Bu, ajanın çalıştığı yerden değil, bilgisayarınızda çalıştı.'
 assistant.approval.gatewayDisconnected: Hermes şu an çevrimdışı. Komut hâlâ yanıtınızı
   bekliyor (onay zaman aşımına kadar). Yeniden bağlanın, sonra tekrar gönderin.
 assistant.approval.jumpToApproval: Onay gerekiyor
@@ -877,8 +876,8 @@ catalog.updateAvailable: Güncelleme
 catalog.updatedDate: Güncelleme
 catalog.updatesAvailable: Güncellemeler · {0}
 catalog.version: Sürüm
-chatAgentChip.hideAgentName: Aracı adını gizle
-chatAgentChip.showAgentName: Aracı adını göster
+chatAgentChip.hideAgentName: 'Ajan adını gizle'
+chatAgentChip.showAgentName: 'Ajan adını göster'
 commandCenter.actionDone: bitti
 commandCenter.actionFailed: başarısız
 commandCenter.actionRunning: çalışıyor
@@ -886,8 +885,8 @@ commandCenter.actionStartedWaiting: Eylem başladı, durum bekleniyor...
 commandCenter.actions: '{0} eylem'
 commandCenter.activeChats: Etkin sohbetler
 commandCenter.actualCost: gerçek {0}
-commandCenter.agentLabel: Aracı
-commandCenter.allAgents: Tüm aracılar
+commandCenter.agentLabel: 'Ajan'
+commandCenter.allAgents: 'Tüm ajanlar'
 commandCenter.appearance: Görünüm
 commandCenter.archivedChats: Arşivlenmiş sohbetler
 commandCenter.back: Geri
@@ -1359,8 +1358,7 @@ composer.stopShort: Durdur
 composer.stopSpeakingReplies: Yanıtları sesli okumayı durdur
 composer.switchProfileFailed: '{0} profiline geçilemedi'
 composer.switchingProfile: '{0} profiline geçiliyor…'
-composer.switchingProfileSlow: Hâlâ bağlanılıyor. Şimdi gönderdiğiniz iletiler bekleyecek
-  ve bu aracıya gidecek.
+composer.switchingProfileSlow: 'Hâlâ bağlanıyor. Şimdi gönderdiğiniz iletiler bekleyecek ve bu ajana gidecek.'
 composer.talkToHermes: Hermes ile konuş
 composer.terminalSelectionMissingBody: Göndermeden önce terminal satırlarını yeniden
   seçin (Ctrl/Cmd+L) — bu çipin özgün metni yok.
@@ -1396,7 +1394,7 @@ composer.wakeWordLabel: Uyandırma sözcüğü
 composer.wakeWordListening: 'Uyandırma sözcüğü: “{0}” — dinliyor'
 composer.wakeWordOff: 'Uyandırma sözcüğü: “{0}” — kapalı'
 composer.wakeWordPausedVoice: 'Uyandırma sözcüğü: “{0}” — sesli sohbet sırasında duraklatıldı'
-composer.willSendTo: '{0} aracına gönderilecek'
+composer.willSendTo: '{0} ajanına gönderilecek'
 connectorOffer.body: Gmail veya Slack gibi bağlandığınız uygulamaları hesabınızda
   tutmak için ücretsiz bir Nous hesabıyla oturum açın.
 connectorOffer.heading: Bağlı uygulamalarınızı koruyun
@@ -1551,7 +1549,7 @@ connectorsPage.dialog.moreActions: Diğer eylemler
 connectorsPage.dialog.nousLine: Nous uygulamaları profilde değil, hesabınızı izler.
 connectorsPage.dialog.openPlugins: Eklentiler sekmesini aç
 connectorsPage.dialog.orgLink: Bağlayıcı yönetimini aç
-connectorsPage.dialog.orgNote: Kuruluşunuz {0} aracını kapattı.
+connectorsPage.dialog.orgNote: 'Kuruluşunuz {0} ajanını kapattı.'
 connectorsPage.dialog.providedByPlugin: '{0} eklentisi tarafından sağlanır'
 connectorsPage.dialog.removeServerBody: Giriş bu bilgisayardaki mcp.json'dan çıkar.
   Başka hiçbir şey silinmez.
@@ -2009,7 +2007,7 @@ firstRun.guide.providers: Bir sağlayıcı bağlayın
 firstRun.guide.ready: Modeliniz hazır.
 firstRun.guide.resume: Kuruluma devam et
 firstRun.guide.skip: Kurulumu atla
-firstRun.guide.title: Aracınızı kurun
+firstRun.guide.title: 'Ajanınızı kurun'
 firstRun.guide.upgradeRequired: Bu makinedeki Hermes'in oturumsuz kurulum için güncellenmesi
   gerekiyor. O makinede hermes update çalıştırın, Hermes'i yeniden başlatın ve yeniden
   deneyin. Sohbetleriniz değişmedi.
@@ -2981,19 +2979,13 @@ onboarding.update: Güncelle
 onboarding.useApiKeyInstead: API anahtarı kullan
 onboarding.verifyingCode: Kodunuz {0} ile doğrulanıyor...
 onboarding.waitingAuthorize: Yetkilendirmeniz bekleniyor...
-pageDescriptions.agent: Bu aracının neler yapabildiği, neler bildiği ve kendi başına
-  ne zaman çalıştığı.
-pageDescriptions.behavior: Aracılarınızın sizinle nasıl konuştuğu ve sohbette neleri
-  gösterdiği.
-pageDescriptions.library: Aracılarınızın oluşturduğu ya da kaydettiği görseller, dosyalar
-  ve bağlantılar, hepsi tek yerde.
+pageDescriptions.agent: 'Bu ajanın neler yapabildiği, neler bildiği ve kendi başına ne zaman çalıştığı.'
+pageDescriptions.behavior: 'Ajanlarınızın sizinle nasıl konuştuğu ve sohbette neleri gösterdiği.'
+pageDescriptions.library: 'Ajanlarınızın oluşturduğu ya da kaydettiği görseller, dosyalar ve bağlantılar, hepsi tek yerde.'
 pageDescriptions.mainModel: Yeni sohbetlerin başladığı model ve ne kadar derin düşündüğü.
-pageDescriptions.projectsDiscovery: Aracılarınızın bu bilgisayarda nerede çalıştığı
-  ve Hermes'in projeler için hangi klasörlere baktığı.
-pageDescriptions.providers: Aracılarınızın çalıştığı yapay zekâ hizmetleri. Bir hesapla
-  oturum açın ya da bir anahtar ekleyin.
-pageDescriptions.toolsKeys: Aracılarınızın web arama ya da ses gibi dış araçları kullanmasını
-  sağlayan anahtarlar.
+pageDescriptions.projectsDiscovery: 'Ajanlarınızın bu bilgisayarda nerede çalıştığı ve Hermes''in projeler için hangi klasörlere baktığı.'
+pageDescriptions.providers: 'Ajanlarınızın çalıştığı yapay zekâ hizmetleri. Bir hesapla oturum açın ya da bir anahtar ekleyin.'
+pageDescriptions.toolsKeys: 'Ajanlarınızın web arama ya da ses gibi dış araçları kullanmasını sağlayan anahtarlar.'
 preview.binaryBody: '{0} önizlemesi okunamaz metin gösterebilir.'
 preview.binaryTitle: Bu ikili bir dosya gibi görünüyor
 preview.closePane: Önizleme panelini kapat
@@ -3790,65 +3782,61 @@ settings.appearance.vibeHeartsDesc: Teşekkür ettiğinizde, ily, good bot dedi�
 settings.appearance.vibeHeartsTitle: Vibe Kalpleri
 settings.backup.acknowledge: Bunun {0} yerine geçeceğini anlıyorum
 settings.backup.backup: Yedekle
-settings.backup.backupCommand: Bu aracıyı yedekle
+settings.backup.backupCommand: 'Bu ajanı yedekle'
 settings.backup.backupFailed: Yedekleme tamamlanmadı
 settings.backup.backupHelp: 'Her şey tek dosyada: her profil, ayarlar, bellek, beceriler,
   zamanlamalar, sohbet geçmişi ve anahtarlar. Gizli tutun.'
-settings.backup.backupKept: '{0} konumunda aracıda saklandı'
+settings.backup.backupKept: '{0} konumunda ajanın üzerinde saklandı'
 settings.backup.backupRunning: Yedekleniyor…
 settings.backup.backupSaved: Kaydedildi.
-settings.backup.backupTitle: Bu aracıyı yedekle
+settings.backup.backupTitle: 'Bu ajanı yedekle'
 settings.backup.botNote: İleti botları (Telegram, Discord…) {0} üzerinde kapalı olarak
   gelir; böylece bu bilgisayar yanıt vermeye devam eder. Hazır olduğunuzda İleti sayfasında
   değiştirin.
 settings.backup.botsOff: '{0}, {1} üzerinde kapalı olarak geldi. Hazır olduğunuzda
   İleti sayfasında değiştirin: burada kapalı, orada açık.'
 settings.backup.cancel: İptal et
-settings.backup.chooseAgent: Değiştirilecek bulut aracısını seçin
-settings.backup.confirmTitle: '{0}, bu aracıyla değiştirilsin mi?'
-settings.backup.doneHelp: '{0} artık bu aracı.'
+settings.backup.chooseAgent: 'Değiştirilecek bulut ajanını seçin'
+settings.backup.confirmTitle: '{0}, bu ajanla değiştirilsin mi?'
+settings.backup.doneHelp: '{0} artık bu ajan.'
 settings.backup.doneTitle: Aktarıldı
 settings.backup.down: Çevrim dışı
 settings.backup.errorTitle: Aktarım durdu
 settings.backup.gatewayDown: Dosyalar geldi ama {0} yeniden başlamadı; botları ve
   zamanlanmış işleri çalışmıyor. Hermes Cloud portalından yeniden başlatın ya da üzerinde
   `hermes gateway start` çalıştırın.
-settings.backup.intro: Bu aracıyı bir dosyaya kaydedin ya da bir Hermes Cloud aracısına
-  taşıyın.
-settings.backup.keepsTitle: Bulut aracısı şunları korur
+settings.backup.intro: 'Bu ajanı bir dosyaya kaydedin ya da bir Hermes Cloud ajanına taşıyın.'
+settings.backup.keepsTitle: 'Bulut ajanı şunları korur'
 settings.backup.newAgentHelp: Nous Portal'da bir tane oluşturun, sonra buraya dönün.
-settings.backup.newAgentTitle: Yeni bulut aracısı
+settings.backup.newAgentTitle: 'Yeni bulut ajanı'
 settings.backup.noAgentsHelp: Nous Portal'da bir tane oluşturun, sonra buraya dönün.
-settings.backup.noAgentsTitle: Henüz bulut aracısı yok
-settings.backup.openAgent: Aracıyı aç
+settings.backup.noAgentsTitle: 'Henüz bulut ajanı yok'
+settings.backup.openAgent: 'Ajanı aç'
 settings.backup.openPortal: Portalı aç
 settings.backup.openProviders: Sağlayıcıları aç
 settings.backup.partialHelp: '{0} kısmen değiştirilmiş olabilir. Geri al, aktarım
   öncesindeki hâline döndürür.'
 settings.backup.pickOrg: Bir ekip seçin
 settings.backup.provisioning: Kuruluyor…
-settings.backup.replace: '{0} aracısını değiştir'
-settings.backup.replacesTitle: Bulut aracısında değiştirilenler
+settings.backup.replace: '{0} ajanını değiştir'
+settings.backup.replacesTitle: 'Bulut ajanında değiştirilenler'
 settings.backup.retry: Yeniden dene
 settings.backup.routinesPaused: '{0} zamanlanmış iş, {1} üzerinde duraklatılmış olarak
   geldi; böylece her biri yalnızca burada çalışır. Hazır olduğunuzda Zamanlanmış işler
   sayfasında taşıyın: burada duraklatın, orada sürdürün.'
 settings.backup.signIn: Oturum aç
-settings.backup.signInHelp: Bulut aracılarınızın ait olduğu Nous hesabını kullanın.
+settings.backup.signInHelp: 'Bulut ajanlarınızın ait olduğu Nous hesabını kullanın.'
 settings.backup.signInTitle: Hermes Cloud'da oturum açın
 settings.backup.signInWebappHelp: Ayarlar ▸ Sağlayıcılar altında Nous Portal'da oturum
   açın, sonra buraya dönün.
 settings.backup.startAgain: Baştan başlat
-settings.backup.stepBackup: Bu aracı yedekleniyor
+settings.backup.stepBackup: 'Bu ajan yedekleniyor'
 settings.backup.stepRestore: '{0} üzerinde geri yükleniyor'
 settings.backup.stepUpload: Yükleniyor
 settings.backup.transferCommand: Hermes Cloud'a aktar
-settings.backup.transferHelp: Bir Hermes Cloud aracısını bununla değiştirin. Bu bilgisayarda
-  hiçbir şey değişmez.
+settings.backup.transferHelp: 'Bir Hermes Cloud ajanını bununla değiştirin. Bu bilgisayarda hiçbir şey değişmez.'
 settings.backup.transferTitle: Hermes Cloud'a aktar
-settings.backup.unavailableHere: 'Bu aracı için kullanılamaz: ayarları, makinesindeki
-  bir ayar dosyası yerine uzak yapılandırmada durur ve yedekleme ile aktarım o dosyayı
-  kopyalar.'
+settings.backup.unavailableHere: 'Bu ajan için kullanılamaz: ayarları, makinesindeki bir ayar dosyası yerine uzak yapılandırmada durur ve yedekleme ile aktarım o dosyayı kopyalar.'
 settings.backup.undo: Geri al
 settings.backup.undoNote: Önce {0} için bir yedek alınır; böylece geri alabilirsiniz.
 settings.backup.undoing: Geri alınıyor…
@@ -4676,9 +4664,7 @@ settings.gateway.unavailableDesc: Bağlantı ayarları yalnızca onu çalıştı
 settings.gateway.unavailableTitle: Ağ geçidi ayarları kullanılamıyor
 settings.gateway.userDevice.computerUseOff: Bilgisayar kullanımı bu bilgisayara kurulmamış.
 settings.gateway.userDevice.computerUseOn: Bilgisayar kullanımı kullanılabilir.
-settings.gateway.userDevice.description: Hermes Cloud gibi başka yerde çalışan aracıların
-  bu bilgisayarda komut çalıştırmasına, dosya okuyup düzenlemesine ve uygulamaları
-  kullanmasına izin verin. Hermes'in komut onayları yine de geçerlidir.
+settings.gateway.userDevice.description: 'Hermes Cloud gibi başka yerde çalışan ajanların bu bilgisayarda komut çalıştırmasına, dosya okuyup düzenlemesine ve uygulamaları kullanmasına izin verin. Hermes''in komut onayları yine de geçerlidir.'
 settings.gateway.userDevice.failed: Bu ayar değiştirilemedi
 settings.gateway.userDevice.noGitBash: Burada komut çalıştırmak için Git for Windows
   gerekir. git-scm.com adresinden kurun, sonra Hermes'i yeniden başlatın.
@@ -4697,9 +4683,7 @@ settings.gateway.webAccess.modeLanDetail: Wi-Fiınızdaki cihazlar {0} açar. Ya
 settings.gateway.webAccess.modePublic: Kendi URL'im
 settings.gateway.webAccess.modePublicDetail: Tailscale Serve ya da bir tünel gibi
   zaten çalıştırdığınız ve http://127.0.0.1:{0} yönlendiren bir HTTPS adresi.
-settings.gateway.webAccess.multiAccount: '{0} üzerinden oturum açmak birden çok hesabın
-  girmesine izin verebilir. Oturum açan herkes, aynı sohbetler, bellek, aracı ve terminal
-  ile sizin gibi davranır. Her kişiye kendi profilini ya da Hermes kurulumunu verin.'
+settings.gateway.webAccess.multiAccount: '{0} üzerinden oturum açmak birden çok hesabın girmesine izin verebilir. Oturum açan herkes, aynı sohbetler, bellek, ajan ve terminal ile sizin gibi davranır. Her kişiye kendi profilini ya da Hermes kurulumunu verin.'
 settings.gateway.webAccess.multiAccountDocs: Her Hermes için bir sahip
 settings.gateway.webAccess.needsNous: Önce Sağlayıcılar altında Nous hesabınıza oturum
   açın.
@@ -5049,11 +5033,7 @@ settings.model.moaAddReference: Referans modeli ekle
 settings.model.moaAggregator: Toplayıcı
 settings.model.moaAggregatorBilled: işleyen model · çalışma için faturalandırılır
 settings.model.moaDefault: 'Varsayılan:'
-settings.model.moaDescription: Ajanlar Karışımı sağlayıcısı altında model olarak görünen
-  adlandırılmış ön ayarlar yapılandırın. Toplayıcı, işleyen modeldir — aracın her
-  adımını çalıştırır ve çalışmanın maliyetinin neredeyse tamamı onun sağlayıcısına
-  faturalandırılır. Referanslar varsayılan olarak her kullanıcı turu bir kez tavsiye
-  eder.
+settings.model.moaDescription: 'Ajanlar Karışımı sağlayıcısı altında model olarak görünen adlandırılmış ön ayarlar yapılandırın. Toplayıcı, işleyen modeldir — ajanın her adımını çalıştırır ve çalışmanın maliyetinin neredeyse tamamı onun sağlayıcısına faturalandırılır. Referanslar varsayılan olarak her kullanıcı turu bir kez tavsiye eder.'
 settings.model.moaEnabled: Etkin
 settings.model.moaNewPresetPlaceholder: yeni ön ayar
 settings.model.moaNotConnected: Bağlanmadı
@@ -5350,14 +5330,11 @@ settings.personalities.delete: Sil
 settings.personalities.deleteDescription: Seçili ise yeni sohbetler kişiliksiz duruma
   döner.
 settings.personalities.deleteTitle: '{0} kişiliği silinsin mi?'
-settings.personalities.deleteUnsupported: 'Bu aracı kişilikleri buradan silemez: Hermes''i
-  daha eski ya da yapılandırmasını bir paket yöneticisi yönetiyor. Kaydı, yapılandırmasının
-  tutulduğu yerden kaldırın.'
+settings.personalities.deleteUnsupported: 'Bu ajan kişilikleri buradan silemez: Hermes''i daha eski ya da yapılandırmasını bir paket yöneticisi yönetiyor. Kaydı, yapılandırmasının tutulduğu yerden kaldırın.'
 settings.personalities.description: Açıklama
 settings.personalities.descriptionPlaceholder: Kişilik listelerinde görünen kısa bir
   not
-settings.personalities.dialogDescription: Bu ayarların uygulandığı aracıya kaydedilir.
-  Seçiliyken yeni sohbetler bunu kullanır.
+settings.personalities.dialogDescription: 'Bu ayarların uygulandığı ajana kaydedilir. Seçiliyken yeni sohbetler bunu kullanır.'
 settings.personalities.edit: Düzenle
 settings.personalities.editTitle: '{0} kişiliğini düzenle'
 settings.personalities.errors.nameInvalid: 'Tek sözcük kullanın: harfler, rakamlar,
@@ -5561,7 +5538,7 @@ settings.screenshot.statusTitle: Ekran görüntüsü kısayolu durumu
 settings.screenshot.unavailable: Ekran görüntüsü kısayolu kullanılamıyor. Yeniden
   deneyin veya kapatın.
 settings.search.advancedPlaceholder: Gelişmişte ara…
-settings.search.agentPrefix: Aracı
+settings.search.agentPrefix: 'Ajan'
 settings.search.appearancePlaceholder: Görünümde ara…
 settings.search.menuLabel: Ayarlarda ara
 settings.search.menuPlaceholder: Ayarlarda ara…
@@ -5704,9 +5681,7 @@ settings.toolsets.browserRealProfile.signinsImportedTitle: Uygulama içi tarayı
   açmaları
 settings.toolsets.browserRealProfile.signinsRemote: Bu arka uç başka bir makinede
   çalışıyor; bu nedenle tarayıcı profili uygulama içi tarayıcıya aktarılmaz.
-settings.toolsets.browserRealProfile.unavailable: 'Kullanılamaz: Hermes''i çalıştıran
-  makinenin varsayılan tarayıcısı olarak Chrome, Edge, Brave ya da Chromium ayarlanmamış;
-  kopyalanacak profil yok. Bulut aracılarında hiç yoktur.'
+settings.toolsets.browserRealProfile.unavailable: 'Kullanılamaz: Hermes''i çalıştıran makinenin varsayılan tarayıcısı olarak Chrome, Edge, Brave ya da Chromium ayarlanmamış; kopyalanacak profil yok. Bulut ajanlarında hiç yoktur.'
 settings.toolsets.browserRealProfile.unavailableNoProfile: 'Henüz kullanılamaz: Hermes''i
   çalıştıran makinenin varsayılan tarayıcısı hiç açılmamış; kopyalanacak profili yok.
   Bir tane oluşturmak için bir kez açın, sonra geri dönün.'
@@ -5989,14 +5964,14 @@ shell.approvalMode.title: Onay modu
 shell.gatewayMenu.address: Adres
 shell.gatewayMenu.checkAgain: Yeniden denetle
 shell.gatewayMenu.checkingInference: Model çıkarımı denetleniyor
-shell.gatewayMenu.collapseAgentsFor: '{0} için aracıları daralt'
+shell.gatewayMenu.collapseAgentsFor: '{0} için ajanları daralt'
 shell.gatewayMenu.connected: Bağlı
 shell.gatewayMenu.connecting: Bağlanıyor
 shell.gatewayMenu.connection: 'Bağlantı: {0}'
 shell.gatewayMenu.connectionLabel: Bağlantı
 shell.gatewayMenu.deviceActions: 'Cihaz ayrıntıları ve eylemleri: {0}'
 shell.gatewayMenu.disconnected: Bağlantı kesik
-shell.gatewayMenu.expandAgentsFor: '{0} için aracıları genişlet'
+shell.gatewayMenu.expandAgentsFor: '{0} için ajanları genişlet'
 shell.gatewayMenu.gateway: Ağ geçidi
 shell.gatewayMenu.inferenceLabel: Model çıkarımı
 shell.gatewayMenu.inferenceNotReady: Model çıkarımı hazır değil
@@ -6389,9 +6364,9 @@ sidebar.row.openInSplit: Bölünmüş görünümde aç
 sidebar.row.openInTerminal: Terminalde aç
 sidebar.row.ownedByProfile: 'Profil: {0}'
 sidebar.row.pin: Sabitle
-sidebar.row.popoverDelegatingAdvanced: '{0} alt aracı çalışıyor'
+sidebar.row.popoverDelegatingAdvanced: '{0} alt ajan çalışıyor'
 sidebar.row.popoverDelegatingSimple: Bitiriliyor · {0} görev kaldı
-sidebar.row.popoverWorkingAdvanced: Yanıt yazılıyor · {0} alt aracı çalışıyor
+sidebar.row.popoverWorkingAdvanced: 'Yanıt yazılıyor · {0} alt ajan çalışıyor'
 sidebar.row.popoverWorkingSimple: Yanıt yazılıyor · {0} görev çalışıyor
 sidebar.row.rename: Yeniden adlandır…
 sidebar.row.renameDesc: Temizlemek için boş bırakın.
@@ -6403,13 +6378,13 @@ sidebar.row.rollupRunning: '{0} çalışıyor'
 sidebar.row.rollupWorking: '{0} çalışıyor'
 sidebar.row.sessionActions: Oturum eylemleri
 sidebar.row.sessionRunning: Oturum çalışıyor
-sidebar.row.srAllTasksDoneAdvanced: tüm alt aracılar bitti
+sidebar.row.srAllTasksDoneAdvanced: 'tüm alt ajanlar bitti'
 sidebar.row.srAllTasksDoneSimple: tüm görevler bitti
-sidebar.row.srDelegatingAdvanced: yanıt hazır, {0} alt aracı hâlâ çalışıyor
+sidebar.row.srDelegatingAdvanced: 'yanıt hazır, {0} alt ajan hâlâ çalışıyor'
 sidebar.row.srDelegatingSimple: yanıt hazır, {0} görev hâlâ çalışıyor
 sidebar.row.statusBackgroundAdvanced: Arka plan işi
 sidebar.row.statusBackgroundSimple: Çalışıyor
-sidebar.row.statusDelegatingAdvanced: '{0} alt aracı'
+sidebar.row.statusDelegatingAdvanced: '{0} alt ajan'
 sidebar.row.statusDelegatingSimple: '{0} çalışıyor'
 sidebar.row.statusNeedsInput: Girdi gerekiyor
 sidebar.row.statusNeedsYou: Size ihtiyaç duyuyor
@@ -6440,7 +6415,7 @@ sidebar.storageCorrupt.guide: Kurtarma kılavuzu
 sidebar.storageCorrupt.title: Oturum veritabanı bozuk
 sidebar.terminal: Terminal
 sidebar.toolCallCount: '{0} araç çağrısı'
-simplifiedAgents.agents: Aracılar
+simplifiedAgents.agents: 'Ajanlar'
 simplifiedAgents.chatCount: '{0} sohbet'
 simplifiedAgents.chatCountAtLeast: '{0}+ sohbet'
 simplifiedAgents.chats: Sohbetler
@@ -6459,7 +6434,7 @@ simplifiedAgents.hideChats: Sohbetleri gizle
 simplifiedAgents.hidePanel: Paneli gizle
 simplifiedAgents.library: Kitaplık
 simplifiedAgents.noChats: Henüz sohbet yok
-simplifiedAgents.settings: Aracı ayarları
+simplifiedAgents.settings: 'Ajan ayarları'
 simplifiedAgents.showAllChats: Tümünü göster ({0})
 simplifiedAgents.showChats: Sohbetleri göster
 simplifiedAgents.showFewerChats: Daha az göster
@@ -6548,9 +6523,7 @@ skills.hub.verdictCaution: Dikkat
 skills.hub.verdictDangerous: Tehlikeli
 skills.hub.verdictSafe: Güvenli
 skills.hub.viewScan: Taramayı görüntüle
-skills.inventoryScopeHint: Kurulumlar seçili araca ve makineye kapsamlanır. Araca
-  özgü araç etkinleştirmeleri ve geçersiz kılmalar Aracı ayarlarında durur. Barındırılan
-  bağlayıcı hesapları, aynı Nous hesabını kullanan aracılar tarafından paylaşılır.
+skills.inventoryScopeHint: 'Kurulumlar seçili ajana ve makineye kapsamlanır. Ajana özgü araç etkinleştirmeleri ve geçersiz kılmalar Ajan ayarlarında durur. Barındırılan bağlayıcı hesapları, aynı Nous hesabını kullanan ajanlar tarafından paylaşılır.'
 skills.loading: Yetenekler yükleniyor...
 skills.lock: Kilitle
 skills.lockHint: Ajan bu beceriyi kilitliyken değiştiremez. Siz yine de kendiniz düzenleyebilirsiniz.
@@ -6673,10 +6646,9 @@ skills.plugins.settingsForm.secretStoredAs: Profilin .env dosyasında {0} olarak
   asla config.yaml'de değil; geçerli değeri korumak için boş bırakın.
 skills.plugins.settingsToggle: 'Ayarlar: {0}'
 skills.plugins.toggleFailed: '{0} değiştirilemedi'
-skills.plugins.toolsetOff: '{0} ajan aracı {1} için kapatıldı'
-skills.plugins.toolsetOn: '{0} ajan aracı {1} için açıldı'
-skills.plugins.toolsetToggleFailed: '{0} ajan aracı değiştirilemedi; Masaüstü paneli
-  değiştirilmedi'
+skills.plugins.toolsetOff: '{0} ajan araçları {1} için devre dışı bırakıldı'
+skills.plugins.toolsetOn: '{0} ajan araçları {1} için etkinleştirildi'
+skills.plugins.toolsetToggleFailed: '{0} ajan araçları değiştirilemedi; Masaüstü paneli değiştirilmedi'
 skills.plugins.uninstall: Kaldır
 skills.plugins.uninstallConfirmBody: Bu, eklenti dosyalarını {1} profilinden siler.
   İndirdiği masaüstü yarısı da onunla birlikte kaldırılır. İstediğiniz zaman katalogdan
@@ -6738,9 +6710,7 @@ skills.tabPlugins: Eklentiler
 skills.tabSkills: Beceriler
 skills.tabToolsets: Araçlar
 skills.toggleToolset: '{0} araç setinin durumu güncellendi'
-skills.toolSecretsHint: Bu aracının kullandığı API anahtarları, uç noktalar ve sağlayıcılar.
-  Sağlayıcı oturum açmaları aracılar arasında paylaşılabilir; barındırılan bağlayıcı
-  hesapları aynı Nous hesabını kullanan aracılar tarafından paylaşılır.
+skills.toolSecretsHint: 'Bu ajanın kullandığı API anahtarları, uç noktalar ve sağlayıcılar. Sağlayıcı oturum açmaları ajanlar arasında paylaşılabilir; barındırılan bağlayıcı hesapları aynı Nous hesabını kullanan ajanlar tarafından paylaşılır.'
 skills.toolsetDisabled: Araç seti kapatıldı
 skills.toolsetEnabled: Araç seti açıldı
 skills.toolsetsEnabled: '{0}/{1} araç seti açık'
@@ -6940,7 +6910,7 @@ statusStack.previousTodos: Önceki görevler {0}/{1}
 statusStack.running: Çalışıyor
 statusStack.showStack: Durum yığınını göster
 statusStack.stop: Durdur
-statusStack.subagent: Alt aracı
+statusStack.subagent: 'Alt ajan'
 statusStack.subagents: '{0} Alt ajan'
 statusStack.tasksRunning: '{0} görev çalışıyor'
 statusStack.todos: Görevler {0}/{1}
@@ -7192,7 +7162,7 @@ updates.wait.keepWaiting: Beklemeye devam et
 updates.wait.kindChat: Etkin sohbet
 updates.wait.kindProcess: Arka plan komutu
 updates.wait.kindRoutine: Zamanlanmış görev
-updates.wait.kindSubagent: Alt aracı
+updates.wait.kindSubagent: 'Alt ajan'
 updates.wait.kindWork: Etkin görev
 updates.wait.openChat: Sohbeti aç
 updates.wait.pillHint: bekleniyor · {0}
@@ -7439,18 +7409,13 @@ redesign.connections.filters.statusConnected: Bağlı
 redesign.connections.filters.statusNotConnected: Bağlı değil
 redesign.connections.filters.title: Filtreler
 redesign.connections.page.appsTab: Uygulamalar
-redesign.connections.page.subtitle: Kullandığınız uygulamalarla bağlantı kurun. Bağlantılar
-  hesabınızı takip eder; her birini hangi ajansların kullanacağını Ajans ayarlarından
-  seçin.
+redesign.connections.page.subtitle: 'Kullandığınız uygulamalarla bağlantı kurun. Bağlantılar hesabınızı takip eder; her birini hangi ajanların kullanacağını Ajan ayarlarından seçin.'
 redesign.connections.page.title: Bağlantılar
 redesign.connections.provider.account: '{0} hesabı'
 redesign.connections.provider.chooseMainModel: Ana modeli seç
 redesign.connections.provider.descriptions.chatgpt: ChatGPT Plus veya Pro planındaki
   modelleri kullanın
-redesign.connections.provider.disconnectBody: Bu işlem, bu makinede bu ajans için
-  kaydedilen her {0} hesabından çıkış yapar ve modelleri model seçiciden çıkarır.
-  Bu ajansın {0} oturumunu paylaşan diğer ajanslar da bunu kaybeder. İstediğiniz zaman
-  yeniden bağlanabilirsiniz.
+redesign.connections.provider.disconnectBody: 'Bu işlem, bu makinede bu ajan için kaydedilen her {0} hesabından çıkış yapar ve modelleri model seçiciden çıkarır. Bu ajanın {0} oturumunu paylaşan diğer ajanlar da bunu kaybeder. İstediğiniz zaman yeniden bağlanabilirsiniz.'
 redesign.connections.provider.models: Modeller
 redesign.connections.provider.modelsBody: '{0} modelleri model seçicide. Bunlardan
   birini herhangi bir sohbeti için seçin veya birini ana modeliniz yapın.'
@@ -7470,12 +7435,9 @@ redesign.connections.sheet.account: Hesap
 redesign.connections.sheet.accounts: Hesaplar
 redesign.connections.sheet.addAnAccount: + Hesap ekle
 redesign.connections.sheet.addAnotherAccount: + Başka bir hesap ekle
-redesign.connections.sheet.availableLocalSubtitle: Kapalıyken bu ajans sunucunun araçlarını
-  görmez. Yine de kurulu ve yapılandırılmış kalır.
+redesign.connections.sheet.availableLocalSubtitle: 'Kapalıyken bu ajan sunucunun araçlarını görmez. Yine de kurulu ve yapılandırılmış kalır.'
 redesign.connections.sheet.availableLocalTitle: Bu ajana uygun
-redesign.connections.sheet.availableSubtitle: Kapalıyken bu ajans uygulamanın araçlarını
-  görmez ve kullanmaz. Hesap bağlantıda kalır ve diğer ajanslar onu kullanmaya devam
-  eder.
+redesign.connections.sheet.availableSubtitle: 'Kapalıyken bu ajan uygulamanın araçlarını görmez ve kullanmaz. Hesap bağlantıda kalır ve diğer ajanlar onu kullanmaya devam eder.'
 redesign.connections.sheet.availableToAgents: Bu ajana uygun
 redesign.connections.sheet.cancelConnection: Bağlantıyı iptal et
 redesign.connections.sheet.changeAfterConnect: Bunları bağlantı kurduktan sonra değiştirebilirsiniz.
@@ -7495,8 +7457,7 @@ redesign.connections.sheet.notConnected: Bağlı değil
 redesign.connections.sheet.permissionsTooltip: '{0}, her bir aracın Okunur, Yazar
   mı yoksa Yıkıcı mı olduğunu belirler. Hangi olanların açık olacağını siz seçersiniz.'
 redesign.connections.sheet.previewAll: Tüm {0}'ı önizle
-redesign.connections.sheet.removeAccountBody: Ajanslar artık bu {0} hesabını kullanamaz.
-  Diğer hesaplar bağlantıda kalır.
+redesign.connections.sheet.removeAccountBody: 'Ajanlar artık bu {0} hesabını kullanamaz. Diğer hesaplar bağlantıda kalır.'
 redesign.connections.sheet.removeAccountTitle: “{0}” kaldırılsın mı?
 redesign.connections.sheet.removeFailed: “{0}” kaldırılamadı. Bağlantınızı kontrol
   edin ve tekrar deneyin.
@@ -7584,8 +7545,7 @@ redesign.connections.tools.whatItDoes: Ne yapar
 redesign.connections.tools.whatItDoesHint: Bir veya daha fazla seçin. Tümü seçimi
   diğer seçimleri temizler.
 redesign.cloudMachines.title: Hermes Cloud
-redesign.cloudMachines.desc: Nous hesabınızın çalıştığı makineler Hermes Cloud üzerinde.
-  Her biri hazır olduğunda ajanslarıyla birlikte buraya kaydedilir.
+redesign.cloudMachines.desc: 'Nous hesabınızın çalıştığı makineler Hermes Cloud üzerinde. Her biri hazır olduğunda ajanlarıyla birlikte buraya kaydedilir.'
 redesign.cloudMachines.editorSignedIn: Hermes Cloud makineleriniz otomatik olarak
   kaydedilir ve bu sayfada Hermes Cloud altında listelenir.
 redesign.cloudMachines.accountProvider: Bu Hermes'in kendi Nous girişi
@@ -7706,8 +7666,7 @@ redesign.firstTime.splash.lines.chats.example: örn. “5 en büyük rakip araş
   karşılaştır, kaynakları göster”
 redesign.firstTime.splash.lines.agents.line: Bir uzman ekibi. Her biri zamanla daha
   da akıllanır.
-redesign.firstTime.splash.lines.agents.example: örn. sektörünüzü bilen bir araştırma
-  ajansı
+redesign.firstTime.splash.lines.agents.example: 'örn. sektörünüzü bilen bir araştırma ajanı'
 redesign.firstTime.splash.lines.routines.line: Bir kez ayarlayın, Hermes takip etmeye
   devam eder.
 redesign.firstTime.splash.lines.routines.example: örn. iki kişilik bir masanın hazırlanması,
@@ -7751,15 +7710,14 @@ redesign.firstTime.splash.signUp: Kaydol
 redesign.firstTime.splash.lookAround: Biraz bakalım
 redesign.firstTime.splash.start: İşimize dönelim
 redesign.firstTime.splash.webApp.title: Hermes tarayıcınızda da çalışır
-redesign.firstTime.splash.webApp.body: Bulut makinenizin ajanslarını telefonunuz dahil
-  her tarayıcıdan açabilirsiniz.
+redesign.firstTime.splash.webApp.body: 'Bulut makinenizin ajanlarını telefonunuz dahil her tarayıcıdan açabilirsiniz.'
 redesign.firstTime.splash.webApp.open: Tarayıcıda aç
 redesign.firstTime.splash.webApp.dismiss: Kapat
 redesign.firstTime.tray.signUp.title: Başlamaya hazır mısınız?
 redesign.firstTime.tray.signUp.description: Kendi Hermes'iniz bir dakika içinde kuruluyor.
 redesign.firstTime.tray.signUp.action: Başlamak için kaydolun
 redesign.firstTime.tray.meet.title: Hermes ile tanışın
-redesign.firstTime.tray.meet.description: Ajansınız ne yapabileceğine bir bakın.
+redesign.firstTime.tray.meet.description: 'Ajanınız ne yapabileceğine bir bakın.'
 redesign.firstTime.tray.meet.action: Aç
 redesign.firstTime.tray.checkIn.title: Hermes nasıl gidiyor?
 redesign.firstTime.tray.checkIn.description: İşe yarayan şeyle devam edin, ya da bir
@@ -7769,11 +7727,11 @@ redesign.firstTime.landing.title: Hermes Agent'e hoş geldiniz
 redesign.firstTime.landing.titlePortal: Hermes Portal'a hoş geldiniz
 redesign.firstTime.landing.signUp: Başlamak için kaydolun
 redesign.firstTime.landing.placeholderIdeas: Hermes'e bir görev verin
-redesign.firstTime.landing.placeholderRetired: Ajansınıza bir görev verin
+redesign.firstTime.landing.placeholderRetired: 'Ajanınıza bir görev verin'
 redesign.firstTime.landing.back: Tekrar hoş geldiniz.
-redesign.firstTime.landing.subtitleRetired: Ajansınız ne yapmak istiyor?
+redesign.firstTime.landing.subtitleRetired: 'Ajanınız ne yapmak istiyor?'
 redesign.firstTime.landing.awayTitle: Tekrar görmek güzel.
-redesign.firstTime.landing.awayLine: Sohbetleriniz ve Kütüphaneniz her zaman orada.
+redesign.firstTime.landing.awayLine: 'Sohbetleriniz ve Kitaplığınız her zaman orada.'
 redesign.firstTime.account.title: Bir hesap oluşturun
 redesign.firstTime.account.body: 200'den fazla yeni nesil modele ve dahil araçlara
   erişin.
@@ -7781,8 +7739,7 @@ redesign.firstTime.held.you: Siz
 redesign.firstTime.held.hermes: Hermes
 redesign.firstTime.held.justNow: Şimdi
 redesign.firstTime.held.title: Bunu yapabilirim
-redesign.firstTime.held.body: Kaydolduğunuzda hemen başlayacağım. Kendi ajansınız
-  yaklaşık bir dakikada hazır olacak.
+redesign.firstTime.held.body: 'Kaydolduğunuzda hemen başlayacağım. Kendi ajanınız yaklaşık bir dakikada hazır olacak.'
 redesign.firstTime.held.signUp: Başlamak için kaydolun
 redesign.firstTime.recovery.eyebrow: Giriş / Kurtarma
 redesign.firstTime.recovery.title: Girişi tekrar deneyelim
@@ -7819,8 +7776,7 @@ redesign.firstTime.checkIn.couldBeBetter: Daha iyi olabilir
 redesign.firstTime.checkIn.dismiss: Kapat
 redesign.firstTime.developerView.eyebrow: İsteğe bağlı bağlam / Kod algılandı
 redesign.firstTime.developerView.title: Geliştirici görünümünü ister misiniz?
-redesign.firstTime.developerView.body: Ajansınızın terminal, dosyalar ve diff'lerini
-  nasıl kullandığını sohbetin yanından izleyin.
+redesign.firstTime.developerView.body: 'Ajanınızın terminal, dosyalar ve diff''lerini nasıl kullandığını sohbetin yanından izleyin.'
 redesign.firstTime.developerView.preview: Yapılan işi anda görün
 redesign.firstTime.developerView.previewLine: Sohbetin yanında terminal, dosyalar
   ve diff'ler
@@ -7843,8 +7799,7 @@ redesign.routines.status.finished: Bitti
 redesign.routines.notRunYet: Henüz çalıştırılmadı
 redesign.routines.runningNow: Şu anda çalışıyor
 redesign.routines.noMatchesDescription: Bu aramaya uyan rutin yok.
-redesign.routines.emptyDescription: Ajansa seçtiğiniz zamanlarda kendi başına bir
-  şey yapmasını ve sonuçları size iletmesini sağlayın.
+redesign.routines.emptyDescription: 'Ajana seçtiğiniz zamanlarda kendi başına bir şey yapmasını ve sonuçları size iletmesini sağlayın.'
 redesign.routines.banner.failed.today: Bugünkü çalıştırma başarısız
 redesign.routines.banner.failed.yesterday: Dünkü çalıştırma başarısız
 redesign.routines.banner.failed.date: '{0} üzerindeki çalıştırma başarısız oldu'
@@ -7870,7 +7825,7 @@ redesign.routines.actions.viewError: Hatayı gör
 redesign.routines.actions.undo: Geri al
 redesign.routines.sendResultsTo: Sonuçları nereye gönder
 redesign.routines.keptInRuns: Yalnızca Çalışmalar'da sakla
-redesign.routines.scriptRoutine: Ajans olmadan, kendi başına bir betik çalıştırır.
+redesign.routines.scriptRoutine: 'Ajan olmadan, kendi başına bir betik çalıştırır.'
 redesign.routines.advanced: Gelişmiş
 redesign.routines.model: Model
 redesign.routines.modelDefault: Varsayılan model
@@ -7897,8 +7852,7 @@ redesign.routines.agent: Ajan
 redesign.routines.name: Ad
 redesign.routines.namePlaceholder: Sabah özeti
 redesign.routines.instruction: Talimat
-redesign.routines.instructionPlaceholder: 'Ajans her seferinde ne yapmalı? Örneğin:
-  okunmamış emaillerimi özetle ve acık olanları listele.'
+redesign.routines.instructionPlaceholder: 'Ajan her seferinde ne yapmalı? Örneğin: okunmamış emaillerimi özetle ve acık olanları listele.'
 redesign.routines.frequencies.once: Bir kere
 redesign.routines.frequencies.hourly: Her saat
 redesign.routines.frequencies.daily: Her gün
@@ -7918,8 +7872,8 @@ redesign.routines.nothingSelected: Hiçbir şey seçmediniz? Sonuçlar yine de �
   kaydedilir.
 redesign.routines.agentChat: '{0} ile sohbet et'
 redesign.routines.needsHomeChannel: Önce bir ana kanal belirleyin
-redesign.routines.noChannels: Bu ajansa henüz bir mesajlaşma kanalı bağlı değil.
-redesign.routines.instructionRequired: Ajansa ne yapacağını söyleyin.
+redesign.routines.noChannels: 'Bu ajana henüz bir mesajlaşma kanalı bağlı değil.'
+redesign.routines.instructionRequired: 'Ajana ne yapacağını söyleyin.'
 redesign.routines.scheduleRequired: Ne zaman çalıştırılacağını seçin.
 redesign.routines.schedule.once: Sadece {0} tarihinde, saat {1}de bir kez
 redesign.routines.schedule.hourly: Her saat
@@ -7969,7 +7923,7 @@ redesign.routines.templateCategories.weekly: Haftalık
 redesign.routines.templateCategories.email: E-posta
 redesign.routines.templateCategories.general: Genel
 redesign.routines.fromTemplate: 'Şablondan: {0}'
-redesign.routines.agentLocked: Rutin oluşturulduktan sonra bir ajansa değişiklik yapılamaz.
+redesign.routines.agentLocked: 'Rutin oluşturulduktan sonra bir ajana değişiklik yapılamaz.'
 redesign.routines.optional: (isteğe bağlı)
 redesign.routines.firstRun: 'İlk çalıştırma: {0}'
 redesign.routines.runsOnce: 'Bir kez çalışır: {0}'
@@ -8006,13 +7960,12 @@ redesign.usageStats.tray.description: Hermes'i iyileştirmemize yardın. Sohbetl
 redesign.usageStats.tray.action: Gözden geçir
 redesign.usageStats.tray.clear: Temizle
 redesign.agentDirectory.addSection: Bölüm ekle
-redesign.agentDirectory.importAgent: Ajani dosyadan içe aktar…
+redesign.agentDirectory.importAgent: 'Ajanı dosyadan içe aktar…'
 redesign.agentDirectory.createAgent: Ajan oluştur
 redesign.agentDirectory.sectionDialog.title: Bölüm ekle
 redesign.agentDirectory.sectionDialog.name: Bölüm adı
 redesign.agentDirectory.sectionDialog.create: Bölüm oluştur
-redesign.agentDirectory.sectionDialog.helper: Ajansları “Müşteriler” gibi bir başlık
-  altına yerleştirin. Oluşturduktan sonra bir ajansın menüsünden buraya taşıyabilirsiniz.
+redesign.agentDirectory.sectionDialog.helper: 'Ajanları “Müşteriler” gibi bir başlık altına yerleştirin. Oluşturduktan sonra bir ajanın menüsünden buraya taşıyabilirsiniz.'
 redesign.agentOverview.needsAttention: Dikkatinizi gerekiyor
 redesign.agentOverview.attentionNoProvider: Hiçbir AI sağlayıcısı yapılandırılmış
   değil. Sohbet başlatmak için bir tane ekleyin.
@@ -8034,7 +7987,7 @@ redesign.agentOverview.memoryDescription: Sohbetler arasındaki neyi hatırladı
 redesign.agentOverview.usage: Kullanım
 redesign.agentOverview.usageValue: '{0} token'
 redesign.agentOverview.providers: AI sağlayıcıları & anahtarlar
-redesign.agentOverview.providersDescription: Tüm ajanslarınız arasında paylaşılır
+redesign.agentOverview.providersDescription: 'Tüm ajanlarınız arasında paylaşılır'
 redesign.agentOverview.openInSettings: Ayarlarda aç
 redesign.agentOverview.moreSettings: Daha fazla ayar
 redesign.agentOverview.contextEngineLink: Bağlam motoru Bellek & Bağlam içinde seçilir
@@ -8055,8 +8008,7 @@ redesign.agentOverview.plugins: Eklentiler
 redesign.agentOverview.pluginsDescription: Hermes Market’ten gelen ek özellikler
 redesign.agentOverview.pluginsNone: Yok
 redesign.agentOverview.runsInApp: Uygulamada çalışır
-redesign.agentOverview.runsInAppHint: Burada yapmanız veya kaldımanız tüm ajanslara
-  uygulanır.
+redesign.agentOverview.runsInAppHint: 'Burada yapmanız veya kaldımanız tüm ajanlara uygulanır.'
 redesign.agentOverview.websiteLogins: Site girişleri
 redesign.agentOverview.websiteLoginsDescription: Gömülü tarayıcıda oturum açabildiği
   siteler
@@ -8072,13 +8024,10 @@ redesign.agentOverview.askBeforeActing: Eylemden önce sor
 redesign.agentOverview.askBeforeActingDescription: Önce sizinle kontrol ettiğinde
 redesign.agentOverview.workspace: Çalışma alanı
 redesign.agentOverview.runtimeLimits: Çalışma zamanı & sınırlar
-redesign.agentOverview.sheetNameColorDescription: Bu ajansın nasıl göründüğünü ve
-  neyle adlandırıldığını anlatır.
-redesign.agentOverview.sheetStyleDescription: Bu ajansın her sohbette ortaya koyduğu
-  kişiliği.
-redesign.agentOverview.sheetModelDescription: Bu ajansın hangi modelle düşündüğü.
-redesign.agentOverview.sheetAskDescription: Bu ajansın eyleme geçmeden önce sizinle
-  ne zaman kontrol ettiği.
+redesign.agentOverview.sheetNameColorDescription: 'Bu ajanın nasıl göründüğünü ve neyle adlandırıldığını anlatır.'
+redesign.agentOverview.sheetStyleDescription: 'Bu ajanın her sohbette ortaya koyduğu kişiliği.'
+redesign.agentOverview.sheetModelDescription: 'Bu ajanın hangi modelle düşündüğü.'
+redesign.agentOverview.sheetAskDescription: 'Bu ajanın eyleme geçmeden önce sizinle ne zaman kontrol ettiği.'
 redesign.agentOverview.sheetCouldNotSave: Kaydedilemedi. Değişikliğiniz geri alındı.
 redesign.agentOverview.tryAgain: Tekrar dene
 redesign.agentOverview.defaultOption: Varsayılan
@@ -8097,30 +8046,21 @@ redesign.agentOverview.noItems: Burada henüz bir şey yok.
 redesign.agentOverview.saveFailed: Kaydedilemedi. Anahtar önceki durumuna getirildi.
 redesign.agentOverview.loadFailed: Bu liste yüklenemedi.
 redesign.agentOverview.retry: Tekrar dene
-redesign.agentOverview.memoryPageDescription: Bu ajansın sohbetler arasındaki neyi
-  hatırladığı.
-redesign.agentOverview.browserPageDescription: Bu ajansın gömülü tarayıcıda oturum
-  açabildiği siteler.
+redesign.agentOverview.memoryPageDescription: 'Bu ajanın sohbetler arasındaki neyi hatırladığı.'
+redesign.agentOverview.browserPageDescription: 'Bu ajanın gömülü tarayıcıda oturum açabildiği siteler.'
 redesign.agentOverview.instructionsLeaveTitle: Kaydetmeden çıksın mı?
 redesign.agentOverview.instructionsLeaveDescription: Yönergelerde yaptığınız değişiklikler
   kaybolur.
 redesign.agentOverview.keepEditing: Devam et
 redesign.agentOverview.discardChanges: Değişiklikleri yürürlükten kaldır
-redesign.agentOverview.instructionsPageDescription: Bu ajans için sistem istemi ve
-  kişiliği. Her yeni sohbet buradan başlar.
-redesign.agentOverview.generalPageDescription: Bu ajansın adı, klasörü ve yönetim
-  işlemleri.
-redesign.agentOverview.workspacePageDescription: Bu ajansın nerede çalışacağı ve kodunun
-  nasıl çalıştığı.
-redesign.agentOverview.limitsPageDescription: Bu ajansın komutlarının nerede çalışacağı
-  ve bir çalıştırmanın ne kadar ileri gidebileceği.
-redesign.agentOverview.providersPageDescription: Bu ajansın modellere ulaşmak için
-  kullandığı hesaplar ve anahtarlar.
-redesign.agentOverview.messagingPageDescription: Hermes dışında bu ajansla konuşabileceğiniz
-  kanallar.
+redesign.agentOverview.instructionsPageDescription: 'Bu ajan için sistem istemi ve kişiliği. Her yeni sohbet buradan başlar.'
+redesign.agentOverview.generalPageDescription: 'Bu ajanın adı, klasörü ve yönetim işlemleri.'
+redesign.agentOverview.workspacePageDescription: 'Bu ajanın nerede çalışacağı ve kodunun nasıl çalıştığı.'
+redesign.agentOverview.limitsPageDescription: 'Bu ajanın komutlarının nerede çalışacağı ve bir çalıştırmanın ne kadar ileri gidebileceği.'
+redesign.agentOverview.providersPageDescription: 'Bu ajanın modellere ulaşmak için kullandığı hesaplar ve anahtarlar.'
+redesign.agentOverview.messagingPageDescription: 'Hermes dışında bu ajanla konuşabileceğiniz kanallar.'
 redesign.agentOverview.deleteAgentTitle: '{0} silinsin mi?'
-redesign.agentOverview.deleteAgentDescription: Bu, ajansı ve sohbetlerini, belleğini
-  ve becerilerini de kapsayan klasörünü siler. Bu işlem geri alınamaz.
+redesign.agentOverview.deleteAgentDescription: 'Bu, ajanı ve sohbetlerini, belleğini ve becerilerini de kapsayan klasörünü siler. Bu işlem geri alınamaz.'
 redesign.agentOverview.deleteAgent: Ajanı sil
 redesign.agentOverview.machineOffline: '{0} çevrimdışı. Yeni bağlanınca ayarları tekrar
   gösterilecek.'
@@ -8129,7 +8069,7 @@ redesign.agentOverview.needsSetupSummary: '{0} ve daha {1} kurulum gerekiyor'
 redesign.agentSettings.back: Sohbete dön
 redesign.agentSettings.overview: Genel Bakış
 redesign.agentSettings.history: Geçmiş
-redesign.agentSettings.openChat: Ajansla sohbet et
+redesign.agentSettings.openChat: 'Ajanla sohbet et'
 redesign.agentSettings.behavior: Davranış
 redesign.agentSettings.instructions: Yönergeler
 redesign.agentSettings.channels: Kanallar
@@ -8149,8 +8089,7 @@ redesign.agentSettings.approvals: Erişim
 redesign.agentSettings.approvalMode: Onay modu
 redesign.agentSettings.recent: Son aktivite
 redesign.agentSettings.openAgent: Ajanı aç
-redesign.agentSettings.openAgentDescription: Bu ajansın genel bakışını görmek ve ayarlarını
-  değiştirmek için açın.
+redesign.agentSettings.openAgentDescription: 'Bu ajanın genel bakışını görmek ve ayarlarını değiştirmek için açın.'
 redesign.agentSettings.unavailable: Kullanılamaz
 redesign.agentSettings.retry: Tekrar dene
 redesign.agentSettings.configured: Yapılandırılmış
@@ -8173,91 +8112,59 @@ redesign.agentSettingsEditor.voiceGroups.listening: Dinleme
 redesign.agentSettingsEditor.voiceGroups.speaking: Seslendirme
 redesign.agentSettingsEditor.voiceAdvancedDescription: Kayıt, konuşma metnine çevirme
   ve sağlayıcı seçenekleri
-redesign.agentSettingsEditor.sttNotReady: '{0} bu ajans için henüz hazır değil. Aşağıdaki
-  kurulumu tamamlayana kadar ses girişi çalışmaz.'
+redesign.agentSettingsEditor.sttNotReady: '{0} bu ajan için henüz hazır değil. Aşağıdaki kurulumu tamamlayana kadar ses girişi çalışmaz.'
 redesign.agentSettingsEditor.sttAutomatic: 'Otomatik: {0}'
 redesign.agentSettingsEditor.sttAutomaticNone: 'Otomatik: hazır olan yok'
 redesign.agentSettingsEditor.sttAutomaticOff: Otomatik (konuşma metnine çevirme kapalı)
 redesign.agentSettingsEditor.sttNotInPlan: Planınızda yok
-redesign.agentSettingsEditor.sttNothingReady: 'Bu ajans için henüz çalıştırabilecek
-  konuşma metnine çevirme sağlayıcısı yok. Bir tane kurulana kadar ses girişi çalışmaz:
-  aşağıdaki Local Whisper’ı seçin ya da başka bir sağlayıcı belirtin.'
+redesign.agentSettingsEditor.sttNothingReady: 'Bu ajan için henüz çalıştırabilecek konuşma metnine çevirme sağlayıcısı yok. Bir tane kurulana kadar ses girişi çalışmaz: aşağıdaki Local Whisper’ı seçin ya da başka bir sağlayıcı belirtin.'
 redesign.agentSettingsEditor.sttOrApiKey: 'Veya buna yerine bir API anahtarı kullanın:'
 redesign.agentSettingsEditor.sttNotEntitled: Nous planınız konuşma metnine çevirmeyi
   kapsamıyor. Planınızı değiştirin veya başka bir sağlayıcı seçin.
 redesign.agentSettingsEditor.sttViewPlans: Planları gör
-redesign.agentSettingsEditor.voiceModeDescription: Sesli çağrılar iki türde. Canlı
-  ses (GPT-Live, Grok Voice, Gemini Live) sizinle anında konuşur ve gerçek işleri
-  ajana iletir; bunun için bir ChatGPT veya xAI oturumu, ya da OpenAI, xAI veya Gemini’den
-  alınmış bir API anahtarı gerekir (OpenAI API anahtarı ses katmanı için dakika başına
-  0,05 $ fatura eder). Canlı olmayan Sohbet (Voice Chat) sizi duyar, ajansın yanıtlamasına
-  izin verir, ardından yanıtı sesli okur; bunu aşağıdaki konuşma metnine çevirme ve
-  metinden sese çevirme ayarlarıyla yapar.
-redesign.agentSettingsEditor.descriptions.general: Adı, rengi ve bu ajansın nerede
-  çalıştığı.
-redesign.agentSettingsEditor.descriptions.instructions: Bu ajans için sistem istemi
-  ve kişiliği. Her yeni sohbet buradan başlar.
-redesign.agentSettingsEditor.descriptions.model: Bu ajansın hangi modelleri kullandığı
-  ve bir model başarısız olduğunda ne olacağı.
-redesign.agentSettingsEditor.descriptions.chat: Bu ajansın sizinle nasıl konuşduğunu
-  ve size gönderdiğiniz her şeyi nasıl ele aldığı.
-redesign.agentSettingsEditor.descriptions.memory: Bu ajansın sohbetler arasındaki
-  neyi hatırladığını ve uzun sohbetleri nasıl ele aldığı.
-redesign.agentSettingsEditor.descriptions.voice: Bu ajansın nasıl duyup nasıl yanıt
-  verdiği.
-redesign.agentSettingsEditor.descriptions.tools: Bu ajansın kullanmaması gereken araçları
-  kapatın.
-redesign.agentSettingsEditor.descriptions.skills: Bu ajansın kullanabileceği becerileri
-  seçin.
-redesign.agentSettingsEditor.descriptions.plugins: Bu ajans için kurulu eklentiler.
-redesign.agentSettingsEditor.descriptions.messaging: Hermes dışında bu ajansla konuşabileceğiniz
-  kanallar.
-redesign.agentSettingsEditor.descriptions.schedules: Bu ajansın programlandığı görevler
-  ve sonuçları nereye gönderdiği.
-redesign.agentSettingsEditor.descriptions.safety: Bu ajansın ne zaman önce sizi sorduğu
-  ve neyi görüp nereye erişebildiği.
-redesign.agentSettingsEditor.descriptions.browser: Bu ajansın kullanabildiği kayıtlı
-  girişler ve tarayıcısının nasıl davrandığı.
-redesign.agentSettingsEditor.descriptions.providers: Bu ajansın modellere ulaşmak
-  için kullandığı hesaplar ve anahtarlar.
-redesign.agentSettingsEditor.descriptions.workspace: Bu ajansın nerede çalıştığı ve
-  kodunun nasıl çalıştığı.
-redesign.agentSettingsEditor.descriptions.limits: Bu ajansın komutlarının nerede çalıştığı
-  ve bir çalıştırmanın ne kadar ileri gidebileceği.
+redesign.agentSettingsEditor.voiceModeDescription: 'Sesli çağrılar iki türde. Canlı ses (GPT-Live, Grok Voice, Gemini Live) sizinle anında konuşur ve gerçek işleri ajana iletir; bunun için bir ChatGPT veya xAI oturumu, ya da OpenAI, xAI veya Gemini’den alınmış bir API anahtarı gerekir (OpenAI API anahtarı ses katmanı için dakika başına 0,05 $ fatura eder). Canlı olmayan Sohbet (Voice Chat) sizi duyar, ajanın yanıtlamasına izin verir, ardından yanıtı sesli okur; bunu aşağıdaki konuşma metnine çevirme ve metinden sese çevirme ayarlarıyla yapar.'
+redesign.agentSettingsEditor.descriptions.general: 'Adı, rengi ve bu ajanın nerede çalıştığı.'
+redesign.agentSettingsEditor.descriptions.instructions: 'Bu ajan için sistem istemi ve kişiliği. Her yeni sohbet buradan başlar.'
+redesign.agentSettingsEditor.descriptions.model: 'Bu ajanın hangi modelleri kullandığı ve bir model başarısız olduğunda ne olacağı.'
+redesign.agentSettingsEditor.descriptions.chat: 'Bu ajanın sizinle nasıl konuşduğunu ve size gönderdiğiniz her şeyi nasıl ele aldığı.'
+redesign.agentSettingsEditor.descriptions.memory: 'Bu ajanın sohbetler arasındaki neyi hatırladığını ve uzun sohbetleri nasıl ele aldığı.'
+redesign.agentSettingsEditor.descriptions.voice: 'Bu ajanın nasıl duyup nasıl yanıt verdiği.'
+redesign.agentSettingsEditor.descriptions.tools: 'Bu ajanın kullanmaması gereken araçları kapatın.'
+redesign.agentSettingsEditor.descriptions.skills: 'Bu ajanın kullanabileceği becerileri seçin.'
+redesign.agentSettingsEditor.descriptions.plugins: 'Bu ajan için kurulu eklentiler.'
+redesign.agentSettingsEditor.descriptions.messaging: 'Hermes dışında bu ajanla konuşabileceğiniz kanallar.'
+redesign.agentSettingsEditor.descriptions.schedules: 'Bu ajanın programlandığı görevler ve sonuçları nereye gönderdiği.'
+redesign.agentSettingsEditor.descriptions.safety: 'Bu ajanın ne zaman önce sizi sorduğu ve neyi görüp nereye erişebildiği.'
+redesign.agentSettingsEditor.descriptions.browser: 'Bu ajanın kullanabildiği kayıtlı girişler ve tarayıcısının nasıl davrandığı.'
+redesign.agentSettingsEditor.descriptions.providers: 'Bu ajanın modellere ulaşmak için kullandığı hesaplar ve anahtarlar.'
+redesign.agentSettingsEditor.descriptions.workspace: 'Bu ajanın nerede çalıştığı ve kodunun nasıl çalıştığı.'
+redesign.agentSettingsEditor.descriptions.limits: 'Bu ajanın komutlarının nerede çalıştığı ve bir çalıştırmanın ne kadar ileri gidebileceği.'
 redesign.agentSettingsEditor.duplicate: Kopyala
 redesign.agentSettingsEditor.generalPage.identity: Kimlik
-redesign.agentSettingsEditor.generalPage.nameDescription: Ajans listesinde ve sohbet
-  başlıklarında görünür.
+redesign.agentSettingsEditor.generalPage.nameDescription: 'Ajan listesinde ve sohbet başlıklarında görünür.'
 redesign.agentSettingsEditor.generalPage.profile: Dosyalar
 redesign.agentSettingsEditor.generalPage.folder: Ajan klasörü
-redesign.agentSettingsEditor.generalPage.folderDescription: Bu ajansın yapılandırmasının,
-  SOUL.md ve belleğinin saklandığı yer.
+redesign.agentSettingsEditor.generalPage.folderDescription: 'Bu ajanın yapılandırmasının, SOUL.md ve belleğinin saklandığı yer.'
 redesign.agentSettingsEditor.generalPage.manage: Yönet
-redesign.agentSettingsEditor.generalPage.duplicateDescription: Bunun bir kopyasından
-  yeni bir ajans başlatın.
+redesign.agentSettingsEditor.generalPage.duplicateDescription: 'Bunun bir kopyasından yeni bir ajan başlatın.'
 redesign.agentSettingsEditor.generalPage.deleteTitle: Ajanı sil
-redesign.agentSettingsEditor.generalPage.deleteDescription: Bu ajansı ve ayarlarını
-  kalıcı olarak kaldırır.
+redesign.agentSettingsEditor.generalPage.deleteDescription: 'Bu ajanı ve ayarlarını kalıcı olarak kaldırır.'
 redesign.agentSettingsEditor.generalPage.color: Renk
-redesign.agentSettingsEditor.generalPage.colorDescription: Ajans listesinde bu ajanın
-  rengini belirler.
+redesign.agentSettingsEditor.generalPage.colorDescription: 'Ajan listesinde bu ajanın rengini belirler.'
 redesign.agentSettingsEditor.generalPage.colorSwatch: Renk
 redesign.agentSettingsEditor.generalPage.envKeys: Ortam anahtarları
-redesign.agentSettingsEditor.generalPage.envKeysDescription: Bu ajansın .env dosyasındaki
-  değişkenler ve API anahtarları.
+redesign.agentSettingsEditor.generalPage.envKeysDescription: 'Bu ajanın .env dosyasındaki değişkenler ve API anahtarları.'
 redesign.agentSettingsEditor.generalPage.editKeys: Anahtarları düzenle
 redesign.agentSettingsEditor.generalPage.defaultAgent: Varsayılan ajan
 redesign.agentSettingsEditor.generalPage.defaultAgentDescription: Bir ajan seçmezseniz
   yeni sohbetlerde kullanılır.
-redesign.agentSettingsEditor.generalPage.isDefaultAgentDescription: Bir ajan seçmezseniz
-  yeni sohbetlerde kullanılır. Değiştirmek için başka bir ajansı varsayılan yapın.
+redesign.agentSettingsEditor.generalPage.isDefaultAgentDescription: 'Bir ajan seçmezseniz yeni sohbetlerde kullanılır. Değiştirmek için başka bir ajanı varsayılan yapın.'
 redesign.agentSettingsLayout.groups.responses: Yanıtlar
 redesign.agentSettingsLayout.groups.memory: Bellek
 redesign.agentSettingsLayout.groups.longChats: Uzun sohbetler
 redesign.agentSettingsLayout.groups.project: Proje
 redesign.agentSettingsLayout.groups.execution: Çalıştırma
-redesign.agentSettingsLayout.summaries.model: Bağlam penceresi, alt ajanslar ve çoklu
-  model yapılandırmaları
+redesign.agentSettingsLayout.summaries.model: 'Bağlam penceresi, alt ajanlar ve çoklu model yapılandırmaları'
 redesign.agentSettingsLayout.summaries.chat: Ekler ve saat dilimi
 redesign.agentSettingsLayout.summaries.memory: Bütçeler ve sıkıştırma ayarlaması
 redesign.agentSettingsLayout.summaries.workspace: Depo keşfi, kabuk ortamı ve dosya
@@ -8295,13 +8202,11 @@ redesign.agentSettingsLayout.rows.stt.enabled.1: Sesli mesajlarınızı metne ç
 redesign.agentSettingsLayout.rows.stt.provider.0: Konuşma metnine çevirme sağlayıcısı
 redesign.agentSettingsLayout.rows.stt.provider.1: Dediğinizi yazıya dökür.
 redesign.agentSettingsLayout.rows.voice.auto_tts.0: Yanıtları sesli oku
-redesign.agentSettingsLayout.rows.voice.auto_tts.1: Bu ajansın yanıtlarını otomatik
-  olarak sesli oku.
+redesign.agentSettingsLayout.rows.voice.auto_tts.1: 'Bu ajanın yanıtlarını otomatik olarak sesli oku.'
 redesign.agentSettingsLayout.rows.tts.provider.0: Metinden sese çevirme sağlayıcısı
 redesign.agentSettingsLayout.rows.tts.provider.1: Yanıtları sese çevirir.
 redesign.agentSettingsLayout.rows.terminal.cwd.0: Çalışma dizini
-redesign.agentSettingsLayout.rows.terminal.cwd.1: Bu ajansın araç ve terminal işleri
-  için varsayılan klasörü.
+redesign.agentSettingsLayout.rows.terminal.cwd.1: 'Bu ajanın araç ve terminal işleri için varsayılan klasörü.'
 redesign.agentSettingsLayout.rows.code_execution.mode.0: Kod çalıştırma modu
 redesign.agentSettingsLayout.rows.code_execution.mode.1: Kodun mevcut projenin içinde
   ne kadar sıkı kalması.
@@ -8312,32 +8217,27 @@ redesign.agentSettingsLayout.rows.agent.max_turns.0: Azami ajan adımı
 redesign.agentSettingsLayout.rows.agent.max_turns.1: Bir çalıştırma durmadan önceki
   en fazla araç çağırma turu.
 redesign.agentSettingsLayout.rows.vault.0: Şifreler & girişler
-redesign.agentSettingsLayout.rows.vault.1: Tarayıcı ajansının kullanabildiği kimlik
-  bilgileri.
+redesign.agentSettingsLayout.rows.vault.1: 'Tarayıcı ajanının kullanabildiği kimlik bilgileri.'
 redesign.capabilitiesPage.0: 'Hermes’ın kullanabildiği her şey: ne var, neye izin
   veriliyor ve nerede oturum açılmış.'
-redesign.capabilitiesPage.1: ' Bir ajans için bir şeyi açmak ya da kapatmak için '
+redesign.capabilitiesPage.1: ' Bir ajan için bir şeyi açmak ya da kapatmak için '
 redesign.capabilitiesPage.2: .
 redesign.newSession.newSessionIn: Yeni sohbet
 redesign.newSession.blank: Boş sohbet başlat
-redesign.newSession.blankHint: Bu makinedeki varsayılan ajansı kullanır.
+redesign.newSession.blankHint: 'Bu makinedeki varsayılan ajanı kullanır.'
 redesign.overviewActions.disconnectedTitle: '{name} bağlı değil'
 redesign.overviewActions.disconnectedHelp: Orasından gönderilen mesajlar yeniden bağlanana
   kadar bu ajana ulaşmaz.
 redesign.overviewActions.duplicate: Ajanı kopyala
-redesign.overviewActions.setDefault: Varsayılan ajans yap
+redesign.overviewActions.setDefault: 'Varsayılan ajan yap'
 redesign.overviewActions.openInNewWindow: Ajanı yeni pencerede aç
 redesign.overviewActions.copyPath: Ajan klasörünün yolunu kopyala
 redesign.overviewActions.defaultUnavailable: Bu uygulamada bu makinede varsayılan
   ajan belirlenemiyor.
-redesign.pageFrame.agentsDescription: Bu cihazdaki ve bağladığınız makinelerdeki tüm
-  ajanslar. Ayarlarını görmek ve değiştirmek için birini açın.
-redesign.pageFrame.libraryDescription: Ajanslarınızın oluşturduğu veya kaydettiği
-  resimler, dosyalar ve bağlantılar; hepsi tek yerde.
-redesign.pageFrame.messagingDescription: Zaten kullandığınız sohbet uygulamalarlarından
-  ajanslarınıza ulaşın ve onlarla konuşabilecek olanları seçin.
-redesign.pageFrame.schedulesDescription: Ajanslarınızın programlı olarak çalıştırdığı
-  görevler. Bir rutinin ne yaptığını ajans ayarlarından değiştirin.
+redesign.pageFrame.agentsDescription: 'Bu cihazdaki ve bağladığınız makinelerdeki tüm ajanlar. Ayarlarını görmek ve değiştirmek için birini açın.'
+redesign.pageFrame.libraryDescription: 'Ajanlarınızın oluşturduğu veya kaydettiği resimler, dosyalar ve bağlantılar; hepsi tek yerde.'
+redesign.pageFrame.messagingDescription: 'Zaten kullandığınız sohbet uygulamalarlarından ajanlarınıza ulaşın ve onlarla konuşabilecek olanları seçin.'
+redesign.pageFrame.schedulesDescription: 'Ajanlarınızın programlı olarak çalıştırdığı görevler. Bir rutinin ne yaptığını ajan ayarlarından değiştirin.'
 redesign.pageFrame.webhooksTitle: Webhook
 redesign.pinnedEmpty.0: Sık kullandığınız sohbetlerinizi sabitleyin.
 redesign.pinnedEmpty.1: Bir sohbeti sabitlemek için buraya sürükleyin.
@@ -8347,8 +8247,7 @@ redesign.settingsNavigation.gateways: Makineler
 redesign.settingsNavigation.sessions: Sohbetler & Geçmiş
 redesign.settingsNavigation.about: Hakkında & Güncellemeler
 redesign.settingsNavigation.agentSettings: Ajan ayarları
-redesign.settingsNavigation.agentSettingsDescription: Model, güvenlik, bellek ve daha
-  fazlası, ajans başına
+redesign.settingsNavigation.agentSettingsDescription: 'Model, güvenlik, bellek ve daha fazlası, ajan başına'
 redesign.settingsPages.archive: Arşiv
 redesign.settingsPages.newSessions: Yeni sohbetler
 redesign.settingsPages.hostIntro.notifications.browser: Sekme arka planda olduğunda
@@ -8371,10 +8270,8 @@ redesign.settingsPages.archiveChats.view: Arşivi gör
 redesign.settingsPages.archiveChats.hide: Arşivi gizle
 redesign.settingsPages.intro.account: 'Nous hesabınız: plan, krediler ve ödeme. Oturum
   açtığınız her cihazda aynı.'
-redesign.settingsPages.intro.gateways: Ajanslarınızın nerede çalıştığı ve Hermes’in
-  erişebildiği makineler. Ajanslar bağladığınız makinelerden keşfedilir.
-redesign.settingsPages.intro.sessions: Sohbet geçmişi ve yeni sohbetlerin başlayacağı
-  yer, tüm ajanslar genelinde.
+redesign.settingsPages.intro.gateways: 'Ajanlarınızın nerede çalıştığı ve Hermes’in erişebildiği makineler. Ajanlar bağladığınız makinelerden keşfedilir.'
+redesign.settingsPages.intro.sessions: 'Sohbet geçmişi ve yeni sohbetlerin başlayacağı yer, tüm ajanlar genelinde.'
 redesign.settingsPages.intro.about: Bu uygulamanız ve makineleriniz için sürüm ayrıntıları.
 redesign.settingsPages.gateway.connectionMode: Bağlantı modu
 redesign.settingsPages.gateway.thisHost: Bu makine
@@ -8383,7 +8280,7 @@ redesign.settingsPages.gateway.savedDesc: Bu uygulamanın erişebildiği, Hermes
   her makine.
 redesign.settingsPages.gateway.manage: Yönet
 redesign.settingsPages.gateway.advancedDesc: Uzak güncellemeler, başlangıç ve teşhis
-redesign.settingsPages.gateway.agents: '{0} ajans'
+redesign.settingsPages.gateway.agents: '{0} ajan'
 redesign.settingsPages.about.whatsNew: Yenilikler
 redesign.settingsPages.about.checkForUpdates: Güncellemeleri kontrol et
 redesign.settingsPages.about.detailsDesc: Derleme, çalışma zamanı ve kurulum ayrıntıları
@@ -8413,13 +8310,11 @@ redesign.settingsPages.vault.credentials: Kayıtlı kimlik bilgileri
 redesign.settingsPages.vault.credentialsDesc: Girişler, kartlar ve adresler şifreli
   saklanır. Model şifreyi asla görmez.
 redesign.settingsPages.vault.managers: Şifre yöneticileri
-redesign.settingsPages.vault.managersDesc: Ajansın onları kullanabilmesi için oturum
-  başına bir kez açın.
+redesign.settingsPages.vault.managersDesc: 'Ajanın onları kullanabilmesi için oturum başına bir kez açın.'
 redesign.settingsPages.vault.offline: Hermes çevrimdışı. Yeniden bağlandığında kayıtlı
   kimlik bilgileri görünür.
 redesign.settingsPages.configuration.title: Yapılandırma
-redesign.settingsPages.configuration.exportDesc: Bu ajansın ayarlarını bir JSON dosyası
-  olarak indirin.
+redesign.settingsPages.configuration.exportDesc: 'Bu ajanın ayarlarını bir JSON dosyası olarak indirin.'
 redesign.settingsPages.configuration.importDesc: Ayarları daha önce dışa aktarılmış
   bir JSON dosyasıyla değiştirin.
 redesign.settingsPages.configuration.resetDesc: Tüm ayarları Hermes varsayılanlarına
@@ -8452,8 +8347,7 @@ redesign.agentCapability.skills.builtIn: Yerleşik
 redesign.agentCapability.skills.builtInDesc: Her ajana birlikte gelir. {0} adet yerleşik
   beceri, toplam {1}.
 redesign.agentCapability.skills.added: Katalogdan eklendi
-redesign.agentCapability.skills.addedDesc: Yalnızca bu ajana kurulur. Birini kaldırmak
-  diğer ajansları etkilemez.
+redesign.agentCapability.skills.addedDesc: 'Yalnızca bu ajana kurulur. Birini kaldırmak diğer ajanları etkilemez.'
 redesign.agentCapability.connectors.bannerTitle: Uygulamalarınızı sohbete katın
 redesign.agentCapability.connectors.bannerBody: Bir kez giriş yapın, her ajanda kullanın.
 redesign.agentCapability.connectors.browse: Uygulamaları bağlayın ve MCP sunucusu
@@ -8469,8 +8363,7 @@ redesign.agentCapability.plugins.bannerTitle: Eklentilerle Hermes’i genişleti
 redesign.agentCapability.plugins.bannerBody: Nous ve topluluktan {0} eklenti.
 redesign.agentCapability.plugins.browse: Eklenti katalogunu göz atın
 redesign.agentCapability.plugins.onAgent: Bu ajanda
-redesign.agentCapability.plugins.onAgentDesc: Her eklentinin bu ajandaki kopyası.
-  Buradan birini kaldırmak diğer ajansları etkilemez.
+redesign.agentCapability.plugins.onAgentDesc: 'Her eklentinin bu ajandaki kopyası. Buradan birini kaldırmak diğer ajanları etkilemez.'
 redesign.agentCapability.plugins.inApp: Uygulamada çalışır
 redesign.agentCapability.plugins.inAppDesc: Masaüstü eklentileri her ajana aynı anda
   çalışır. Buradan birini geçişdirmek veya kaldırmak hepsi için geçerli olur.
@@ -8544,8 +8437,7 @@ redesign.appearanceTheme.accent.0: Vurgu rengi
 redesign.appearanceTheme.accent.1: Vurguları ve seçili denetimleri renklendirir.
 redesign.appearanceTheme.sidebarView: Kenar çubuğu görünümü
 redesign.appearanceTheme.sidebarViews.cards.0: Varsayılan
-redesign.appearanceTheme.sidebarViews.cards.1: Geniş kartlar; tek bir cihazda birkaç
-  ajans çalıştırıyorsanız en iyisi.
+redesign.appearanceTheme.sidebarViews.cards.1: 'Geniş kartlar; tek bir cihazda birkaç ajan çalıştırıyorsanız en iyisi.'
 redesign.appearanceTheme.sidebarViews.slim.0: Sade
 redesign.appearanceTheme.sidebarViews.slim.1: Konforlu nefes payı bırakan daha ince
   satırlar.
@@ -8554,7 +8446,7 @@ redesign.appearanceTheme.sidebarViews.rows.1: Ekranı mümkün olduğunca çok s
   doldurmak için en yüksek yoğunluk.
 redesign.chatItems.pane: Öğeler
 redesign.chatItems.tabs.all: Tümü
-redesign.chatItems.tabs.artifacts: Kütüphane
+redesign.chatItems.tabs.artifacts: 'Kitaplık'
 redesign.chatItems.tabs.files: Dosyalar
 redesign.chatItems.tabs.web: Web
 redesign.chatItems.tabsLabel: Sohbet öğeleri
@@ -8566,8 +8458,7 @@ redesign.chatItems.madeForYou: Sizin için hazırlanmış
 redesign.chatItems.allItems: Tüm öğeler
 redesign.chatItems.itemsButton: '{0} öğe'
 redesign.chatItems.emptyTitle: Burada henüz bir şey yok
-redesign.chatItems.emptyDescription: Ajansın bu sohbette oluşturduğu veya bulduğu
-  sayfalar, dosyalar ve bağlantılar burada görünür.
+redesign.chatItems.emptyDescription: 'Ajanın bu sohbette oluşturduğu veya bulduğu sayfalar, dosyalar ve bağlantılar burada görünür.'
 redesign.chatItems.noChat: Ne ürettiğini görmek için bir sohbet açın.
 redesign.chatItems.version: v{0}
 redesign.chatItems.close: Kapat
@@ -8654,32 +8545,28 @@ redesign.discovery.renameSplash.subtitle: Yeni adlar, tanıdık kavramlar. Yeni 
   bulmak için bir satır seçin.
 redesign.discovery.renameSplash.listLabel: Ne yeniden adlandırıldı
 redesign.discovery.renameSplash.renamed: '{0}, artık {1}'
-redesign.discovery.renameSplash.lines.chats: Her sohbet, onu çalıştıran ajansın altında
-  yer alır
-redesign.discovery.renameSplash.lines.agents: Uzman ajanslarınız; ayarları ve belleğiyle
-redesign.discovery.renameSplash.lines.library: Ajanslarınızın ürettiği her şey
+redesign.discovery.renameSplash.lines.chats: 'Her sohbet, onu çalıştıran ajanın altında yer alır'
+redesign.discovery.renameSplash.lines.agents: 'Uzman ajanlarınız; ayarları ve belleğiyle'
+redesign.discovery.renameSplash.lines.library: 'Ajanlarınızın ürettiği her şey'
 redesign.discovery.renameSplash.lines.routines: Zamanla çalışmaya devam eden görevler
-redesign.discovery.renameSplash.lines.machines: Ajanslarınızın çalıştığı yerler
+redesign.discovery.renameSplash.lines.machines: 'Ajanlarınızın çalıştığı yerler'
 redesign.discovery.renameSplash.atLeast: '{0}+'
 redesign.discovery.renameSplash.footnote: Navigasyon öğesine tıklayın ya da Esc tuşuna
   basarak kapatın. Bildirimler’den yeniden açabilirsiniz.
 redesign.discovery.renameSplash.done: İşe başlayalım
 redesign.discovery.formerlyLine: '{0} olarak biliniyordu'
-redesign.hiddenAgent.hiddenAgents: Gizli ajanslar
+redesign.hiddenAgent.hiddenAgents: 'Gizli ajanlar'
 redesign.hiddenAgent.hide: Sohbet listesinden gizle
 redesign.hiddenAgent.show: Göster
 redesign.hiddenAgent.showInChatList: Sohbet listesinde göster
-redesign.hiddenAgent.newChat: Bu ajansla yeni sohbet
-redesign.hiddenAgent.manageAgent: Ajansı görün ve yönetin
-redesign.hiddenAgent.actions: Ajans eylemleri
+redesign.hiddenAgent.newChat: 'Bu ajanla yeni sohbet'
+redesign.hiddenAgent.manageAgent: 'Ajanı görün ve yönetin'
+redesign.hiddenAgent.actions: 'Ajan eylemleri'
 redesign.hiddenAgent.hiddenNotMuted: Gizli, sessize alınmamış
-redesign.hiddenAgent.hideDescription: Bu ajansı yalnızca sohbet listenizden kaldırır.
-  Sohbetleri aramada kalır ve çalışmaya devam eder.
+redesign.hiddenAgent.hideDescription: 'Bu ajanı yalnızca sohbet listenizden kaldırır. Sohbetleri aramada kalır ve çalışmaya devam eder.'
 redesign.hiddenAgent.notificationsContinue: Bildirimler hâlâ ulaşır.
-redesign.hiddenAgent.attentionExplanation: Sizi bir şeyi onaylaması veya bir rutinin
-  başarısız olması gibi gerektirse, Gizli ajanslar altında bir nokta görünür.
-redesign.hiddenAgent.restoreExplanation: Sohbet listenizin altındaki Gizli ajanslar
-  bölümünden istediğiniz zaman geri alabilirsiniz.
+redesign.hiddenAgent.attentionExplanation: 'Sizi bir şeyi onaylaması veya bir rutinin başarısız olması gibi gerektirse, Gizli ajanlar altında bir nokta görünür.'
+redesign.hiddenAgent.restoreExplanation: 'Sohbet listenizin altındaki Gizli ajanlar bölümünden istediğiniz zaman geri alabilirsiniz.'
 redesign.hiddenAgent.approval: Onayınızı bekliyor
 redesign.hiddenAgent.input: Girdi bekliyor
 redesign.hiddenAgent.failed: Başarısız
@@ -8690,7 +8577,7 @@ redesign.library.tabs.all: Tümü
 redesign.library.tabs.image: Görseller
 redesign.library.tabs.file: Dosyalar
 redesign.library.tabs.link: Bağlantılar
-redesign.library.search.all: Kütüphanede ara
+redesign.library.search.all: 'Kitaplıkta ara'
 redesign.library.search.image: Görsellerde ara
 redesign.library.search.file: Dosyalarda ara
 redesign.library.search.link: Bağlantılarda ara
@@ -8728,11 +8615,11 @@ redesign.library.emptyDescription: Son sohbetlerinizden gelen görseller, dosyal
   ve bağlantılar burada görünür.
 redesign.library.noMatchesTitle: Eşleşme yok
 redesign.library.noMatchesDescription: “{0}” ile eşleşen bir şey burada yok.
-redesign.library.errorTitle: Kütüphane yüklenemedi
+redesign.library.errorTitle: 'Kitaplık yüklenemedi'
 redesign.library.errorDescription: Sohbetlerinizi kontrol edemedik. Daha önce bulunanlar
   yerinde.
 redesign.library.retry: Tekrar dene
-redesign.library.loading: Kütüphane yükleniyor
+redesign.library.loading: 'Kitaplık yükleniyor'
 redesign.library.imageUnavailable: Görsel kullanılamıyor
 redesign.machineVersions.version: v{0}
 redesign.machineVersions.checking: Sürüm kontrol ediliyor…
@@ -8818,50 +8705,41 @@ redesign.portalStatusBar.reorderInstructions: Bu öğeyi taşımak için Space v
 redesign.readingWidthLabels.comfortable: Rahat
 redesign.readingWidthLabels.wide: Geniş
 redesign.readingWidthLabels.full: Tam
-redesign.settingsHome.description.firstVisit: Hermes her ajanda size nasıl hizmet
-  etti. Tek bir ajans ayarları o ajansın sayfasında.
-redesign.settingsHome.description.dismissed: Bu ayarlar tüm ajanslarınız için geçerlidir.
-  Her ajansın, kullandığı model ve bağladığı sağlayıcılar için kendi ayarları vardır.
-redesign.settingsHome.agentSettingsLink: Ajans ayarlarına git
+redesign.settingsHome.description.firstVisit: 'Hermes her ajanda size nasıl hizmet etti. Tek bir ajan ayarları o ajanın sayfasında.'
+redesign.settingsHome.description.dismissed: 'Bu ayarlar tüm ajanlarınız için geçerlidir. Her ajanın, kullandığı model ve bağladığı sağlayıcılar için kendi ayarları vardır.'
+redesign.settingsHome.agentSettingsLink: 'Ajan ayarlarına git'
 redesign.settingsHome.banner.title: Bu ayarlar her ajana uygulanır
-redesign.settingsHome.banner.body: 'Her ajansın kendi ayarları da vardır: yapay zeka
-  modeli, yönergeleri, araçları ve size ne zaman önce sorduğu. Bunları ajans sayfasında
-  değiştirin.'
+redesign.settingsHome.banner.body: 'Her ajanın kendi ayarları da vardır: yapay zeka modeli, yönergeleri, araçları ve size ne zaman önce sorduğu. Bunları ajan sayfasında değiştirin.'
 redesign.settingsHome.banner.dismiss: Anladım
-redesign.settingsHome.banner.agentSettings: Ajans ayarlarına git
+redesign.settingsHome.banner.agentSettings: 'Ajan ayarlarına git'
 redesign.settingsHome.sections.account.title: Hesabınız ve verileriniz
 redesign.settingsHome.sections.account.description: Kim giriş yapmış, planınız, ne
   kadar kullandığınız ve geçmiş sohbetleriniz.
 redesign.settingsHome.sections.models.title: Modeller
-redesign.settingsHome.sections.models.description: Ana modeli, yedek zinciri, alt
-  ajansları ve sağlayıcı anahtarlarını seçin.
+redesign.settingsHome.sections.models.description: 'Ana modeli, yedek zinciri, alt ajanları ve sağlayıcı anahtarlarını seçin.'
 redesign.settingsHome.sections.look.title: Görünüm ve his
 redesign.settingsHome.sections.look.description: Hermes nasıl görünür ve nasıl ilgi
   çeker.
 redesign.settingsHome.sections.computers.title: Bilgisayarlarınız
-redesign.settingsHome.sections.computers.description: Ajanslarınız nerede çalışıyor
-  ve orada Hermes iyi mi çalışıyor.
+redesign.settingsHome.sections.computers.description: 'Ajanlarınız nerede çalışıyor ve orada Hermes iyi mi çalışıyor.'
 redesign.settingsHome.sections.help.title: Yardım ve gelişmiş
 redesign.settingsHome.sections.help.description: Güncellemeler, kılavuzlar ve güç
   kullanıcıları için seçenekler. Çoğu kişi Gelişmiş’e hiç ihtiyaç duymaz.
 redesign.settingsHome.modelsRowLabel: Modeller ve yedekler
 redesign.settingsHome.rows.billing: Nous hesabınız, planınız ve faturalandırma
-redesign.settingsHome.rows.usage: Ne kadar AI kullandığınız, modele ve ajansa göre
+redesign.settingsHome.rows.usage: 'Ne kadar AI kullandığınız, modele ve ajana göre'
 redesign.settingsHome.rows.sessions: Eski sohbetlerin arşivlenmesi ve yeni sohbetlerin
   nereden başladığı
-redesign.settingsHome.rows.models: Ana model, yedek zinciri, alt ajans devretme ve
-  yardımcı modeller
+redesign.settingsHome.rows.models: 'Ana model, yedek zinciri, alt ajan devretme ve yardımcı modeller'
 redesign.settingsHome.rows.backup: Ayarlarınızı yedekleyin veya başka bir bilgisayara
   taşıyın
-redesign.settingsHome.rows.providers: Etkin ajansın AI modellerine erişmek için kullandığı
-  hesapları ve API anahtarlarını yönetin.
+redesign.settingsHome.rows.providers: 'Etkin ajanın AI modellerine erişmek için kullandığı hesapları ve API anahtarlarını yönetin.'
 redesign.settingsHome.rows.appearance: Açık veya koyu, yazı boyutu, dil ve arka plan
 redesign.settingsHome.rows.notifications: Hermes size ihtiyaç duyduğunda uyarılar
   ve sesler
 redesign.settingsHome.rows.keybinds: Yaygın eylemler için tuşlar ve bunları nasıl
   değiştireceğiniz
-redesign.settingsHome.rows.gateway: Ajanslarınızın çalıştığı bilgisayarlar ve daha
-  fazlasını nasıl bağlayacağınız
+redesign.settingsHome.rows.gateway: 'Ajanlarınızın çalıştığı bilgisayarlar ve daha fazlasını nasıl bağlayacağınız'
 redesign.settingsHome.rows.system: Bu bilgisayarda Hermes’in iyi çalıştığını kontrol
   edin ve sorunları gidin
 redesign.settingsHome.rows.about: Sürümünüz ve en güncel olanı nasıl edineceğiniz

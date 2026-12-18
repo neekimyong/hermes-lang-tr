@@ -832,7 +832,7 @@ gateway:
     context_used: '**Bağlam:** ~{used} token'
     tokens: '**Faturalandırılan toplam token:** {tokens} _(mevcut bağlam boyutunuz
       değil; `/context` kullanın)_'
-    agent_running: '**Aracı çalışıyor:** {state}'
+    agent_running: '**Ajan çalışıyor:** {state}'
     state_yes: Evet ⚡
     state_no: Hayır
     queued: '**Sıradaki devam:** {count}'
