@@ -8236,7 +8236,7 @@ redesign.overviewActions.defaultUnavailable: Bu uygulamada bu makinede varsayıl
   ajan belirlenemiyor.
 redesign.pageFrame.agentsDescription: 'Bu cihazdaki ve bağladığınız makinelerdeki tüm ajanlar. Ayarlarını görmek ve değiştirmek için birini açın.'
 redesign.pageFrame.libraryDescription: 'Ajanlarınızın oluşturduğu veya kaydettiği resimler, dosyalar ve bağlantılar; hepsi tek yerde.'
-redesign.pageFrame.messagingDescription: 'Zaten kullandığınız sohbet uygulamalarlarından ajanlarınıza ulaşın ve onlarla konuşabilecek olanları seçin.'
+redesign.pageFrame.messagingDescription: 'Zaten kullandığınız sohbet uygulamalarından ajanlarınıza ulaşın ve onlarla konuşabilecek olanları seçin.'
 redesign.pageFrame.schedulesDescription: 'Ajanlarınızın programlı olarak çalıştırdığı görevler. Bir rutinin ne yaptığını ajan ayarlarından değiştirin.'
 redesign.pageFrame.webhooksTitle: Webhook
 redesign.pinnedEmpty.0: Sık kullandığınız sohbetlerinizi sabitleyin.
