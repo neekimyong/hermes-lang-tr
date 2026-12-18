@@ -5272,8 +5272,7 @@ settings.notifications.enableAll: Bildirimleri aç
 settings.notifications.enableAllDesc: Kapalıyken aşağıdaki her bildirim sessize alınır.
 settings.notifications.focusedHint: Tamamlanma uyarıları yalnızca Hermes arka plandayken
   ateşlenir.
-settings.notifications.intro: İS bildirimleri (uygulama içi bildirim balonları değil).
-  Cihaz bazlıdır.
+settings.notifications.intro: 'İşletim sistemi bildirimleri (uygulama içi bildirim balonları değil). Cihaz bazlıdır.'
 settings.notifications.kinds.approval.description: Bir komut onaylamanızı ya da reddetmenizi
   bekliyor.
 settings.notifications.kinds.approval.label: Onay gerekiyor
@@ -5297,9 +5296,7 @@ settings.notifications.kinds.turnDone.description: Hermes arka plandayken bir tu
 settings.notifications.kinds.turnDone.label: Yanıt hazır
 settings.notifications.kinds.turnError.description: Arka plan turlarındaki hatalar.
 settings.notifications.kinds.turnError.label: Tur başarısız
-settings.notifications.muteSoundsDesc: Otomatik tamamlanma, uyandırma sözcüğü ve düşünme
-  işaretlerini, dokunsal geri bildirimi ve İS bildirim seslerini sessize alır. Ses
-  önizlemeleri ve sözlü yanıtlar hâlâ çalar.
+settings.notifications.muteSoundsDesc: 'Otomatik tamamlama, uyandırma sözcüğü ve düşünme işaretlerini, dokunsal geri bildirimi ve işletim sistemi bildirim seslerini sessize alır. Ses önizlemeleri ve sözlü yanıtlar etkilenmez.'
 settings.notifications.muteSoundsTitle: Arayüz seslerini sessize al
 settings.notifications.phonePresence.description: Bu pencerenin burada olduğunuza
   ilişkin Hermes'e söyledikleri. Bir telefon bildirimi eklentisi bunlarla ne yapılacağına
@@ -5317,8 +5314,7 @@ settings.notifications.phonePresence.watchingWindowNoInput: Bu pencerede bir kon
   görülmedi.
 settings.notifications.test: Deneme bildirimi gönder
 settings.notifications.testBody: Bildirimler çalışıyor.
-settings.notifications.testSent: Deneme gönderildi. Hiçbir şey görünmüyorsa İS bildirim
-  izinlerinizi ve Odak/Rahatsız Etmeyin modunu kontrol edin.
+settings.notifications.testSent: 'Deneme gönderildi. Hiçbir şey görünmüyorsa işletim sistemi bildirim izinlerinizi ve Odak/Rahatsız Etmeyin modunu kontrol edin.'
 settings.notifications.testTitle: Hermes
 settings.notifications.testUnsupported: Bu sistem yerel bildirimleri desteklemiyor.
 settings.notifications.title: Bildirimler
@@ -6425,11 +6421,11 @@ simplifiedAgents.feedbackPlaceholder: Bir neden seçin
 simplifiedAgents.feedbackReasons.hard_to_navigate: Gezinmek daha zordu
 simplifiedAgents.feedbackReasons.missing_chats: Sohbetlerimi bulamadım
 simplifiedAgents.feedbackReasons.missing_features: İhtiyacım olan bir özellik eksikti
-simplifiedAgents.feedbackReasons.other: Başka bir şey
-simplifiedAgents.feedbackReasons.performance: Yavaş ya da hatalı hissettirdi
-simplifiedAgents.feedbackReasons.prefer_classic: Klasik arayüzü yeğliyorum
+simplifiedAgents.feedbackReasons.other: 'Başka bir neden'
+simplifiedAgents.feedbackReasons.performance: 'Yavaş veya hatalıydı'
+simplifiedAgents.feedbackReasons.prefer_classic: 'Klasik arayüzü tercih ediyorum'
 simplifiedAgents.feedbackThanks: Geri bildiriminiz için teşekkürler.
-simplifiedAgents.feedbackTitle: Neden geri dönüyorsunuz? (istek üzerine)
+simplifiedAgents.feedbackTitle: 'Neden geri dönüyorsunuz? (isteğe bağlı)'
 simplifiedAgents.hideChats: Sohbetleri gizle
 simplifiedAgents.hidePanel: Paneli gizle
 simplifiedAgents.library: Kitaplık
@@ -8117,7 +8113,7 @@ redesign.agentSettingsEditor.sttAutomatic: 'Otomatik: {0}'
 redesign.agentSettingsEditor.sttAutomaticNone: 'Otomatik: hazır olan yok'
 redesign.agentSettingsEditor.sttAutomaticOff: Otomatik (konuşma metnine çevirme kapalı)
 redesign.agentSettingsEditor.sttNotInPlan: Planınızda yok
-redesign.agentSettingsEditor.sttNothingReady: 'Bu ajan için henüz çalıştırabilecek konuşma metnine çevirme sağlayıcısı yok. Bir tane kurulana kadar ses girişi çalışmaz: aşağıdaki Local Whisper’ı seçin ya da başka bir sağlayıcı belirtin.'
+redesign.agentSettingsEditor.sttNothingReady: 'Bu ajan için henüz çalıştırabilecek konuşma metnine çevirme sağlayıcısı yok. Bir tane kurulana kadar ses girişi çalışmaz: aşağıdaki Yerel Whisper’ı seçin ya da bir sağlayıcı bağlayın.'
 redesign.agentSettingsEditor.sttOrApiKey: 'Veya buna yerine bir API anahtarı kullanın:'
 redesign.agentSettingsEditor.sttNotEntitled: Nous planınız konuşma metnine çevirmeyi
   kapsamıyor. Planınızı değiştirin veya başka bir sağlayıcı seçin.
@@ -8835,7 +8831,7 @@ composer.followUpPlaceholders.5: Daha ileri götür
 composer.followUpPlaceholders.6: Ayarla veya devam et
 composer.newSessionPlaceholders.0: Ne inşa ediyoruz?
 composer.newSessionPlaceholders.1: Hermes'e bir görev ver
-composer.newSessionPlaceholders.2: What's açık your mind?
+composer.newSessionPlaceholders.2: 'Aklınızdan ne geçiyor?'
 composer.newSessionPlaceholders.3: Ne olduğunu anlat
 composer.newSessionPlaceholders.4: Ne üzerinde çalışalım?
 composer.newSessionPlaceholders.5: Her şeye soru sor
@@ -8918,7 +8914,7 @@ notifications.errors.gatewayDisconnected: Hermes'e bağlantı kayboldu. Kendi ke
   yeniden bağlanır; bir süre sonra tekrar deneyin.
 notifications.errors.gatewayNoReply: Hermes yanıt vermek için çok uzun süre alıyor.
   Meşgul olabilir; bir süre sonra tekrar deneyin.
-notifications.errors.gatewayNotConnected: Hermes isn't bağlı yet. Try again in a moment.
+notifications.errors.gatewayNotConnected: 'Hermes henüz bağlı değil. Biraz sonra tekrar deneyin.'
 notifications.errors.gatewayRestarting: Hermes yeniden başlatılıyor. Bir süre sonra
   tekrar deneyin.
 notifications.errors.gatewayUnreachable: Hermes'e ulaşılamıyor. Çalıştığından emin
@@ -8981,10 +8977,10 @@ onboarding.cliSignIn.remove: '{0} kaldır'
 onboarding.cliSignIn.removeDetail: Hermes bu hesabı kullanmayı bırakır ve bu bilgisayarda
   girişini unutur. Hesabın kendisi değişmez.
 onboarding.cliSignIn.reopen: Giriş sayfasını yeniden aç
-onboarding.cliSignIn.rowSubtitle: giriş yap through your browser
+onboarding.cliSignIn.rowSubtitle: 'Tarayıcınız üzerinden giriş yapın'
 onboarding.cliSignIn.runYourself: Terminal mi tercih ediyorsunuz? Komutu kendiniz
   çalıştırın
-onboarding.cliSignIn.signInAgain: giriş yap again
+onboarding.cliSignIn.signInAgain: 'Tekrar giriş yap'
 onboarding.cliSignIn.signedInAgain: '{0} hesabı tekrar giriş yapıldı.'
 onboarding.cliSignIn.signedInAgainTitle: Giriş yapıldı
 onboarding.cliSignIn.startButton: Giriş sayfasını aç
@@ -9192,7 +9188,7 @@ shell.statusbar.moreProjects: Daha fazla proje
 sidebar.filter.hideMessagingChats: Mesajlaşma sohbetlerini gizle
 sidebar.filter.messagingChatsHidden: Mesajlaşma sohbetleri gizli
 sidebar.filter.source: Kaynak
-sidebar.hidePinnedDetails: Hide profile and ağ geçidi
+sidebar.hidePinnedDetails: 'Profili ve ağ geçidini gizle'
 sidebar.projects.defaultIcon: Varsayılan simge
 sidebar.projects.lowDiskBody: 'Bu yeni bir iş ağacı için bu diskte {1} boş alan gerekir
   ve yalnızca {0} kalıyor. `hermes worktree prune --emergency` ile boş alan açın veya
@@ -9206,8 +9202,8 @@ sidebar.projects.lowDiskRepo: Depo
 sidebar.projects.lowDiskTitle: Yeni bir worktree için yeterli disk alanı yok
 sidebar.projects.menuClearActive: temizle active
 sidebar.resizePinned: Sabitleri yeniden boyutlandır (çift tıkla sıfırla)
-sidebar.showPinnedDetails: Show profile and ağ geçidi
-simplifiedAgents.clearSearchToCollapse: temizle ara to collapse chats
+sidebar.showPinnedDetails: 'Profili ve ağ geçidini göster'
+simplifiedAgents.clearSearchToCollapse: 'Sohbetleri daraltmak için aramayı temizleyin'
 skills.plugins.autoUpdateHint: Açılışta otomatik güncellenir
 skills.plugins.capabilitiesTitle: Bulut yetenekleri
 skills.plugins.desktopHalfAdoptFailed: Uygulamanın kopyasını {0} olarak değiştiremedim
@@ -9230,7 +9226,7 @@ statusStack.control.continueGoal: '{0} turu daha devam et'
 statusStack.control.dismissGoal: kapat goal
 statusStack.control.goalIdleDays: boşta {0} gün
 statusStack.control.goalIdleHours: boşta {0} saat
-statusStack.goalNeedsYou: Goal bekleniyor açık you
+statusStack.goalNeedsYou: 'Hedef sizi bekliyor'
 redesign.agentDirectory.yourAgents: Ajanlarınız
 redesign.agentDirectory.allAgents: Tüm ajanlar
 redesign.agentDirectory.aiAccountsKeys: Yapay zeka hesapları ve anahtarları
