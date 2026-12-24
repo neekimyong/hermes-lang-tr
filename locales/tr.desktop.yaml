@@ -8921,7 +8921,7 @@ notifications.errors.gatewayUnreachable: Hermes'e ulaşılamıyor. Çalıştığ
   olup tekrar deneyin.
 notifications.errors.noSttProvider: Bu ajan için konuşma metnine çevirme sağlayıcısı
   hazır değil. Ayarlar → Ses alanından birini seçin.
-notifications.voice.ackCode: Working açık it.
+notifications.voice.ackCode: İşte üzerindeyim.
 notifications.voice.ackDefault: Bir saniye.
 notifications.voice.ackSteer: Anladım, bunu ekliyorum.
 notifications.voice.ackWeb: Şimdi kontrol ediyorum.
@@ -8939,9 +8939,8 @@ notifications.voice.liveCallAgain: Yeniden ara
 notifications.voice.liveEndedSessionLimit: Canlı ses çağrısı hizmetin 10 dakikalık
   sınırına ulaştı.
 notifications.voice.progressCode: Hâlâ üzerinde, ayrıntılara şu anda bakıyor.
-notifications.voice.progressCodeLater: Still working, putting it Tümü (buton/etiket
-  anlamında) together.
-notifications.voice.progressDefault: Still working açık it.
+notifications.voice.progressCodeLater: Hâlâ çalışıyorum ve her şeyi bir araya getiriyorum.
+notifications.voice.progressDefault: Hâlâ çalışıyor.
 notifications.voice.progressDefaultLater: Hâlâ üzerinde, bu biraz sürer.
 notifications.voice.progressRead: Hâlâ araştırıyor, ayrıntıları şu anda okuyuyor.
 notifications.voice.progressReadLater: Hâlâ okuyor, önemlilerini çıkarıyor.
@@ -9044,7 +9043,7 @@ settings.about.channel.packagedStoreDescription: Microsoft Store bu Stable derle
 settings.appearance.edgeHoverRevealDesc: İşaretçi bir pencere kenarına temas ederse,
   gizli bir kenar çubuğu veya dosya paneli kayar. Kapalı, etkinleştireceğiniz anahtar
   veya kısayol kullanana kadar kapalı kalır.
-settings.appearance.edgeHoverRevealTitle: Reveal Hidden Sidebars açık Edge Hover
+settings.appearance.edgeHoverRevealTitle: Kenar üzerine gelince gizli kenar çubuklarını göster
 settings.backup.keeps.0: Nous Portal girişi
 settings.backup.keeps.1: Modeli ve sağlayıcısı
 settings.backup.keeps.2: Hermes Bulut araçları
@@ -9217,7 +9216,7 @@ skills.plugins.pinInspectionMismatch: Commit {0} incelenmedi. Kurmadan önce inc
   tekrar deneyin.
 skills.plugins.pluginOptions: Eklenti seçenekleri
 skills.plugins.reloadLocalPlugins: Yerel eklentileri yeniden yükle
-skills.plugins.reloadLocalPluginsHint: Re-okunur manual edits from disk
+skills.plugins.reloadLocalPluginsHint: Diskteki manuel düzenlemeleri yeniden oku
 skills.plugins.updatesSection: Güncellemeler
 skills.plugins.useDesktopHalfInApp: Uygulamada {0} kullan
 statusStack.coding.pinnedTo: '{0} yapışık'
@@ -9232,3 +9231,7 @@ redesign.agentDirectory.allAgents: Tüm ajanlar
 redesign.agentDirectory.aiAccountsKeys: Yapay zeka hesapları ve anahtarları
 redesign.agentDirectory.sharedByAllAgents: "Tüm ajanlarınız tarafından paylaşılır. Ayarlar'dan yönetilir."
 redesign.agentDirectory.openInSettings: "Ayarlar'da aç"
+
+composer.useSuggestion: Öneriyi kullan
+settings.appearance.composerAutopredictTitle: Yazma alanında otomatik öneriler
+settings.appearance.composerAutopredictDesc: Yazarken geçmiş istemlerden gelen tamamlamaları ve sonraki mesaj için önerileri soluk metin olarak göster.
